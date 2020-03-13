@@ -1,27 +1,27 @@
-Binary searches closest value in [sorted] array.
+Binary searches rightmost value in [sorted] array.
 > Alternatives: [default], [closest], [left], [right].
 
 ```javascript
-array.bsearchl(x, v, fn);
+array.bsearchr(x, v, fn);
 // x:  an array (sorted)
 // v:  value to find
 // fn: compare function (a, b)
-// --> index of closest value
+// --> last index of value | ~(index of closest value)
 ```
 
 ```javascript
 const array = require('extra-array');
 
-array.bsearchl([1, 3, 5, 7], 5);
+array.bsearchr([1, 3, 5, 7], 5);
 // 2                  ^ found
 
-array.bsearchl([1, 3, 5, 7], 4);
+array.bsearchr([1, 3, 5, 7], 4);
 // -3 (~2)            ^ not found, closest
 
-array.bsearchl([4, 4, 4, 4], 4);
+array.bsearchr([4, 4, 4, 4], 4);
 // 0            ^ left most
 
-array.bsearchl(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
+array.bsearchr(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
   return a.toLowerCase().localeCompare(b.toLowerCase());
 });
 // 2                        ^ case insensitive
