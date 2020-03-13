@@ -21,7 +21,7 @@ array.bsearch([1, 3, 5, 7], 4);
 array.bsearch([4, 4, 4, 4], 4);
 // 2                 ^ not left/right most
 
-array.bsearch(['b', 'KB', 'MB', 'GB'], 'kB', (a, b, i) => {
+array.bsearch(['b', 'KB', 'MB', 'GB'], 'kB', (a, b) => {
   return a.toLowerCase().localeCompare(b.toLowerCase());
 });
 // 1                 ^ case insensitive
