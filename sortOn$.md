@@ -28,4 +28,4 @@ b;
 
 ### references
 
-- [Data.Sort: Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortOn)
+- [Data.Sort.sortOn: Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortOn)
