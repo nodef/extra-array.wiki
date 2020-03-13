@@ -16,7 +16,7 @@ array.bsearch([1, 3, 5, 7], 5);
 // 2
 
 array.bsearch([1, 3, 5, 7], 4);
-// 2
+// -3 (~2)
 
 array.bsearch(['b', 'KB', 'MB', 'GB'], 'kB', (a, b, i) => {
   return a.toLowerCase().localeCompare(b.toLowerCase());
