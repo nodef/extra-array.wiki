@@ -1,7 +1,7 @@
 Combines values from n arrays, with a function.
 
 ```javascript
-array.zip(x, fn);
+array.zip(x, [fn], [ths]);
 // xs:  n arrays
 // fn:  combine function (a, b, c, ...)
 // ths: this argument
