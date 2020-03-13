@@ -1,7 +1,7 @@
 Adds values to the start.
 
 ```javascript
-array.unshift(x, fn);
+array.unshift(x, ...vs);
 // x:  an array
 // vs: values to add
 // --> unshifted
