@@ -11,8 +11,8 @@ array.sort(x, [fn]);
 const array = require('extra-array');
 
 var a = [-2, -3, 1, 4];
-array.sort(a, (a, b) => a - b);
-// [ -3, -2, 1, 4 ]     (for nos. in JS, comparator is needed)
+array.sort(a);
+// [ -3, -2, 1, 4 ]
 
 array.sort(a, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 1, -2, -3, 4 ]
