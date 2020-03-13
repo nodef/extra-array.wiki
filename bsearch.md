@@ -24,8 +24,8 @@ array.bsearch(['G', 'KG', 'KG', 'MG'], 'g', (a, b, i) => a.toLowerCase().localeC
 
 ### references
 
-- [array-binsearch](https://www.npmjs.com/package/array-binsearch)
-- [binarysearch](https://www.npmjs.com/package/binarysearch)
+- [array-binsearch: @krisselden](https://www.npmjs.com/package/array-binsearch)
+- [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
 [sorted]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
 [closest]: https://github.com/nodef/extra-array/wiki/bsearchc
