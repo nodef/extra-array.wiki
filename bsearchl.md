@@ -2,7 +2,7 @@ Binary searches closest value in [sorted] array.
 > Alternatives: [default], [closest], [left], [right].
 
 ```javascript
-array.bsearch(x, v, fn);
+array.bsearchl(x, v, fn);
 // x:  an array (sorted)
 // v:  value to find
 // fn: compare function (a, b)
@@ -12,16 +12,16 @@ array.bsearch(x, v, fn);
 ```javascript
 const array = require('extra-array');
 
-array.bsearchc([1, 3, 5, 7], 5);
+array.bsearchl([1, 3, 5, 7], 5);
 // 2                  ^ found
 
-array.bsearchc([1, 3, 5, 7], 4);
+array.bsearchl([1, 3, 5, 7], 4);
 // 2                  ^ closest
 
-array.bsearchc([4, 4, 4, 4], 4);
+array.bsearchl([4, 4, 4, 4], 4);
 // 2                  ^ not left/right most
 
-array.bsearchc(['b', 'KB', 'MB', 'GB'], 'kB', (a, b) => {
+array.bsearchl(['b', 'KB', 'MB', 'GB'], 'kB', (a, b) => {
   return a.toLowerCase().localeCompare(b.toLowerCase());
 });
 // 1                  ^ case insensitive
