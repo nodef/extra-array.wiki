@@ -1,7 +1,7 @@
 Builds array from a seed value (dual to foldr).
 
 ```javascript
-array.unfoldr(x, fn);
+array.unfoldr(x, fn, v);
 // fn: unreduce fn (v, i, x)
 // v:  initial value of accumulator
 // --> built array
