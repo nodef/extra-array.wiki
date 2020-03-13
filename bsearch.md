@@ -12,14 +12,16 @@ array.bsearch(x, v, fn);
 ```javascript
 const array = require('extra-array');
 
-array.bsearch([21, 42, 91, 91], 42);
-// 1
+array.bsearch([1, 3, 5, 7], 5);
+// 2
 
-array.bsearch([21, 42, 91, 91], 42, (a, b) => a===b? 0 : (a<b? -1:1));
-// 1
+array.bsearch([1, 3, 5, 7], 4);
+// 2
 
-array.bsearch(['G', 'KG', 'KG', 'MG'], 'g', (a, b, i) => a.toLowerCase().localeCompare(b.toLowerCase()));
-// -2 (-ve => not found, closest: ~(-2) = 1)
+array.bsearch(['b', 'KB', 'MB', 'GB'], 'kB', (a, b, i) => {
+  return a.toLowerCase().localeCompare(b.toLowerCase());
+});
+// 1
 ```
 
 ### references
