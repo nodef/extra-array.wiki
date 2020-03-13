@@ -1,4 +1,4 @@
-Binary searches closest value in [sorted] array.
+Binary searches leftmost value in [sorted] array.
 > Alternatives: [default], [closest], [left], [right].
 
 ```javascript
@@ -6,7 +6,7 @@ array.bsearchl(x, v, fn);
 // x:  an array (sorted)
 // v:  value to find
 // fn: compare function (a, b)
-// --> index of closest value
+// --> first index of value | ~(index of closest value)
 ```
 
 ```javascript
