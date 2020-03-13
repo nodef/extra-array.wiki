@@ -2,7 +2,7 @@ Binary searches value in [sorted] array.
 > Alternatives: [default], [closest], [left], [right].
 
 ```javascript
-array.bsearch(x, v, fn);
+array.bsearch(x, v, [fn]);
 // x:  an array (sorted)
 // v:  value to find
 // fn: compare function (a, b)
