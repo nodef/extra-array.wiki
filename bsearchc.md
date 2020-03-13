@@ -13,7 +13,7 @@ array.bsearch(x, v, fn);
 const array = require('extra-array');
 
 array.bsearchc([1, 3, 5, 7], 5);
-// 2                  ^
+// 2                  ^ found
 
 array.bsearchc([1, 3, 5, 7], 4);
 // 2                  ^ closest
