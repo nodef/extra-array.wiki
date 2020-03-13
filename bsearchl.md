@@ -1,32 +1,39 @@
-Get index of first value in [sorted] [array].
-> Use [binarySearch], if index of value is needed.
+Binary searches closest value in [sorted] array.
+> Alternatives: [default], [closest], [left], [right].
 
 ```javascript
-const binarySearch = require('@extra-array/binary-search.first');
-// binarySearch(<array>, <value>, [compare function], [this], [begin=0], [end])
-// -> <first index of value> | ~<index of closest value>
-
-binarySearch([21, 42, 91, 91], 91);
-// 2
-binarySearch([21, 42, 91, 91], 42, null, null, 2);
-// -3 (-ve => not found, closest: ~(-3) = 2)
-binarySearch([21, 42, 91, 91], 91, null, null, 2, 4);
-// 2
-
-binarySearch([21, 42, 42, 91], 42, (a, b) => a===b? 0:(a<b? -1:1));
-// 1
-binarySearch(['G', 'KG', 'KG', 'MG'], 'g', (a, b, i) => a.toLowerCase().localeCompare(b.toLowerCase()), null, 1);
-// -2 (-ve => not found, closest: ~(-2) = 1)
-binarySearch(['G', 'KG', 'KG', 'MG'], 'KG', (a, b, i, arr) => a.localeCompare(b), null, 1, 4);
-// 1
+array.bsearch(x, v, fn);
+// x:  an array (sorted)
+// v:  value to find
+// fn: compare function (a, b)
+// --> index of closest value
 ```
-> With [extra-array] try `Array.binarySearch.first()` instead.
-<br>
 
+```javascript
+const array = require('extra-array');
 
-[![extra-array](https://i.imgur.com/nwyrmkW.jpg)](https://www.npmjs.com/package/extra-array)
+array.bsearchc([1, 3, 5, 7], 5);
+// 2                  ^ found
 
-[extra-array]: https://www.npmjs.com/package/extra-array
+array.bsearchc([1, 3, 5, 7], 4);
+// 2                  ^ closest
+
+array.bsearchc([4, 4, 4, 4], 4);
+// 2                  ^ not left/right most
+
+array.bsearchc(['b', 'KB', 'MB', 'GB'], 'kB', (a, b) => {
+  return a.toLowerCase().localeCompare(b.toLowerCase());
+});
+// 1                  ^ case insensitive
+```
+
+### references
+
+- [array-binsearch: @krisselden](https://www.npmjs.com/package/array-binsearch)
+- [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+
 [sorted]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
-[array]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections
-[binarySearch]: https://www.npmjs.com/package/@extra-array/binary-search
+[default]: https://github.com/nodef/extra-array/wiki/bsearch
+[closest]: https://github.com/nodef/extra-array/wiki/bsearchc
+[left]: https://github.com/nodef/extra-array/wiki/bsearchl
+[right]: https://github.com/nodef/extra-array/wiki/bsearchr
