@@ -1,7 +1,7 @@
 Sorts based on map function (once per value).
 
 ```javascript
-array.sortOn(x, v, fn);
+array.sortOn(x, [fn], [ths]);
 // x:   an array
 // fn:  map function (v, i, x)
 // ths: this argument
