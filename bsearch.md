@@ -1,5 +1,5 @@
 Binary searches value in [sorted] array.
-> Alternatives: [closest], [left], [right].
+> Alternatives: [default], [closest], [left], [right].
 
 ```javascript
 array.bsearch(x, v, fn);
@@ -33,6 +33,7 @@ array.bsearch(['b', 'KB', 'MB', 'GB'], 'kB', (a, b, i) => {
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
 [sorted]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
+[default]: https://github.com/nodef/extra-array/wiki/bsearch
 [closest]: https://github.com/nodef/extra-array/wiki/bsearchc
 [left]: https://github.com/nodef/extra-array/wiki/bsearchl
 [right]: https://github.com/nodef/extra-array/wiki/bsearchr
