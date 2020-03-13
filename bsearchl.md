@@ -19,7 +19,7 @@ array.bsearchl([1, 3, 5, 7], 4);
 // -3 (~2)            ^ not found, closest
 
 array.bsearchl([4, 4, 4, 4], 4);
-// 0            ^ left most
+// 0            ^ leftmost
 
 array.bsearchl(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
   return a.toLowerCase().localeCompare(b.toLowerCase());
