@@ -1,7 +1,7 @@
 Sorts based on compare function (optional).
 
 ```javascript
-array.sort(x, fn);
+array.sort(x, [fn]);
 // x:  an array
 // fn: compare function (a, b)
 // --> sorted array
