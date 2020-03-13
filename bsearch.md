@@ -24,7 +24,7 @@ array.bsearch([4, 4, 4, 4], 4);
 array.bsearch(['b', 'KB', 'MB', 'GB'], 'kB', (a, b, i) => {
   return a.toLowerCase().localeCompare(b.toLowerCase());
 });
-// 1
+// 1 (case insensitive compare)
 ```
 
 ### references
