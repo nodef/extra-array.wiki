@@ -1,0 +1,22 @@
+Removes first value.
+
+```javascript
+array.shift(x);
+// x: an array
+// --> [value, array]
+```
+
+```javascript
+const array = require('extra-array');
+
+array.shift([1, 2, 3]);
+// [1, [2, 3]]
+
+array.shift([1, 2, 3, 4]);
+// [1, [2, 3, 4]]
+```
+
+### references
+
+- [Array.prototype.shift(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
+- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
