@@ -1,0 +1,26 @@
+Checks if array starts with a prefix.
+
+```javascript
+array.isPrefix(x, y);
+// x: an array
+// y: prefix?
+// --> true if prefix
+```
+
+```javascript
+const array = require('extra-array');
+
+var a = [1, 2, 3, 4];
+array.isPrefix(a, [1, 2, 3]);
+// true
+
+array.isPrefix(a, [1, 2]);
+// true
+
+array.isPrefix(a, [2, 1]);
+// false
+```
+
+### references
+
+- [Data.List.isPrefixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isPrefixOf)
