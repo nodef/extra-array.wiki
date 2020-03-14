@@ -14,13 +14,13 @@ var a = [1, 2, 3, 4];
 array.isSuffix(a, [2, 3, 4]);
 // true
 
-array.isSuffix(a, [2, 3]);
+array.isSuffix(a, [3, 4]);
 // true
 
-array.isSuffix(a, [3, 2]);
+array.isSuffix(a, [4, 3]);
 // false
 ```
 
 ### references
 
-- [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
+- [Data.List.isSuffixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSuffixOf)
