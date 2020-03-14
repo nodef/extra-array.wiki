@@ -4,7 +4,7 @@ Checks if array has a subsequence.
 array.isSubsequence(x, y);
 // x: an array
 // y: subsequence?
-// --> true if permutation
+// --> true if subsequence
 ```
 
 ```javascript
