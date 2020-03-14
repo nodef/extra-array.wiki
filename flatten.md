@@ -24,4 +24,4 @@ array.flatten(a, 2);
 ### references
 
 - [Array.prototype.flat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
-- [_.flatten()](https://lodash.com/docs/#flatten)
+- [_.flatten(): lodash](https://lodash.com/docs/#flatten)
