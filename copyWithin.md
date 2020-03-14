@@ -15,15 +15,13 @@ var a = [1, 2, 3, 4, 5];
 array.copyWithin(a, 3);
 // [1, 2, 3, 1, 2]
 
-array.compare(a, 3, 1);
+array.copyWithin(a, 3, 1);
 // [1, 2, 3, 2, 3]
 
-array.compare(a, 3, 1, 2);
+array.copyWithin(a, 3, 1, 2);
 // [1, 2, 3, 2, 5]
 ```
 
 ### references
 
-- [String.prototype.localeCompare(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare)
-- [string::compare: cplusplus](http://www.cplusplus.com/reference/string/string/compare/)
-- [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
+- [Array.prototype.copyWithin()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
