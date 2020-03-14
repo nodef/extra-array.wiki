@@ -14,10 +14,10 @@ var a = [1, 2, 3, 4];
 array.isSubsequence(a, [2, 3, 4]);
 // true
 
-array.isSubsequence(a, [2, 3]);
+array.isSubsequence(a, [2, 4]);
 // true
 
-array.isSubsequence(a, [3, 2]);
+array.isSubsequence(a, [4, 2]);
 // false
 ```
 
