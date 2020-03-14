@@ -1,7 +1,7 @@
 Inserts a value to an ordered array.
 
 ```javascript
-array.insert$(x, [fn], [ths]);
+array.insert$(x, v, [fn]);
 // x:  an array (updated)
 // v:  value to insert
 // fn: compare function (a, b)
