@@ -1,0 +1,22 @@
+Removes last value.
+
+```javascript
+array.pop(x);
+// x: an array
+// --> [value, array]
+```
+
+```javascript
+const array = require('extra-array');
+
+array.pop([1, 2, 3]);
+// [3, [1, 2]]
+
+array.pop([1, 2, 3, 4]);
+// [4, [1, 2, 3]]
+```
+
+### references
+
+- [Array.prototype.pop(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
+- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
