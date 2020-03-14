@@ -10,10 +10,10 @@ array.suffixes(x);
 const array = require('extra-array');
 
 [...array.suffixes([1, 2])];
-// [ [ 1, 2 ], [ 2 ] ]
+// [ [ 1, 2 ], [ 2 ], [] ]
 
 [...array.suffixes([1, 2, 3])];
-// [ [ 1, 2, 3 ], [ 2, 3 ], [ 3 ] ]
+// [ [ 1, 2, 3 ], [ 2, 3 ], [ 3 ], [] ]
 ```
 
 ### references
