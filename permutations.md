@@ -1,7 +1,7 @@
 Lists all possible arrangements.
 
 ```javascript
-array.permutations(x, y);
+array.permutations(x);
 // x: an array
 // --> ...permutations
 ```
