@@ -10,12 +10,12 @@ array.prefixes(x);
 const array = require('extra-array');
 
 [...array.prefixes([1, 2])];
-// [ [ 1, 2 ], [ 2 ] ]
+// [ [], [ 1 ], [ 1, 2 ] ]
 
 [...array.prefixes([1, 2, 3])];
-// [ [ 1, 2, 3 ], [ 2, 3 ], [ 3 ] ]
+// [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ] ]
 ```
 
 ### references
 
-- [Data.List.tails: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tails)
+- [Data.List.inits: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:inits)
