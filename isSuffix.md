@@ -1,0 +1,26 @@
+Checks if array ends with a suffix.
+
+```javascript
+array.isSuffix(x, y);
+// x: an array
+// y: suffix?
+// --> true if suffix
+```
+
+```javascript
+const array = require('extra-array');
+
+var a = [1, 2, 3, 4];
+array.isSuffix(a, [2, 3, 4]);
+// true
+
+array.isSuffix(a, [2, 3]);
+// true
+
+array.isSuffix(a, [3, 2]);
+// false
+```
+
+### references
+
+- [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
