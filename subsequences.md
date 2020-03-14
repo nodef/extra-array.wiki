@@ -1,7 +1,7 @@
 Lists all possible partial sequences.
 
 ```javascript
-array.subsequences(x, y);
+array.subsequences(x);
 // x: an array
 // --> ...subsequences
 ```
