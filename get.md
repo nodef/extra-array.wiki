@@ -1,4 +1,4 @@
-Flattens nested array to given depth.
+Gets value at index (+ve, -ve).
 
 ```javascript
 array.get(x, i);
