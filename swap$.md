@@ -29,4 +29,5 @@ array.swap$(a, 0, 0);
 
 ### references
 
-- [arr-rotate: @kevva](https://www.npmjs.com/package/arr-rotate)
+- [Collections.swap(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
+- [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
