@@ -22,5 +22,4 @@ array.range(0, -5, -2);
 
 ### references
 
-- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
-- [Array.prototype.fill(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
+- [range(): Pyhton](https://docs.python.org/3/library/functions.html#func-range)
