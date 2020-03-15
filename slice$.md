@@ -1,0 +1,24 @@
+Keeps only the selected region.
+
+```javascript
+array.slice$(x, [i], [I]);
+// x: an array
+// i: start index (0)
+// I: end index   (x.length)
+// --> x
+```
+
+```javascript
+const array = require('extra-array');
+
+var a = [1, 2, 3, 4, 5];
+array.slice$(a, 2);
+// [3, 4, 5]
+
+array.slice$(a, 2, 4);
+// [3, 4]
+```
+
+### references
+
+- [Array.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
