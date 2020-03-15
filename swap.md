@@ -1,0 +1,27 @@
+Exchanges two values.
+
+```javascript
+array.swap(x, i, j);
+// x: an array
+// i: an index
+// j: another index
+```
+
+```javascript
+const array = require('extra-array');
+
+var a = [1, 2, 3, 4];
+array.swap(a, 0, 1);
+// [2, 1, 3, 4]
+
+array.swap$(a, 0, -1);
+// [4, 2, 3, 1]
+
+array.swap$(a, 0, 0);
+// [1, 2, 3, 4]
+```
+
+### references
+
+- [Collections.swap(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
+- [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
