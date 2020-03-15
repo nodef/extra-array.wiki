@@ -20,3 +20,4 @@ array.repeat(a, 3);
 ### references
 
 - [String.prototype.repeat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat)
+- [Collections.nCopies(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#nCopies(int,%20T))
