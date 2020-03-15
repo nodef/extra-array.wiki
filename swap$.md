@@ -2,7 +2,7 @@ Exchanges two values.
 
 ```javascript
 array.swap$(x, i, j);
-// x: an array
+// x: an array (updated)
 // i: an index
 // j: another index
 // --> x
