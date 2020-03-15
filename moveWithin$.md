@@ -1,24 +1,25 @@
 Moves part of array within.
 
 ```javascript
-array.copyWithin(x, j, [i], [I]);
+array.moveWithin$(x, j, [i], [I]);
 // x: an array
-// j: write index
-// i: read start index (0)
-// I: read end index   (x.length)
+// j: insert index
+// i: delete start index (0)
+// I: delete end index   (x.length)
+// --> x
 ```
 
 ```javascript
 const array = require('extra-array');
 
 var a = [1, 2, 3, 4, 5];
-array.copyWithin(a, 3);
+array.moveWithin$(a, 3);
 // [1, 2, 3, 1, 2]
 
-array.copyWithin(a, 3, 1);
+array.moveWithin$(a, 3, 1);
 // [1, 2, 3, 2, 3]
 
-array.copyWithin(a, 3, 1, 2);
+array.moveWithin$(a, 3, 1, 2);
 // [1, 2, 3, 2, 5]
 ```
 
