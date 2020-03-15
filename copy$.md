@@ -1,11 +1,13 @@
-Keeps only the selected region.
+Copies part of array to another.
 
 ```javascript
-array.slice$(x, [i], [I]);
-// x: an array
-// i: start index (0)
-// I: end index   (x.length)
-// --> x
+array.copy$(x, y, [j], [i], [I]);
+// x: target array (updated)
+// y: source array
+// j: write index (0)
+// i: read start index (0)
+// I: read end index (x.length)
+// --> y
 ```
 
 ```javascript
