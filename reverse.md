@@ -17,3 +17,4 @@ array.reverse([1, 2, 3, 4]);
 
 - [Array.prototype.reverse(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+- [Collections.reverse(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#reverse(java.util.List))
