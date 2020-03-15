@@ -21,4 +21,4 @@ a;
 
 ### references
 
-- [ArrayList.set(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#set(int,%20E))
+- [List.set(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
