@@ -11,14 +11,14 @@ array.isEqual(x, y, [fn]);
 ```javascript
 const array = require('extra-array');
 
-array.isEqual([1], [1]);
-// true
-
 array.isEqual([1, 2], [1, 2]);
 // true
 
-array.isEqual([1, 2], [2, 1]);
+array.isEqual([1, 2], [11, 12]);
 // false
+
+array.isEqual([1, 2], [11, 12], (a, b) => (a % 10) - (b % 10));
+// true
 ```
 
 ### references
