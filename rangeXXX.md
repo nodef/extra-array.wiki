@@ -1,24 +1,26 @@
-Return evenly spaced values within a given interval, like [arange()].
+Returns evenly spaced values within given interval.
 
 ```javascript
-const arange = require('@extra-array/arange');
-// arange(<start>, <stop>, [step=1], [target=[]], [at])
-// -> <target>
-
-arange(0, 3);
-// [0, 1, 2]
-arange(0, -4, -2);
-// [0, -2]
-arange(0, -4, -2, [10, 11]);
-// [10, 11, 0, -2]
-arange(0, -4, -2, [10, 11], 1);
-// [10, 0, -2]
+array.range(v, V, [stp]);
+// v:   start of interval
+// V:   end of interval (excluding)
+// stp: spacing between values (1)
 ```
-> With [extra-array] try `Array.arange()` instead.
-<br>
 
+```javascript
+const array = require('extra-array');
 
-[![extra-array](https://i.imgur.com/nwyrmkW.jpg)](https://www.npmjs.com/package/extra-array)
+array.range(0, 5);
+// [0, 1, 2, 3, 4]
 
-[extra-array]: https://www.npmjs.com/package/extra-array
-[arange()]: https://docs.scipy.org/doc/numpy-1.13.0/reference/generated/numpy.arange.html
+array.range(0, 5, 2);
+// [0, 2, 4];
+
+array.range(0, -5, -2);
+// [0, -2, -4];
+```
+
+### references
+
+- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+- [Array.prototype.fill(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
