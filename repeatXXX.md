@@ -1,26 +1,22 @@
-Repeat [array] n times, like [String.repeat()].
+Repeats an array gives times.
 
 ```javascript
-const repeat = require('@extra-array/repeat');
-// repeat(<array>, [times=1], [begin=0], [end], [target=[]], [at])
-
-repeat(['a', 'b'], 3);
-// ['a', 'b', 'a', 'b', 'a', 'b']
-repeat(['a', 'b', 'c', 'd'], 2, 1);
-// ['b', 'c', 'd', 'b', 'c', 'd']
-repeat(['a', 'b', 'c', 'd'], 2, 1, 3);
-// ['b', 'c', 'b', 'c']
-repeat(['a', 'b', 'c', 'd'], 2, 1, 3, ['z', 'y']);
-// ['z', 'y', 'b', 'c', 'b', 'c']
-repeat(['a', 'b', 'c', 'd'], 2, 1, 3, ['z', 'y'], 1);
-// ['z', 'b', 'c', 'b', 'c']
+array.repeat(x, n)
+// x: an array
+// n: times
 ```
-> With [extra-array] try `Array.repeat()` instead.
-<br>
 
+```javascript
+const array = require('@extra-array');
 
-[![extra-array](https://i.imgur.com/nwyrmkW.jpg)](https://www.npmjs.com/package/extra-array)
+var a = [1, 2];
+array.repeat(a, 2);
+// [1, 2, 1, 2]
 
-[extra-array]: https://www.npmjs.com/package/extra-array
-[array]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections
-[String.repeat()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat
+array.repeat(a, 3);
+// [1, 2, 1, 2, 1, 2]
+```
+
+### references
+
+- [String.repeat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat)
