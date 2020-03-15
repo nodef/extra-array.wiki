@@ -7,7 +7,7 @@ array.repeat(x, n)
 ```
 
 ```javascript
-const array = require('@extra-array');
+const array = require('extra-array');
 
 var a = [1, 2];
 array.repeat(a, 2);
