@@ -1,0 +1,32 @@
+Copies part of array to another.
+
+```javascript
+array.copy(x, y, [j], [i], [I]);
+// x: target array
+// y: source array
+// j: write index (0)
+// i: read start index (0)
+// I: read end index (x.length)
+```
+
+```javascript
+const array = require('extra-array');
+
+var a = [1, 2, 3, 4, 5];
+var b = [10, 20, 30];
+array.copy(a, b);
+// [10, 20, 30, 4, 5]
+
+array.copy(a, b, 1);
+// [1, 10, 20, 30, 5]
+
+array.copy(a, b, 1, 1);
+// [1, 20, 30, 4, 5]
+
+array.copy(a, b, 1, 1, 2);
+// [1, 20, 3, 4, 5]
+```
+
+### references
+
+- [Array.prototype.copyWithin(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
