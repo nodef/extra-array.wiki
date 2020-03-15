@@ -1,0 +1,28 @@
+Moves part of array within.
+
+```javascript
+array.copyWithin(x, j, [i], [I]);
+// x: an array
+// j: write index
+// i: read start index (0)
+// I: read end index   (x.length)
+```
+
+```javascript
+const array = require('extra-array');
+
+var a = [1, 2, 3, 4, 5];
+array.copyWithin(a, 3);
+// [1, 2, 3, 1, 2]
+
+array.copyWithin(a, 3, 1);
+// [1, 2, 3, 2, 3]
+
+array.copyWithin(a, 3, 1, 2);
+// [1, 2, 3, 2, 5]
+```
+
+### references
+
+- [Array.prototype.copyWithin(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
+- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
