@@ -14,10 +14,10 @@ var a = [1, 2, 3, 4];
 array.swap(a, 0, 1);
 // [2, 1, 3, 4]
 
-array.swap$(a, 0, -1);
+array.swap(a, 0, -1);
 // [4, 2, 3, 1]
 
-array.swap$(a, 0, 0);
+array.swap(a, 0, 0);
 // [1, 2, 3, 4]
 ```
 
