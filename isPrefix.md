@@ -25,3 +25,4 @@ array.isPrefix(a, [2, 1]);
 
 - [Data.List.isPrefixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isPrefixOf)
 - [String.prototype.startsWith(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith)
+- [array-starts-with: @oprogramador](https://www.npmjs.com/package/array-starts-with)
