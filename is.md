@@ -1,24 +1,25 @@
-Check if value is [array], like [Array.isArray()].
+Checks if value is array.
 
 ```javascript
-const is = require('@extra-array/is');
-// is(<value>)
+array.is(v);
+// v: value
+// --> true if array
+```
 
-is([5, 12, 14, 9, 14, 15]);
+```javascript
+const array = require('extra-array');
+
+array.is([1, 2]);
 // true
-is(['e', 'l', 'n', 'i', 'n', 'o']);
+
+array.is([]);
 // true
-is(new Set([5, 12, 14, 9, 14, 15]));
-// false
-is({array: true});
+
+array.is(new Set([1, 2]));
 // false
 ```
-> With [extra-array] try `Array.is()` instead.
-<br>
 
+### references
 
-[![extra-array](https://i.imgur.com/nwyrmkW.jpg)](https://www.npmjs.com/package/extra-array)
-
-[extra-array]: https://www.npmjs.com/package/extra-array
-[array]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections
-[Array.isArray()]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray
+- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+- [Array.prototype.fill(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
