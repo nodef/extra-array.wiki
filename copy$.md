@@ -36,4 +36,5 @@ array.copy$(a, b, 1, 1, 2);
 
 ### references
 
+- [Collections.copy(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
 - [Array.prototype.copyWithin(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
