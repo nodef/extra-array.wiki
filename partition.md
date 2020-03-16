@@ -5,7 +5,7 @@ array.partition(x, fn, [ths]);
 // x:   an array
 // fn:  test function (v, i, x)
 // ths: this argument
-// --> [satisfies, doesnt]
+// --> [[...satisfies], [...doesnt]]
 ```
 
 ```javascript
