@@ -1,7 +1,7 @@
 Splits array into values, which do/dont satisfy the test.
 
 ```javascript
-array.partition(x, [n]);
+array.partition(x, fn, [ths]);
 // x:   an array
 // fn:  test function (v, i, x)
 // ths: this argument
