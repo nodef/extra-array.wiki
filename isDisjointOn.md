@@ -2,9 +2,10 @@ Checks if arrays have no value in common.
 
 ```javascript
 array.isDisjointOn(x, y, [fn], [ths]);
-// x:  an array
-// y:  another array
-// fn: compare function (a, b)
+// x:   an array
+// y:   another array
+// fn:  map function (v, i, x)
+// ths: this argument
 // --> true if disjoint
 ```
 
