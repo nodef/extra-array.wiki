@@ -1,27 +1,24 @@
-Copies part of array within.
+Counts occurrences of a value.
 
 ```javascript
-array.copyWithin(x, j, [i], [I]);
-// x: an array
-// j: write index
-// i: read start index (0)
-// I: read end index   (x.length)
+array.count(x, j, [i], [I]);
+// x:  an array
+// v:  value
+// fn: compare function (a, b)
+// --> occurrences
 ```
 
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-array.copyWithin(a, 3);
-// [1, 2, 3, 1, 2]
+var x = [1, 1, 2, 2, 4];
+array.count(a, 2);
+// 3
 
-array.copyWithin(a, 3, 1);
-// [1, 2, 3, 2, 3]
-
-array.copyWithin(a, 3, 1, 2);
-// [1, 2, 3, 2, 5]
+array.count(x, 3, (a, b) => a < b);
+// 4
 ```
 
 ### references
 
-- [Array.prototype.copyWithin(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
+- [count-array-values: @zeke](https://www.npmjs.com/package/count-array-values)
