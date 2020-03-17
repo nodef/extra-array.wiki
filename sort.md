@@ -4,7 +4,6 @@ Arranges values in an order.
 array.sort(x, [fn]);
 // x:  an array
 // fn: compare function (a, b)
-// --> sorted array
 ```
 
 ```javascript
