@@ -1,9 +1,11 @@
 Checks if array ends with a suffix.
 
 ```javascript
-array.isSuffix(x, y);
-// x: an array
-// y: suffix?
+array.isSuffixOn(x, y);
+// x:   an array
+// y:   suffix?
+// fn:  map function (v, i, x)
+// ths: this argument
 // --> true if suffix
 ```
 
