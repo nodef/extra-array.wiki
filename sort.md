@@ -1,4 +1,4 @@
-Sorts based on compare function (optional).
+Arranges values in an order.
 
 ```javascript
 array.sort(x, [fn]);
