@@ -4,7 +4,7 @@ Binary searches rightmost value in [sorted] array.
 ```javascript
 array.bsearchRight(x, v, [fn]);
 // x:  an array (sorted)
-// v:  value to find
+// v:  search value
 // fn: compare function (a, b)
 // --> last index of value | ~(index of closest value)
 ```
