@@ -1,7 +1,7 @@
 Checks if array has a subsequence.
 
 ```javascript
-array.isSubsequence(x, y);
+array.isSubsequence(x, y, [fn]);
 // x:  an array
 // y:  subsequence?
 // fn: compare function (a, b)
