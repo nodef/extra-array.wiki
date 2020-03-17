@@ -2,7 +2,7 @@ Gets value at index (+ve, -ve).
 
 ```javascript
 array.get(x, i);
-// x: a nested array
+// x: an array
 // i: index (-ve: from right)
 // --> value
 ```
