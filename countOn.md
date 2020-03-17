@@ -13,11 +13,12 @@ array.countOn(x, v, [fn], [ths]);
 const array = require('extra-array');
 
 var x = [1, 1, 2, 2, 4];
-array.countOn(a, 2);
-// 3
+array.countOn(x, 2);
+// 2           ^  ^
 
-array.countOn(x, 3, (a, b) => a < b);
-// 4
+var x = [1, 1, 2, 2, 4];
+array.countOn(x, 3, v => v % 2);
+// 2     ^  ^
 ```
 
 ### references
