@@ -2,8 +2,10 @@ Checks if array contains an infix.
 
 ```javascript
 array.isInfix(x, y);
-// x: an array
-// y: infix?
+// x:   an array
+// y:   infix?
+// fn:  map function (v, i, x)
+// ths: this argument
 // --> true if infix
 ```
 
