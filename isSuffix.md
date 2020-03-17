@@ -2,8 +2,9 @@ Checks if array ends with a suffix.
 
 ```javascript
 array.isSuffix(x, y);
-// x: an array
-// y: suffix?
+// x:  an array
+// y:  suffix?
+// fn: compare function (a, b)
 // --> true if suffix
 ```
 
