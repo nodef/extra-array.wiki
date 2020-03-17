@@ -2,8 +2,9 @@ Checks if array has a subsequence.
 
 ```javascript
 array.isSubsequence(x, y);
-// x: an array
-// y: subsequence?
+// x:  an array
+// y:  subsequence?
+// fn: compare function (a, b)
 // --> true if subsequence
 ```
 
