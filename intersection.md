@@ -20,4 +20,5 @@ array.intersection(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
 
 ### references
 
-- [Data.List.init: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
+- [Data.Set.intersection(): Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
+- [Set.intersection(): Python](https://www.programiz.com/python-programming/methods/set/intersection)

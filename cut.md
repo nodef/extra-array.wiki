@@ -20,4 +20,10 @@ array.cut(x, [0, 4]);
 
 ### references
 
-- [Array.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Data.List.splitAt(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
+- [Data.List.takeWhile(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:takeWhile)
+- [Data.List.takeWhileEnd(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:takeWhileEnd)
+- [Data.List.dropWhile(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:dropWhile)
+- [Data.List.dropWhileEnd(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:dropWhileEnd)
+- [Data.List.span(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:span)
+- [Data.List.break(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:break)

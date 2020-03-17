@@ -25,4 +25,5 @@ array.isDisjointOn(x, [-2, -5], v => Math.abs(v));
 
 ### references
 
-- [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
+- [Data.Set.disjoint(): Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
+- [Set.isdisjoint(): Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)

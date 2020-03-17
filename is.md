@@ -21,5 +21,4 @@ array.is(new Set([1, 2]));
 
 ### references
 
-- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
-- [Array.prototype.fill(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
+- [Array.isArray(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray)

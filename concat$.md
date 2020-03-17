@@ -24,3 +24,7 @@ array.concat$(x, y, y);
 //   5, 6, 5, 6
 // ]
 ```
+
+### references
+
+- [Array.prototype.concat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)

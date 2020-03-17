@@ -22,4 +22,5 @@ array.uniqueOn(x, v => Math.abs(v));
 
 ### references
 
-- [Data.List.unfoldr: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:unfoldr)
+- [_.uniq(): lodash](https://lodash.com/docs/4.17.15#uniq)
+- [Data.List.nub(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:nub)

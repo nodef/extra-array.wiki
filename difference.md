@@ -23,4 +23,6 @@ array.difference(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 
 ### references
 
-- [Array.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Data.List.\\(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
+- [Data.Set.difference(): Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
+- [Set.difference(): Python](https://www.programiz.com/python-programming/methods/set/difference)
