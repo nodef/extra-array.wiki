@@ -1,7 +1,7 @@
 Counts occurrences of a value.
 
 ```javascript
-array.count(x, v, [fn], [ths]);
+array.countOn(x, v, [fn], [ths]);
 // x:   an array
 // v:   value
 // fn:  map function (v, i, x)
@@ -13,10 +13,10 @@ array.count(x, v, [fn], [ths]);
 const array = require('extra-array');
 
 var x = [1, 1, 2, 2, 4];
-array.count(a, 2);
+array.countOn(a, 2);
 // 3
 
-array.count(x, 3, (a, b) => a < b);
+array.countOn(x, 3, (a, b) => a < b);
 // 4
 ```
 
