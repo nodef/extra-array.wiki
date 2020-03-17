@@ -11,18 +11,15 @@ array.sortOn$(x, [fn], [ths]);
 ```javascript
 const array = require('extra-array');
 
-var a = [-3, -2, 1, 4];
-array.sortOn$(a, v => Math.abs(v));
+var x = [-3, -2, 1, 4];
+array.sortOn$(x, v => Math.abs(v));
 // [ 1, -2, -3, 4 ]
 
-a;
+x;
 // [ 1, -2, -3, 4 ]
 
-var b = ['B', 'D', 'a', 'c'];
-array.sortOn$(b, v => v.toLowerCase());
-// [ 'a', 'B', 'c', 'D' ]
-
-b;
+var x = ['B', 'D', 'a', 'c'];
+array.sortOn$(x, v => v.toLowerCase());
 // [ 'a', 'B', 'c', 'D' ]
 ```
 

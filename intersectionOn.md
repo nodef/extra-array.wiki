@@ -11,11 +11,12 @@ array.intersectionOn(x, y, [fn], [ths]);
 ```javascript
 const array = require('extra-array');
 
-array.init([1, 2, 3]);
-// [1, 2]
+var x = [1, 2, 3, 4];
+array.intersectionOn(x, [2, 3, 5]);
+// [2, 3]
 
-array.init([1]);
-// []
+array.intersectionOn(x, [-2, -3, -5], v => Math.abs(v));
+// [2, 3]
 ```
 
 ### references

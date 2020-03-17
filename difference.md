@@ -10,19 +10,15 @@ array.difference(x, y, [fn]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-array.slice$(a, 2);
-// [3, 4, 5]
+var x = [1, 2, 3, 4, 5];
+array.difference(x, [2, 4]);
+// [1, 3, 5]
 
-a;
-// [3, 4, 5]
+array.difference(x, [-2, -4]);
+// [1, 2, 3, 4, 5]
 
-var b = [1, 2, 3, 4, 5];
-array.slice$(b, 2, 4);
-// [3, 4]
-
-b;
-// [3, 4]
+array.difference(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
+// [1, 3, 5]
 ```
 
 ### references

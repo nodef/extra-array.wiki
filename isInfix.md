@@ -11,15 +11,15 @@ array.isInfix(x, y, [fn]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.isInfix(a, [1, 2, 3]);
+var x = [1, 2, 3, 4];
+array.isInfix(x, [2, 3]);
 // true
 
-array.isInfix(a, [2, 3]);
-// true
-
-array.isInfix(a, [3, 2]);
+array.isInfix(x, [-2, -3]);
 // false
+
+array.isInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
+// true
 ```
 
 ### references

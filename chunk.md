@@ -10,13 +10,11 @@ array.chunk(x, [n]);
 ```javascript
 const array = require('extra-array');
 
-array.chunk([1, 2, 3, 4], 2);
-// [ [ 1, 2 ], [ 3, 4 ] ]
-
-array.chunk([1, 2, 3, 4, 5], 2);
+var x = [1, 2, 3, 4, 5];
+array.chunk(x, 2);
 // [ [ 1, 2 ], [ 3, 4 ], [ 5 ] ]
 
-array.chunk([1, 2, 3, 4, 5], 3);
+array.chunk(x, 3);
 // [ [ 1, 2, 3 ], [ 4, 5 ] ]
 ```
 

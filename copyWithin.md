@@ -11,14 +11,14 @@ array.copyWithin(x, j, [i], [I]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-array.copyWithin(a, 3);
+var x = [1, 2, 3, 4, 5];
+array.copyWithin(x, 3);
 // [1, 2, 3, 1, 2]
 
-array.copyWithin(a, 3, 1);
+array.copyWithin(x, 3, 1);
 // [1, 2, 3, 2, 3]
 
-array.copyWithin(a, 3, 1, 2);
+array.copyWithin(x, 3, 1, 2);
 // [1, 2, 3, 2, 5]
 ```
 

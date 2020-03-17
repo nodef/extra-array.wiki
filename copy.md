@@ -12,18 +12,18 @@ array.copy(x, y, [j], [i], [I]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-var b = [10, 20, 30];
-array.copy(a, b);
+var x = [1, 2, 3, 4, 5];
+var y = [10, 20, 30];
+array.copy(x, y);
 // [10, 20, 30, 4, 5]
 
-array.copy(a, b, 1);
+array.copy(x, y, 1);
 // [1, 10, 20, 30, 5]
 
-array.copy(a, b, 1, 1);
+array.copy(x, y, 1, 1);
 // [1, 20, 30, 4, 5]
 
-array.copy(a, b, 1, 1, 2);
+array.copy(x, y, 1, 1, 2);
 // [1, 20, 3, 4, 5]
 ```
 

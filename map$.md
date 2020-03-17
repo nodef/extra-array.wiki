@@ -11,11 +11,11 @@ array.map$(x, fn, [ths]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.map$(a, v => v * 2);
+var x = [1, 2, 3, 4];
+array.map$(x, v => v * 2);
 // [2, 4, 6, 8]
 
-a;
+x;
 // [2, 4, 6, 8]
 ```
 

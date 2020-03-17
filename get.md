@@ -10,14 +10,11 @@ array.get(x, i);
 ```javascript
 const array = require('extra-array');
 
-var a = [2, 4, 6, 8];
-array.get(a, 0);
-// 2
-
-array.get(a, 1);
+var x = [2, 4, 6, 8];
+array.get(x, 1);
 // 4
 
-array.get(a, -1);
+array.get(x, -1);
 // 8
 ```
 

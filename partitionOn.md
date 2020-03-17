@@ -11,11 +11,13 @@ array.partitionOn(x, [fn], [ths]);
 ```javascript
 const array = require('extra-array');
 
-array.partition([1, 2, 3, 4], v => v % 2 == 0);
-// [ [ 2, 4 ], [ 1, 3 ] ]
+var x = [1, 2, 3, 4];
+array.partitionOn(x, v => v % 2 == 0);
+// write here
 
-array.partition([1, 2, 3, 4, 5], v => v % 2 == 1);
-// [ [ 1, 3, 5 ], [ 2, 4 ] ]
+var x = [1, 2, 3, 4, 5];
+array.partitionOn(x, v => v % 2 == 1);
+// write here
 ```
 
 ### references

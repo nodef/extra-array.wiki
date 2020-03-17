@@ -11,12 +11,16 @@ array.set$(x, i, v);
 ```javascript
 const array = require('extra-array');
 
-var a = [2, 4, 6, 8];
-array.set$(a, 1, -4);
+var x = [2, 4, 6, 8];
+array.set$(x, 1, -4);
 // [2, -4, 6, 8]
 
-a;
+x;
 // [2, -4, 6, 8]
+
+var x = [2, 4, 6, 8];
+array.set$(x, -1, -8);
+// [2, 4, 6, -8]
 ```
 
 ### references

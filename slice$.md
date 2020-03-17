@@ -11,18 +11,15 @@ array.slice$(x, [i], [I]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-array.slice$(a, 2);
+var x = [1, 2, 3, 4, 5];
+array.slice$(x, 2);
 // [3, 4, 5]
 
-a;
+x;
 // [3, 4, 5]
 
-var b = [1, 2, 3, 4, 5];
-array.slice$(b, 2, 4);
-// [3, 4]
-
-b;
+var x = [1, 2, 3, 4, 5];
+array.slice$(x, 2, 4);
 // [3, 4]
 ```
 

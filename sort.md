@@ -9,18 +9,18 @@ array.sort(x, [fn]);
 ```javascript
 const array = require('extra-array');
 
-var a = [-2, -3, 1, 4];
-array.sort(a);
+var x = [-2, -3, 1, 4];
+array.sort(x);
 // [ -3, -2, 1, 4 ]
 
-array.sort(a, (a, b) => Math.abs(a) - Math.abs(b));
+array.sort(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 1, -2, -3, 4 ]
 
-var b = ['D', 'B', 'a', 'c'];
-array.sort(b);
+var x = ['D', 'B', 'a', 'c'];
+array.sort(x);
 // [ 'B', 'D', 'a', 'c' ]
 
-array.sort(b, (a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
+array.sort(x, (a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
 // [ 'a', 'B', 'c', 'D' ]
 ```
 

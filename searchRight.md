@@ -11,19 +11,13 @@ array.searchRight(x, v, [fn]);
 ```javascript
 const array = require('extra-array');
 
-array.bsearch([1, 3, 5, 7], 5);
-// 2                 ^ found
+var x = [1, 2, 3, 2, 5];
+array.searchRight(x, 2);
+// 3              ^
 
-array.bsearch([1, 3, 5, 7], 4);
-// -3 (~2)           ^ not found, closest
-
-array.bsearch([4, 4, 4, 4], 4);
-// 0           ^ leftmost
-
-array.bsearch(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
-  return a.toLowerCase().localeCompare(b.toLowerCase());
-});
-// 2                       ^ case insensitive
+var x = [1, 2, 3, -2, 5];
+array.searchRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
+// 3               ^
 ```
 
 ### references

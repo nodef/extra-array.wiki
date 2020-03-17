@@ -11,10 +11,12 @@ array.partition(x, fn, [ths]);
 ```javascript
 const array = require('extra-array');
 
-array.partition([1, 2, 3, 4], v => v % 2 == 0);
+var x = [1, 2, 3, 4];
+array.partition(x, v => v % 2 == 0);
 // [ [ 2, 4 ], [ 1, 3 ] ]
 
-array.partition([1, 2, 3, 4, 5], v => v % 2 == 1);
+var x = [1, 2, 3, 4, 5];
+array.partition(x, v => v % 2 == 1);
 // [ [ 1, 3, 5 ], [ 2, 4 ] ]
 ```
 

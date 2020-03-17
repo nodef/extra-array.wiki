@@ -10,21 +10,15 @@ array.concat$(x, ...ys);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2];
-array.concat$(a, [3,  4]);
+var x = [1, 2];
+array.concat$(x, [3,  4]);
 // [1, 2, 3, 4]
 
-a;
+x;
 // [1, 2, 3, 4]
 
-var s = new Set([5, 6]);
-array.concat$(a, s, s);
-// [
-//   1, 2, 3, 4,
-//   5, 6, 5, 6
-// ]
-
-a;
+var y = [5, 6];
+array.concat$(x, y, y);
 // [
 //   1, 2, 3, 4,
 //   5, 6, 5, 6

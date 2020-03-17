@@ -11,14 +11,18 @@ array.compare(x, y, [fn]);
 ```javascript
 const array = require('extra-array');
 
-array.compare([1], [1, 2]);
+var x = [1, 2];
+array.compare(x, [1, 2, 3]);
 // -1
 
-array.compare([1, 2], [1, 2]);
+array.compare(x, [1, 2]);
 // 0
 
-array.compare([1, 2], [1, 1]);
+array.compare(x, [1, -2]);
 // 1
+
+array.compare(x, [1, -2], (a, b) => Math.abs(a) - Math.abs(b));
+// 0
 ```
 
 ### references

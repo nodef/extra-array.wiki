@@ -11,15 +11,15 @@ array.isSuffix(x, y, [fn]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.isSuffix(a, [2, 3, 4]);
+var x = [1, 2, 3, 4];
+array.isSuffixOn(x, [3, 4]);
 // true
 
-array.isSuffix(a, [3, 4]);
-// true
-
-array.isSuffix(a, [4, 3]);
+array.isSuffixOn(x, [-3, -4]);
 // false
+
+array.isSuffixOn(x, [-3, -4], (a, b) => Math.abs(a) - Math.abs(b));
+// true
 ```
 
 ### references

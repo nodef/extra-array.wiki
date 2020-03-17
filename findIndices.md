@@ -11,11 +11,13 @@ array.findIndices(x, fn, [ths]);
 ```javascript
 const array = require('extra-array');
 
-array.findIndices([1, 2, 3, 4], v => v % 2 == 0);
-// [1, 3]
+var x = [1, 2, 3, 4, 5];
+array.findIndices(x, v => v % 2 == 0);
+// [1, 3]   ^     ^
 
-array.findIndices([1, 2, 3, 4, 5], v => v % 2 == 1);
-// [0, 2, 4]
+var x = [1, 2, 3, 4, 5];
+array.findIndices(x, v => v % 2 == 1);
+// [0, 2, 4]   ^     ^
 ```
 
 ### references

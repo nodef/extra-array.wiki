@@ -12,14 +12,14 @@ array.splice(x, i, [n], ...vs);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-array.splice(a, 2);
+var x = [1, 2, 3, 4, 5];
+array.splice(x, 2);
 // [1, 2]
 
-array.splice(a, 2, 2);
+array.splice(x, 2, 2);
 // [1, 2, 5];
 
-array.splice(a, 2, 2, 30, 40);
+array.splice(x, 2, 2, 30, 40);
 // [1, 2, 30, 40, 5];
 ```
 

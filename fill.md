@@ -12,7 +12,7 @@ array.fill(x, v, [i], [I]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
+var x = [1, 2, 3, 4];
 array.fill(a, 2);
 // [2, 2, 2, 2]
 

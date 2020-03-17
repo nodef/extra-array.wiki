@@ -10,14 +10,14 @@ array.flatten(x, [dep]);
 ```javascript
 const array = require('extra-array');
 
-var a = [[1, 2], [3, [4, [5]]]];
-array.flatten(a);
+var x = [[1, 2], [3, [4, [5]]]];
+array.flatten(x);
 // [1, 2, 3, 4, 5]
 
-array.flatten(a, 1);
+array.flatten(x, 1);
 // [1, 2, 3, [4, [5]]]
 
-array.flatten(a, 2);
+array.flatten(x, 2);
 // [1, 2, 3, 4, [5]]
 ```
 

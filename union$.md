@@ -10,8 +10,16 @@ array.union$(x, y, [fn]);
 ```javascript
 const array = require('extra-array');
 
-array.unfoldr(v => v===0? undefined : [v, v-1], 10);
-// [ 10, 9, 8, 7, 6, 5, 4, 3, 2, 1 ]
+var x = [1, 2, 3, 4];
+array.union$(x, [2, 3, 5]);
+// [1, 2, 3, 4, 5]
+
+x;
+// [1, 2, 3, 4, 5]
+
+var x = [1, 2, 3, 4];
+array.union$(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
+// [1, 2, 3, 4, -5]
 ```
 
 ### references

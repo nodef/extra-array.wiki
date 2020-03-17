@@ -11,19 +11,19 @@ array.swap$(x, i, j);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.swap$(a, 0, 1);
+var x = [1, 2, 3, 4];
+array.swap$(x, 0, 1);
 // [2, 1, 3, 4]
 
-a;
+x;
 // [2, 1, 3, 4]
 
-var a = [1, 2, 3, 4];
-array.swap$(a, 0, -1);
+var x = [1, 2, 3, 4];
+array.swap$(x, 0, -1);
 // [4, 2, 3, 1]
 
-var a = [1, 2, 3, 4];
-array.swap$(a, 0, 0);
+var x = [1, 2, 3, 4];
+array.swap$(x, 0, 0);
 // [1, 2, 3, 4]
 ```
 

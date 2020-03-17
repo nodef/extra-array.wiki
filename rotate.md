@@ -9,14 +9,14 @@ array.rotate(x, n);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.rotate(a, 1);
+var x = [1, 2, 3, 4];
+array.rotate(x, 1);
 // [4, 1, 2, 3]
 
-array.rotate(a, 2);
+array.rotate(x, 2);
 // [3, 4, 1, 2]
 
-array.rotate(a, -1);
+array.rotate(x, -1);
 // [2, 3, 4, 1]
 ```
 

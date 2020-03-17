@@ -11,15 +11,13 @@ array.split(x, fn, [ths]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-array.copyWithin(a, 3);
-// [1, 2, 3, 1, 2]
+var x = [1, 2, 4, 5, 7, 8, 9];
+array.split(x, v => v % 2===0);
+  // [[1], [5, 7], [9]]
 
-array.copyWithin(a, 3, 1);
-// [1, 2, 3, 2, 3]
-
-array.copyWithin(a, 3, 1, 2);
-// [1, 2, 3, 2, 5]
+var x = [2, 4, 5, 6, 8];
+array.split(x, v => v % 2===0);
+// [[5, 6]]
 ```
 
 ### references

@@ -11,11 +11,11 @@ array.filter$(x, fn, [ths]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-array.filter$(a, v => v % 2 === 0);
+var x = [1, 2, 3, 4, 5];
+array.filter$(x, v => v % 2 === 0);
 // [2, 4]
 
-a;
+x;
 // [2, 4]
 ```
 

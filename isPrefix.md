@@ -11,15 +11,15 @@ array.isPrefix(x, y, [fn]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.isPrefix(a, [1, 2, 3]);
+var x = [1, 2, 3, 4];
+array.isPrefix(x, [1, 2]);
 // true
 
-array.isPrefix(a, [1, 2]);
-// true
-
-array.isPrefix(a, [2, 1]);
+array.isPrefix(x, [-1, -2]);
 // false
+
+array.isPrefix(x, [-1, -2], v => Math.abs(v));
+// true
 ```
 
 ### references

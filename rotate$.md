@@ -10,19 +10,19 @@ array.rotate$(x, n);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.rotate$(a, 1);
+var x = [1, 2, 3, 4];
+array.rotate$(x, 1);
 // [4, 1, 2, 3]
 
 a;
 // [4, 1, 2, 3]
 
-var a = [1, 2, 3, 4];
-array.rotate$(a, 2);
+var x = [1, 2, 3, 4];
+array.rotate$(x, 2);
 // [3, 4, 1, 2]
 
-var a = [1, 2, 3, 4];
-array.rotate$(a, -1);
+var x = [1, 2, 3, 4];
+array.rotate$(x, -1);
 // [2, 3, 4, 1]
 ```
 

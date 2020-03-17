@@ -10,8 +10,13 @@ array.unique(x, [fn]);
 ```javascript
 const array = require('extra-array');
 
-array.unfoldr(v => v===0? undefined : [v, v-1], 10);
-// [ 10, 9, 8, 7, 6, 5, 4, 3, 2, 1 ]
+var x = [1, 2, 3, 4, 2, 3];
+array.unique(x);
+// [1, 2, 3, 4]
+
+var x = [1, 2, 3, 4, -2, -3];
+array.unique(x, (a, b) => Math.abs(a) - Math.abs(b));
+// [1, 2, 3, 4]
 ```
 
 ### references

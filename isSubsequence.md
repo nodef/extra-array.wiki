@@ -11,15 +11,15 @@ array.isSubsequence(x, y, [fn]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.isSubsequence(a, [2, 3, 4]);
+var x = [1, 2, 3, 4];
+array.isSubsequence(x, [2, 4]);
 // true
 
-array.isSubsequence(a, [2, 4]);
-// true
-
-array.isSubsequence(a, [4, 2]);
+array.isSubsequence(x, [-2, -4]);
 // false
+
+array.isSubsequence(x, [-2, -4], v => Math.abs(v));
+// true
 ```
 
 ### references

@@ -9,11 +9,11 @@ array.repeat(x, n)
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2];
-array.repeat(a, 2);
+var x = [1, 2];
+array.repeat(x, 2);
 // [1, 2, 1, 2]
 
-array.repeat(a, 3);
+array.repeat(x, 3);
 // [1, 2, 1, 2, 1, 2]
 ```
 

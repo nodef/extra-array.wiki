@@ -10,19 +10,12 @@ array.cutRight(x, is);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-array.slice$(a, 2);
-// [3, 4, 5]
+var x = [1, 2, 3, 4, 5];
+array.cutRight(x, [1, 3]);
+// [[1, 2], [3, 4], [5]]
 
-a;
-// [3, 4, 5]
-
-var b = [1, 2, 3, 4, 5];
-array.slice$(b, 2, 4);
-// [3, 4]
-
-b;
-// [3, 4]
+array.cutRight(x, [0, 4]);
+// [[1], [2, 3, 4, 5], []]
 ```
 
 ### references

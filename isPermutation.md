@@ -11,15 +11,15 @@ array.isPermutation(x, y, [fn]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.isPermutation(a, [4, 3, 2, 1]);
+var x = [1, 2, 3, 4];
+array.isPermutation(x, [4, 3, 2, 1]);
 // true
 
-array.isPermutation(a, [3, 1, 2, 4]);
-// true
-
-array.isPermutation(a, [3, 1, 2, 40]);
+array.isPermutation(x, [3, -1, -2, 4]);
 // false
+
+array.isPermutation(x, [3, -1, -2, 4], (a, b) => Math.abs(a) - Math.abs(b));
+// true
 ```
 
 ### references

@@ -12,14 +12,14 @@ array.isDisjointOn(x, y, [fn], [ths]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4];
-array.isInfix(a, [1, 2, 3]);
+var x = [1, 2, 3, 4];
+array.isDisjointOn(x, [2, 5]);
+// false
+
+array.isDisjointOn(x, [-2, -5]);
 // true
 
-array.isInfix(a, [2, 3]);
-// true
-
-array.isInfix(a, [3, 2]);
+array.isDisjointOn(x, [-2, -5], v => Math.abs(v));
 // false
 ```
 

@@ -10,19 +10,12 @@ array.groupOn(x, [fn], [ths]);
 ```javascript
 const array = require('extra-array');
 
-var a = [1, 2, 3, 4, 5];
-array.slice$(a, 2);
-// [3, 4, 5]
+var x = [1, 2, 2, -2, -2, 4];
+array.groupOn(x);
+// [[1], [2, 2], [-2, -2], [4]]
 
-a;
-// [3, 4, 5]
-
-var b = [1, 2, 3, 4, 5];
-array.slice$(b, 2, 4);
-// [3, 4]
-
-b;
-// [3, 4]
+array.groupOn(x, v => Math.abs(v));
+// [[1], [2, 2, -2, -2], [4]]
 ```
 
 ### references
