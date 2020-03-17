@@ -1,7 +1,7 @@
 Keeps similar values together and in order.
 
 ```javascript
-array.group(x, is);
+array.group(x, [fn]);
 // x:  an array
 // fn: compare function (a, b)
 ```
