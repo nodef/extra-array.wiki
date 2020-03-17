@@ -1,7 +1,7 @@
 Breaks array considering filter as separator.
 
 ```javascript
-array.split(x, j, [i], [I]);
+array.split(x, fn, [ths]);
 // x:   an array
 // fn:  filter function (v, i, x)
 // ths: this argument
