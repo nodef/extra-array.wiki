@@ -1,7 +1,7 @@
 Checks if array has a permutation.
 
 ```javascript
-array.isPermutation(x, y);
+array.isPermutation(x, y, [fn]);
 // x:  an array
 // y:  permutation?
 // fn: compare function (a, b)
