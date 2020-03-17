@@ -1,7 +1,7 @@
 Breaks array into values, by map.
 
 ```javascript
-array.partitionOn(x, fn, [ths]);
+array.partitionOn(x, [fn], [ths]);
 // x:   an array
 // fn:  map function (v, i, x)
 // ths: this argument
