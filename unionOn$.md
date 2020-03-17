@@ -1,7 +1,7 @@
 Gives union of first array with another.
 
 ```javascript
-array.union(x, y, [fn], [ths]);
+array.unionOn$(x, y, [fn], [ths]);
 // x:   an array (updated)
 // y:   another array
 // fn:  map function (v, i, x)
