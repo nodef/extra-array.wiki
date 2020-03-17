@@ -1,5 +1,5 @@
 Binary searches rightmost value in [sorted] array.
-> Alternatives: [default], [closest], [left], [right].
+> Alternatives: [left], [right], [any], [closest].
 
 ```javascript
 array.bsearchr(x, v, [fn]);
