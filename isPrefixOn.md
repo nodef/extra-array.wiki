@@ -2,8 +2,10 @@ Checks if array starts with a prefix.
 
 ```javascript
 array.isPrefix(x, y);
-// x: an array
-// y: prefix?
+// x:   an array
+// y:   prefix?
+// fn   map function (v, i, x)
+// ths: this argument
 // --> true if prefix
 ```
 
