@@ -1,9 +1,11 @@
 Checks if array has a subsequence.
 
 ```javascript
-array.isSubsequence(x, y);
-// x: an array
-// y: subsequence?
+array.isSubsequenceOn(x, y);
+// x:   an array
+// y:   subsequence?
+// fn:  map function (v, i, x)
+// ths: this argument
 // --> true if subsequence
 ```
 
