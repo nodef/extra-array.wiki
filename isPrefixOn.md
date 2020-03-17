@@ -1,7 +1,7 @@
 Checks if array starts with a prefix.
 
 ```javascript
-array.isPrefixOn(x, y);
+array.isPrefixOn(x, y, [fn], [ths]);
 // x:   an array
 // y:   prefix?
 // fn   map function (v, i, x)
