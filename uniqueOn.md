@@ -1,7 +1,7 @@
 Removes duplicate elements.
 
 ```javascript
-array.unique(x, [fn]);
+array.uniqueOn(x, [fn], [ths]);
 // x:   an array
 // fn:  map function (v, i, x)
 // ths: this argument
