@@ -4,7 +4,7 @@ Binary searches closest value in [sorted] array.
 ```javascript
 array.bsearchClosest(x, v, [fn]);
 // x:  an array (sorted)
-// v:  value to find
+// v:  search value
 // fn: compare function (a, b)
 // --> index of closest value
 ```
