@@ -2,8 +2,9 @@ Removes duplicate elements.
 
 ```javascript
 array.unique(x, [fn]);
-// x:  an array
-// fn: compare function (a, b)
+// x:   an array
+// fn:  map function (v, i, x)
+// ths: this argument
 // --> unique values
 ```
 
