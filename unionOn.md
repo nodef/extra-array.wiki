@@ -1,0 +1,19 @@
+Gives union of first array with another.
+
+```javascript
+array.union(x, y, [fn]);
+// x:  an array
+// y:  another array
+// fn: compare function (a, b)
+```
+
+```javascript
+const array = require('extra-array');
+
+array.unfoldr(v => v===0? undefined : [v, v-1], 10);
+// [ 10, 9, 8, 7, 6, 5, 4, 3, 2, 1 ]
+```
+
+### references
+
+- [Data.List.unfoldr: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:unfoldr)
