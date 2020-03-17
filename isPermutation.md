@@ -2,8 +2,9 @@ Checks if array has a permutation.
 
 ```javascript
 array.isPermutation(x, y);
-// x: an array
-// y: permutation?
+// x:  an array
+// y:  permutation?
+// fn: compare function (a, b)
 // --> true if permutation
 ```
 
