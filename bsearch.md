@@ -1,8 +1,8 @@
 Binary searches leftmost value in [sorted] array.
-> Alternatives: [default], [closest], [left], [right].
+> Alternatives: [left], [right], [any], [closest].
 
 ```javascript
-array.bsearchl(x, v, [fn]);
+array.bsearch(x, v, [fn]);
 // x:  an array (sorted)
 // v:  value to find
 // fn: compare function (a, b)
@@ -12,19 +12,19 @@ array.bsearchl(x, v, [fn]);
 ```javascript
 const array = require('extra-array');
 
-array.bsearchl([1, 3, 5, 7], 5);
-// 2                  ^ found
+array.bsearch([1, 3, 5, 7], 5);
+// 2                 ^ found
 
-array.bsearchl([1, 3, 5, 7], 4);
-// -3 (~2)            ^ not found, closest
+array.bsearch([1, 3, 5, 7], 4);
+// -3 (~2)           ^ not found, closest
 
-array.bsearchl([4, 4, 4, 4], 4);
-// 0            ^ leftmost
+array.bsearch([4, 4, 4, 4], 4);
+// 0           ^ leftmost
 
-array.bsearchl(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
+array.bsearch(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
   return a.toLowerCase().localeCompare(b.toLowerCase());
 });
-// 2                        ^ case insensitive
+// 2                       ^ case insensitive
 ```
 
 ### references
@@ -33,7 +33,7 @@ array.bsearchl(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
 [sorted]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
-[default]: https://github.com/nodef/extra-array/wiki/bsearch
-[closest]: https://github.com/nodef/extra-array/wiki/bsearchc
-[left]: https://github.com/nodef/extra-array/wiki/bsearchl
-[right]: https://github.com/nodef/extra-array/wiki/bsearchr
+[left]: https://github.com/nodef/extra-array/wiki/bsearch
+[right]: https://github.com/nodef/extra-array/wiki/bsearchRight
+[any]: https://github.com/nodef/extra-array/wiki/bsearchAny
+[closest]: https://github.com/nodef/extra-array/wiki/bsearchClosest
