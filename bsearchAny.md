@@ -33,7 +33,7 @@ array.bsearch(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
 [sorted]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
-[default]: https://github.com/nodef/extra-array/wiki/bsearch
-[closest]: https://github.com/nodef/extra-array/wiki/bsearchc
-[left]: https://github.com/nodef/extra-array/wiki/bsearchl
-[right]: https://github.com/nodef/extra-array/wiki/bsearchr
+[left]: https://github.com/nodef/extra-array/wiki/bsearch
+[right]: https://github.com/nodef/extra-array/wiki/bsearchRight
+[any]: https://github.com/nodef/extra-array/wiki/bsearchAny
+[closest]: https://github.com/nodef/extra-array/wiki/bsearchClosest
