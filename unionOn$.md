@@ -2,9 +2,11 @@ Gives union of first array with another.
 
 ```javascript
 array.union(x, y, [fn]);
-// x:  an array
-// y:  another array
-// fn: compare function (a, b)
+// x:   an array (updated)
+// y:   another array
+// fn:  map function (v, i, x)
+// ths: this argument
+// --> x
 ```
 
 ```javascript
