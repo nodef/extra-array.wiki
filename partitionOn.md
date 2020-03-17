@@ -1,11 +1,11 @@
-Splits array into values, which do/dont satisfy the test.
+Breaks array into values, by map.
 
 ```javascript
-array.partition(x, fn, [ths]);
+array.partitionOn(x, fn, [ths]);
 // x:   an array
-// fn:  test function (v, i, x)
+// fn:  map function (v, i, x)
 // ths: this argument
-// --> [[...satisfies], [...doesnt]]
+// --> {key => [...values]}
 ```
 
 ```javascript
