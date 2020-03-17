@@ -2,7 +2,7 @@ Sets value at index (+ve, -ve).
 
 ```javascript
 array.set$(x, i, v);
-// x: an array
+// x: an array (updated)
 // i: index (-ve: from right)
 // v: value
 // --> x
