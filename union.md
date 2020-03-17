@@ -1,10 +1,10 @@
-Builds array from a seed value (dual to foldr).
+Gives union of first array with another.
 
 ```javascript
-array.unfoldr(x, fn, v);
-// fn: unreduce fn (v, i, x)
-// v:  initial value of accumulator
-// --> built array
+array.union(x, y, [fn]);
+// x:  an array
+// y:  another array
+// fn: compare function (a, b)
 ```
 
 ```javascript
