@@ -1,4 +1,4 @@
-Breaks array into values, by map.
+Breaks array into values, by test.
 
 ```javascript
 array.partition(x, fn, [ths]);
