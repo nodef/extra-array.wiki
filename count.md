@@ -16,7 +16,7 @@ array.count(x, 2);
 // 2           ^  ^
 
 var x = [1, 1, 2, 2, 4];
-array.count(x, 3, (a, b) => a < b);
+array.count(x, 3, (a, b) => a < b? 0:1);
 // 4     ^  ^  ^  ^
 ```
 

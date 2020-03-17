@@ -17,7 +17,7 @@ array.split(x, v => v % 2===0);
 
 var x = [2, 4, 5, 6, 8];
 array.split(x, v => v % 2===0);
-// [[5, 6]]
+// [[5]]
 ```
 
 ### references

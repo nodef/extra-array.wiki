@@ -11,11 +11,11 @@ array.getAll(x, is);
 const array = require('extra-array');
 
 var x = [2, 4, 6, 8];
-array.get(x, 1);
-// 4
+array.getAll(x, [1, 2]);
+// [4, 6]
 
-array.get(x, -1);
-// 8
+array.getAll(x, [-1, -2]);
+// [8, 6]
 ```
 
 ### references

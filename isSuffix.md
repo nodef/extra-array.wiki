@@ -12,13 +12,13 @@ array.isSuffix(x, y, [fn]);
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.isSuffixOn(x, [3, 4]);
+array.isSuffix(x, [3, 4]);
 // true
 
-array.isSuffixOn(x, [-3, -4]);
+array.isSuffix(x, [-3, -4]);
 // false
 
-array.isSuffixOn(x, [-3, -4], (a, b) => Math.abs(a) - Math.abs(b));
+array.isSuffix(x, [-3, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 ```
 

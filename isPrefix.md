@@ -18,7 +18,7 @@ array.isPrefix(x, [1, 2]);
 array.isPrefix(x, [-1, -2]);
 // false
 
-array.isPrefix(x, [-1, -2], v => Math.abs(v));
+array.isPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 ```
 

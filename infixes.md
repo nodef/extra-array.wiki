@@ -9,11 +9,11 @@ array.infixes(x);
 ```javascript
 const array = require('extra-array');
 
-[...array.prefixes([1, 2])];
-// [ [], [ 1 ], [ 1, 2 ] ]
+[...array.infixes([1, 2])];
+// [ [], [ 1 ], [ 1, 2 ], [ 2 ] ]
 
-[...array.prefixes([1, 2, 3])];
-// [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ] ]
+[...array.infixes([1, 2, 3])];
+// [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ], [ 2 ], [ 2, 3 ], [ 3 ] ]
 ```
 
 ### references

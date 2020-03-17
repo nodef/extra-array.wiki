@@ -18,7 +18,7 @@ array.isSubsequence(x, [2, 4]);
 array.isSubsequence(x, [-2, -4]);
 // false
 
-array.isSubsequence(x, [-2, -4], v => Math.abs(v));
+array.isSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 ```
 
