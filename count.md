@@ -13,10 +13,11 @@ const array = require('extra-array');
 
 var x = [1, 1, 2, 2, 4];
 array.count(x, 2);
-// 2
+// 2           ^  ^
 
+var x = [1, 1, 2, 2, 4];
 array.count(x, 3, (a, b) => a < b);
-// 4
+// 4     ^  ^  ^  ^
 ```
 
 ### references
