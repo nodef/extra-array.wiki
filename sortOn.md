@@ -1,4 +1,4 @@
-Sorts based on map function (once per value).
+Arranges values in an order.
 
 ```javascript
 array.sortOn(x, [fn], [ths]);
