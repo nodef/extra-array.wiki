@@ -1,11 +1,11 @@
-Copies part of array within.
+Breaks array considering filter as separator.
 
 ```javascript
-array.copyWithin(x, j, [i], [I]);
-// x: an array
-// j: write index
-// i: read start index (0)
-// I: read end index   (x.length)
+array.split(x, j, [i], [I]);
+// x:   an array
+// fn:  filter function (v, i, x)
+// ths: this argument
+// --> [...pieces]
 ```
 
 ```javascript
