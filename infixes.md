@@ -1,9 +1,9 @@
 Lists all possible infixes.
 
 ```javascript
-array.prefixes(x);
+array.infixes(x);
 // x: an array
-// --> ...prefixes
+// --> ...infixes
 ```
 
 ```javascript
