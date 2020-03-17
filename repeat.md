@@ -1,4 +1,4 @@
-Repeats an array gives times.
+Repeats an array given times.
 
 ```javascript
 array.repeat(x, n)
