@@ -1,8 +1,8 @@
 Gives union of first array with another.
 
 ```javascript
-array.union(x, y, [fn]);
-// x:  an array
+array.union$(x, y, [fn]);
+// x:  an array (updated)
 // y:  another array
 // fn: compare function (a, b)
 ```
