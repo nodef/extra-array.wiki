@@ -1,7 +1,7 @@
 Checks if array contains an infix.
 
 ```javascript
-array.isInfix(x, y);
+array.isInfix(x, y, [fn]);
 // x:  an array
 // y:  infix?
 // fn: compare function (a, b)
