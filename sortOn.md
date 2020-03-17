@@ -5,7 +5,6 @@ array.sortOn(x, [fn], [ths]);
 // x:   an array
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> sorted array
 ```
 
 ```javascript
