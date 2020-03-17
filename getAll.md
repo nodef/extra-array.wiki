@@ -1,4 +1,4 @@
-Gets value at index (+ve, -ve).
+Gets value at indices (+ve, -ve).
 
 ```javascript
 array.getAll(x, i);
