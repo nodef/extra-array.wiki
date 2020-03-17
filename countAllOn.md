@@ -1,0 +1,25 @@
+Counts occurrences of values.
+
+```javascript
+array.countAllOn(x, v, [fn], [ths]);
+// x:   an array
+// fn:  map function (v, i, x)
+// ths: this argument
+// --> occurrences
+```
+
+```javascript
+const array = require('extra-array');
+
+var x = [1, 1, 2, 2, 4];
+array.countOn(x, 2);
+// 2           ^  ^
+
+var x = [1, 1, 2, 2, 4];
+array.countOn(x, 3, v => v % 2);
+// 2     ^  ^
+```
+
+### references
+
+- [count-array-values: @zeke](https://www.npmjs.com/package/count-array-values)
