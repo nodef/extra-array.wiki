@@ -4,7 +4,7 @@ Binary searches value in [sorted] array.
 ```javascript
 array.bsearchAny(x, v, [fn]);
 // x:  an array (sorted)
-// v:  value to find
+// v:  search value
 // fn: compare function (a, b)
 // --> index of value | ~(index of closest value)
 ```
