@@ -1,7 +1,7 @@
 Counts occurrences of a value.
 
 ```javascript
-array.count(x, j, [i], [I]);
+array.count(x, v, [fn]);
 // x:  an array
 // v:  value
 // fn: compare function (a, b)
