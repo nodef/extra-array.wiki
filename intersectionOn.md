@@ -1,7 +1,7 @@
 Gives values of an array present in another.
 
 ```javascript
-array.intersectionOn(x, y, [fn]);
+array.intersectionOn(x, y, [fn], [ths]);
 // x:   an array
 // y:   another array
 // fn:  map function (v, i, x)
