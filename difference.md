@@ -1,7 +1,7 @@
 Gives values of an array not present in another.
 
 ```javascript
-array.difference(x, is);
+array.difference(x, y, [fn]);
 // x:  an array
 // y:  another array
 // fn: compare function (a, b)
