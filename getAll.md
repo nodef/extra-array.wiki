@@ -1,7 +1,7 @@
 Gets value at indices (+ve, -ve).
 
 ```javascript
-array.getAll(x, i);
+array.getAll(x, is);
 // x:  an array
 // is: indices (-ve: from right)
 // --> [...values]
