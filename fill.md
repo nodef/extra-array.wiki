@@ -6,7 +6,7 @@ array.fill(x, v, [i], [I]);
 // v: value
 // i: start index (0)
 // I: end index (x.length-1)
-// --> [0->i, vs, i+n->I]
+// --> filled
 ```
 
 ```javascript
