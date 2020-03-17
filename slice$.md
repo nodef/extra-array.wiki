@@ -2,7 +2,7 @@ Keeps only the selected region.
 
 ```javascript
 array.slice$(x, [i], [I]);
-// x: an array
+// x: an array (updated)
 // i: start index (0)
 // I: end index   (x.length)
 // --> x
