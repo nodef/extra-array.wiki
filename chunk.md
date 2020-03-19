@@ -22,3 +22,4 @@ array.chunk(x, 3);
 
 - [_.chunk: lodash](https://lodash.com/docs/4.17.15#chunk)
 - [array_chunk: PHP](https://www.php.net/manual/en/function.array-chunk.php)
+- [List-Extra.groupsOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)

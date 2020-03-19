@@ -24,6 +24,7 @@ array.search(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 
 - [array-binsearch: @krisselden](https://www.npmjs.com/package/array-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+- [List-Extra.elemIndex(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 
 [sorted]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
 [left]: https://github.com/nodef/extra-array/wiki/bsearch

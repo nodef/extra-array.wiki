@@ -24,3 +24,5 @@ array.countOn(x, 3, v => v % 2);
 ### references
 
 - [count-array-values: @zeke](https://www.npmjs.com/package/count-array-values)
+- [_.countBy(): lodash](https://lodash.com/docs/4.17.15#countBy)
+- [List-Extra.count(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)

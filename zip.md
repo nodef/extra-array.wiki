@@ -27,3 +27,4 @@ array.zip([[1, 2, 3], [4, 5, 6]], (a, b) => a + b);
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
+- [List-Extra.zip(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)

@@ -20,3 +20,5 @@ array.group(x, (a, b) => Math.abs(a) - Math.abs(b));
 ### references
 
 - [Data.List.groupBy(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:groupBy)
+- [List-Extra.group(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#group)
+- [List-Extra.groupWhile(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupWhile)
