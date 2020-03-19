@@ -6,7 +6,7 @@ array.splice(x, i, [n], ...vs);
 // i:  remove index
 // n:  no. of values to remove
 // vs: values to insert
-// --> [0->i, vs, i+n->I]
+// --> [[...removed], [...updated]]
 ```
 
 ```javascript
@@ -14,13 +14,13 @@ const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
 array.splice(x, 2);
-// [1, 2]
+// [ [ 3, 4, 5 ], [ 1, 2 ] ]
 
 array.splice(x, 2, 2);
-// [1, 2, 5];
+// [ [ 3, 4 ], [ 1, 2, 5 ] ]
 
 array.splice(x, 2, 2, 30, 40);
-// [1, 2, 30, 40, 5];
+// [ [ 3, 4 ], [ 1, 2, 30, 40, 5 ] ]
 ```
 
 ### references
