@@ -3,7 +3,7 @@ Keeps the values which pass the test.
 ```javascript
 array.filter$(x, fn, [ths]);
 // x:   an array (updated)
-// fn:  filter function (v, i, x)
+// fn:  test function (v, i, x)
 // ths: this argument
 // --> x
 ```
