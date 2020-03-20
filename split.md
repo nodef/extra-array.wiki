@@ -1,9 +1,9 @@
-Breaks array considering filter as separator.
+Breaks array considering test as separator.
 
 ```javascript
 array.split(x, fn, [ths]);
 // x:   an array
-// fn:  filter function (v, i, x)
+// fn:  test function (v, i, x)
 // ths: this argument
 // --> [...pieces]
 ```
