@@ -2,7 +2,7 @@ Welcome to the extra-array wiki!
 
 
 
-X RANDOM
+# RANDOM
 
 Generating a random array of some length, with a random seed.
 But what about accepting a random generator? And what about random strings?
