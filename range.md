@@ -1,25 +1,22 @@
-Returns evenly spaced values within given interval.
+Finds smallest and largest values.
 
 ```javascript
-array.range(v, V, [stp]);
-// v:   start of interval
-// V:   end of interval (excluding)
-// stp: spacing between values (1)
+array.range(x, [fn]);
+// x:  an array
+// fn: compare function (a, b)
 ```
 
 ```javascript
 const array = require('extra-array');
 
-array.range(0, 5);
-// [0, 1, 2, 3, 4]
+var x = [1, 2, -3, -4];
+array.range(x);
+// [-4, 2]
 
-array.range(0, 5, 2);
-// [0, 2, 4]
-
-array.range(0, -5, -2);
-// [0, -2, -4]
+array.range(x, (a, b) => Math.abs(a) - Math.abs(b));
+// [1, -4]
 ```
 
 ### references
 
-- [range(): Pyhton](https://docs.python.org/3/library/functions.html#func-range)
+- [range(): MATLAB](https://www.mathworks.com/help/stats/range.html)

@@ -1,23 +1,22 @@
 Flattens nested array to given depth.
 
 ```javascript
-array.flatten(x, [dep]);
+array.flat(x, [dep]);
 // x:   a nested array
 // dep: maximum depth (-1)
-// --> flattened
 ```
 
 ```javascript
 const array = require('extra-array');
 
 var x = [[1, 2], [3, [4, [5]]]];
-array.flatten(x);
+array.flat(x);
 // [1, 2, 3, 4, 5]
 
-array.flatten(x, 1);
+array.flat(x, 1);
 // [1, 2, 3, [4, [5]]]
 
-array.flatten(x, 2);
+array.flat(x, 2);
 // [1, 2, 3, 4, [5]]
 ```
 

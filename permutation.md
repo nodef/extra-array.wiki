@@ -1,29 +1,24 @@
 Rearranges values in arbitrary order.
 
 ```javascript
-array.shuffle$(x, [n]);
-// x: an array (updated)
-// n: random seed 0->1
-// --> x
+array.permutation(x, [n], [r]);
+// x: an array
+// n: number of values (-1 => any)
+// r: random seed 0->1
 ```
 
 ```javascript
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.shuffle(x);
-// [ 1, 5, 4, 3, 2 ]
+array.permutation(x, 5);
+// [ 2, 4, 5, 1, 3 ]
 
-x;
-// [ 1, 5, 4, 3, 2 ]
+array.permutation(x, 5, 0.3);
+// [ 5, 3, 1, 2, 4 ]
 
-var x = [1, 2, 3, 4, 5];
-array.shuffle(x, 0.3);
-// [ 4, 5, 2, 3, 1 ]
-
-var x = [1, 2, 3, 4, 5];
-array.shuffle(x, 0.3);
-// [ 4, 5, 2, 3, 1 ]
+array.permutation(x, 3, 0.3);
+// [ 5, 3, 1 ]
 ```
 
 ### references
