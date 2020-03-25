@@ -1,4 +1,5 @@
 Rearranges values in arbitrary order.
+> Alternatives: [default], [update].
 
 ```javascript
 array.permutation$(x, [n], [r]);

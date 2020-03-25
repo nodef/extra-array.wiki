@@ -1,4 +1,5 @@
 Removes or replaces existing values.
+> Alternatives: [default], [update].
 
 ```javascript
 array.splice(x, i, [n], ...vs);

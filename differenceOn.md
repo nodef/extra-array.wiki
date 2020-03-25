@@ -1,4 +1,5 @@
 Gives values of an array not present in another.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.differenceOn(x, y, [fn], [ths]);

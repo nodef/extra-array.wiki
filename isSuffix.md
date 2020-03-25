@@ -1,4 +1,5 @@
 Checks if array ends with a suffix.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.isSuffix(x, y, [fn]);

@@ -1,4 +1,5 @@
 Copies part of array to another.
+> Alternatives: [default], [update].
 
 ```javascript
 array.copy$(x, y, [j], [i], [I]);
@@ -38,3 +39,6 @@ array.copy$(x, y, 1, 1, 2);
 
 - [Collections.copy(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
 - [Array.prototype.copyWithin(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
+
+[default]: https://github.com/nodef/extra-array/wiki/copy
+[update]: https://github.com/nodef/extra-array/wiki/copy$

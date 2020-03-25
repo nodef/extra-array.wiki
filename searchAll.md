@@ -1,4 +1,5 @@
 Searches a value throughout.
+> Alternatives: [left], [right], [all].
 
 ```javascript
 array.searchAll(x, v, [fn]);

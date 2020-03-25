@@ -1,4 +1,5 @@
 Appends arrays to the end.
+> Alternatives: [default], [update].
 
 ```javascript
 array.concat$(x, ...ys);
@@ -28,3 +29,6 @@ array.concat$(x, y, y);
 ### references
 
 - [Array.prototype.concat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
+
+[default]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat
+[update]: https://github.com/nodef/extra-array/wiki/concat$

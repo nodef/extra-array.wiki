@@ -1,4 +1,5 @@
 Reverses the values.
+> Alternatives: [default], [update].
 
 ```javascript
 array.reverse(x);

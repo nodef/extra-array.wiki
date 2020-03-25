@@ -1,4 +1,5 @@
 Checks if array has a subsequence.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.isSubsequenceOn(x, y, [fn], [ths]);

@@ -1,4 +1,5 @@
 Breaks array at given indices.
+> Alternatives: [left], [right].
 
 ```javascript
 array.cut(x, is);
@@ -27,3 +28,6 @@ array.cut(x, [0, 4]);
 - [Data.List.dropWhileEnd(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:dropWhileEnd)
 - [Data.List.span(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:span)
 - [Data.List.break(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:break)
+
+[left]: https://github.com/nodef/extra-array/wiki/cut
+[right]: https://github.com/nodef/extra-array/wiki/cutRight

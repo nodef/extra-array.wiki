@@ -1,4 +1,5 @@
 Updates values based on map function.
+> Alternatives: [default], [update].
 
 ```javascript
 array.map$(x, fn, [ths]);

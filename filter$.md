@@ -1,4 +1,5 @@
 Keeps the values which pass the test.
+> Alternatives: [default], [update].
 
 ```javascript
 array.filter$(x, fn, [ths]);

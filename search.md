@@ -1,4 +1,5 @@
 Searches a value from left.
+> Alternatives: [left], [right], [all].
 
 ```javascript
 array.search(x, v, [fn]);

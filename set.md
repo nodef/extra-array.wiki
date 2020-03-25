@@ -1,4 +1,5 @@
 Sets value at index (+ve, -ve).
+> Alternatives: [default], [update].
 
 ```javascript
 array.set(x, i, v);

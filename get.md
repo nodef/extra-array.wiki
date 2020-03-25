@@ -1,4 +1,5 @@
 Gets value at index (+ve, -ve).
+> Alternatives: [one], [all], [fractional].
 
 ```javascript
 array.get(x, i);

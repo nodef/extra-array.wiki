@@ -1,4 +1,5 @@
 Checks if array starts with a prefix.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.isPrefixOn(x, y, [fn], [ths]);

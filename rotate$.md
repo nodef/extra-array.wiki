@@ -1,4 +1,5 @@
 Rotates values in array.
+> Alternatives: [default], [update].
 
 ```javascript
 array.rotate$(x, n);

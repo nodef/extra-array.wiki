@@ -1,4 +1,5 @@
 Finds smallest and largest values.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.rangeOn(x, [fn]);

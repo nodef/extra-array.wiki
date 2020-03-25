@@ -1,4 +1,5 @@
 Fills with given value.
+> Alternatives: [default], [update].
 
 ```javascript
 array.fill(x, v, [i], [I]);

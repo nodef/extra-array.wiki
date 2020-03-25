@@ -1,4 +1,5 @@
 Checks if arrays have no value in common.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.isDisjoint(x, y, [fn]);

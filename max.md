@@ -1,4 +1,5 @@
 Finds largest value.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.max(x, [fn]);

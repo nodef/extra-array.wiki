@@ -1,4 +1,5 @@
 Gets value at fractional index.
+> Alternatives: [one], [all], [fractional].
 
 ```javascript
 array.getLerp(x, [n]);

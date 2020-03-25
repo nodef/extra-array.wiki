@@ -1,4 +1,5 @@
 Counts occurrences of a value.
+> Alternatives: [one], [one-map], [all-map].
 
 ```javascript
 array.count(x, v, [fn]);
@@ -25,3 +26,7 @@ array.count(x, 3, (a, b) => a < b? 0:1);
 - [count-array-values: @zeke](https://www.npmjs.com/package/count-array-values)
 - [_.countBy(): lodash](https://lodash.com/docs/4.17.15#countBy)
 - [List-Extra.count(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
+
+[one]: https://github.com/nodef/extra-array/wiki/count
+[one-map]: https://github.com/nodef/extra-array/wiki/countOn
+[all-map]: https://github.com/nodef/extra-array/wiki/countAllOn

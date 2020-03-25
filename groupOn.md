@@ -1,4 +1,5 @@
 Keeps similar values together and in order.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.groupOn(x, [fn], [ths]);

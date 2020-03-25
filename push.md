@@ -1,4 +1,5 @@
 Adds values to the end. 
+> Alternatives: [default], [update].
 
 ```javascript
 array.push(x, ...vs);

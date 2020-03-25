@@ -1,4 +1,5 @@
 Removes last value.
+> Alternatives: [default], [update].
 
 ```javascript
 array.pop(x);

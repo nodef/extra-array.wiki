@@ -1,4 +1,5 @@
 Removes duplicate elements.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.unique(x, [fn]);

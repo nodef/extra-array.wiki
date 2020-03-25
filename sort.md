@@ -1,4 +1,5 @@
 Arranges values in an order.
+> Alternatives: [compare], [compare-update], [map], [map-update].
 
 ```javascript
 array.sort(x, [fn]);

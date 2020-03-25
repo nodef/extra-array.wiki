@@ -1,4 +1,5 @@
 Finds smallest value.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.min(x, [fn]);

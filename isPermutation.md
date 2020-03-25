@@ -1,4 +1,5 @@
 Checks if array has a permutation.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.isPermutation(x, y, [fn]);

@@ -1,4 +1,5 @@
 Checks if array contains an infix.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.isInfixOn(x, y, [fn], [ths]);

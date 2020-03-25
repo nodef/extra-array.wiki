@@ -1,4 +1,5 @@
 Removes first value.
+> Alternatives: [default], [update].
 
 ```javascript
 array.shift(x);

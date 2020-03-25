@@ -1,4 +1,5 @@
 Gives union of first array with another.
+> Alternatives: [compare], [compare-update], [map], [map-update].
 
 ```javascript
 array.unionOn(x, y, [fn], [ths]);

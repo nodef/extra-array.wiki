@@ -1,4 +1,5 @@
 Keeps only the selected region.
+> Alternatives: [default], [update].
 
 ```javascript
 array.slice$(x, [i], [I]);

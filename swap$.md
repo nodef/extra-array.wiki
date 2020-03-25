@@ -1,4 +1,5 @@
 Exchanges two values.
+> Alternatives: [default], [update].
 
 ```javascript
 array.swap$(x, i, j);

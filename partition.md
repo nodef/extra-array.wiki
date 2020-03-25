@@ -1,4 +1,5 @@
 Breaks array into values, by test.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.partition(x, fn, [ths]);

@@ -1,4 +1,5 @@
 Checks if there are no duplicate values.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.isUniqueOn(x, [fn], [ths]);

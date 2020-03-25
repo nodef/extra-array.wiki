@@ -1,4 +1,5 @@
 Finds index of rightmost value passing the test.
+> Alternatives: [left], [right], [all].
 
 ```javascript
 array.findRight(x, fn, [ths]);

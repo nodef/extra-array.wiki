@@ -1,4 +1,5 @@
 Gives values of an array present in another.
+> Alternatives: [compare], [map].
 
 ```javascript
 array.intersection(x, y, [fn]);
