@@ -31,6 +31,7 @@ array.bsearchRight(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 
 - [array-binsearch: @krisselden](https://www.npmjs.com/package/array-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+- [binary-search: @darkskyapp](https://www.npmjs.com/package/binary-search)
 
 [sorted]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
 [left]: https://github.com/nodef/extra-array/wiki/bsearch
