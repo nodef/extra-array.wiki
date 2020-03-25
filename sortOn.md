@@ -23,3 +23,8 @@ array.sortOn(x, v => v.toLowerCase());
 ### references
 
 - [Data.Sort.sortOn(): Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortOn)
+
+[compare]: https://github.com/nodef/extra-array/wiki/sort
+[compare-update]: https://github.com/nodef/extra-array/wiki/sort$
+[map]: https://github.com/nodef/extra-array/wiki/sortOn
+[map-update]: https://github.com/nodef/extra-array/wiki/sortOn$

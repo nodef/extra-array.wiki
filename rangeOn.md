@@ -22,3 +22,6 @@ array.rangeOn(x, v => Math.abs(v));
 ### references
 
 - [range(): MATLAB](https://www.mathworks.com/help/stats/range.html)
+
+[compare]: https://github.com/nodef/extra-array/wiki/range
+[map]: https://github.com/nodef/extra-array/wiki/rangeOn

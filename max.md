@@ -21,3 +21,6 @@ array.max(x, (a, b) => Math.abs(a) - Math.abs(b));
 ### references
 
 - [Math.max(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
+
+[compare]: https://github.com/nodef/extra-array/wiki/max
+[map]: https://github.com/nodef/extra-array/wiki/maxOn

@@ -28,3 +28,6 @@ array.isInfixOn(x, [-2, -3], v => Math.abs(v));
 
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
+
+[compare]: https://github.com/nodef/extra-array/wiki/isInfix
+[map]: https://github.com/nodef/extra-array/wiki/isInfixOn

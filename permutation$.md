@@ -34,3 +34,6 @@ array.permutation$(x, 3, 0.3);
 - [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [shuffle(): PHP](https://www.php.net/manual/en/function.shuffle.php)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
+
+[default]: https://github.com/nodef/extra-array/wiki/permutation
+[update]: https://github.com/nodef/extra-array/wiki/permutation$

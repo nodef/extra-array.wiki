@@ -22,3 +22,6 @@ array.push([1, 2], 3, 4);
 
 - [Array.prototype.push(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+
+[default]: https://github.com/nodef/extra-array/wiki/push
+[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push

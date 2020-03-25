@@ -27,3 +27,6 @@ array.slice$(x, 2, 4);
 ### references
 
 - [Array.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+
+[default]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice
+[update]: https://github.com/nodef/extra-array/wiki/slice$

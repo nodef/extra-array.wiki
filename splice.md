@@ -28,3 +28,6 @@ array.splice(x, 2, 2, 30, 40);
 
 - [Array.prototype.splice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+
+[default]: https://github.com/nodef/extra-array/wiki/splice
+[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice

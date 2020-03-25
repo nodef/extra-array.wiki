@@ -23,3 +23,7 @@ array.getLerp(x, 0.9);
 
 - [lerp(): Processing](https://processing.org/reference/lerp_.html)
 - [ArrayList.get(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
+
+[one]: https://github.com/nodef/extra-array/wiki/get
+[all]: https://github.com/nodef/extra-array/wiki/getAll
+[fractional]: https://github.com/nodef/extra-array/wiki/getLerp

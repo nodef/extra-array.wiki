@@ -22,3 +22,6 @@ array.unshift([3, 4], 1, 2);
 
 - [Array.prototype.unshift(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+
+[default]: https://github.com/nodef/extra-array/wiki/unshift
+[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift

@@ -25,3 +25,6 @@ x;
 - [Array.prototype.filter(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 - [array_filter: PHP](https://www.php.net/manual/en/function.array-filter.php)
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
+
+[default]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter
+[update]: https://github.com/nodef/extra-array/wiki/filter$

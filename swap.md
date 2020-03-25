@@ -27,3 +27,6 @@ array.swap(x, 0, 0);
 - [Collections.swap(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 - [List-Extra.swapAt(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#swapAt)
+
+[default]: https://github.com/nodef/extra-array/wiki/swap
+[update]: https://github.com/nodef/extra-array/wiki/swap$

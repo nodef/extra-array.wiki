@@ -29,3 +29,6 @@ array.isPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 - [String.prototype.startsWith(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith)
 - [array-starts-with: @oprogramador](https://www.npmjs.com/package/array-starts-with)
 - [List-Extra.isPrefixOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isPrefixOf)
+
+[compare]: https://github.com/nodef/extra-array/wiki/isPrefix
+[map]: https://github.com/nodef/extra-array/wiki/isPrefixOn

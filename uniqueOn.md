@@ -27,3 +27,6 @@ array.uniqueOn(x, v => Math.abs(v));
 - [Data.List.nub(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:nub)
 - [List-Extra.unique(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#unique)
 - [List-Extra.uniqueBy(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#uniqueBy)
+
+[compare]: https://github.com/nodef/extra-array/wiki/unique
+[map]: https://github.com/nodef/extra-array/wiki/uniqueOn

@@ -21,3 +21,6 @@ array.shift([1, 2, 3, 4]);
 
 - [Array.prototype.shift(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+
+[default]: https://github.com/nodef/extra-array/wiki/shift
+[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift
