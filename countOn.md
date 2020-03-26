@@ -1,4 +1,4 @@
-Counts occurrences of a value.
+Counts occurrences of values.
 > Alternatives: [one], [all].
 
 ```javascript
