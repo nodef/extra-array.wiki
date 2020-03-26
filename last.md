@@ -1,4 +1,5 @@
 Gets last value.
+> Alternatives: [head], [tail], [init], [last].
 
 ```javascript
 array.last(x);
@@ -18,3 +19,8 @@ array.last([]);
 ### references
 
 - [Data.List.last(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:last)
+
+[head]: https://github.com/nodef/extra-array/wiki/head
+[tail]: https://github.com/nodef/extra-array/wiki/tail
+[init]: https://github.com/nodef/extra-array/wiki/init
+[last]: https://github.com/nodef/extra-array/wiki/last
