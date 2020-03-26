@@ -1,5 +1,5 @@
 Gets last value.
-> Alternatives: [head], [tail], [init], [last].
+> Similar: [head], [tail], [init], [last].
 
 ```javascript
 array.last(x);

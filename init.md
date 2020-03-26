@@ -1,5 +1,5 @@
 Gets values except last.
-> Alternatives: [head], [tail], [init], [last].
+> Similar: [head], [tail], [init], [last].
 
 ```javascript
 array.init(x);
