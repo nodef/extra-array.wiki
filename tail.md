@@ -3,7 +3,6 @@ Gets values except first.
 ```javascript
 array.tail(x);
 // x: an array
-// --> except first
 ```
 
 ```javascript

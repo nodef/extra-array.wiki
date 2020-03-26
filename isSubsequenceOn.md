@@ -26,7 +26,7 @@ array.isSubsequenceOn(x, [-2, -4], v => Math.abs(v));
 
 ### references
 
-- [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
+- [Data.List.isSubsequenceOf(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
 [compare]: https://github.com/nodef/extra-array/wiki/isSubsequence

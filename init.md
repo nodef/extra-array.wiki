@@ -3,7 +3,6 @@ Gets values except last.
 ```javascript
 array.init(x);
 // x: an array
-// --> except last
 ```
 
 ```javascript
@@ -18,4 +17,4 @@ array.init([1]);
 
 ### references
 
-- [Data.List.init: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
+- [Data.List.init(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)

@@ -3,7 +3,6 @@ Gets last value.
 ```javascript
 array.last(x);
 // x: an array
-// --> last value
 ```
 
 ```javascript
@@ -18,4 +17,4 @@ array.last([]);
 
 ### references
 
-- [Data.List.last: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:last)
+- [Data.List.last(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:last)
