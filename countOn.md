@@ -1,25 +1,24 @@
 Counts occurrences of a value.
-> Alternatives: [one], [one-map], [all-map].
+> Alternatives: [one], [all].
 
 ```javascript
-array.countOn(x, v, [fn], [ths]);
+array.countOn(x, [fn], [ths]);
 // x:   an array
-// v:   value
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> occurrences
+// --> Map {value => count}
 ```
 
 ```javascript
 const array = require('extra-array');
 
 var x = [1, 1, 2, 2, 4];
-array.countOn(x, 2);
-// 2           ^  ^
+array.countOn(x);
+// Map(3) { 1 => 2, 2 => 2, 4 => 1 }
 
-var x = [1, 1, 2, 2, 4];
-array.countOn(x, 3, v => v % 2);
-// 2     ^  ^
+var x = [1, 2, 3, 4];
+array.countOn(x, v => v % 2);
+// Map(2) { 1 => 2, 0 => 2 }
 ```
 
 ### references
@@ -29,5 +28,4 @@ array.countOn(x, 3, v => v % 2);
 - [List-Extra.count(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
 
 [one]: https://github.com/nodef/extra-array/wiki/count
-[one-map]: https://github.com/nodef/extra-array/wiki/countOn
-[all-map]: https://github.com/nodef/extra-array/wiki/countAllOn
+[all]: https://github.com/nodef/extra-array/wiki/countOn
