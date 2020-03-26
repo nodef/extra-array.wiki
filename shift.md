@@ -1,5 +1,6 @@
 Removes first value.
-> Alternatives: [default], [update].
+> Alternatives: [default], [update].<br>
+> Similar: [push], [pop], [shift], [unshift].
 
 ```javascript
 array.shift(x);
@@ -24,3 +25,7 @@ array.shift([1, 2, 3, 4]);
 
 [default]: https://github.com/nodef/extra-array/wiki/shift
 [update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift
+[push]: https://github.com/nodef/extra-array/wiki/push
+[pop]: https://github.com/nodef/extra-array/wiki/pop
+[shift]: https://github.com/nodef/extra-array/wiki/shift
+[unshift]: https://github.com/nodef/extra-array/wiki/unshift

@@ -1,5 +1,6 @@
 Adds values to the start.
-> Alternatives: [default], [update].
+> Alternatives: [default], [update].<br>
+> Similar: [push], [pop], [shift], [unshift].
 
 ```javascript
 array.unshift(x, ...vs);
@@ -25,3 +26,7 @@ array.unshift([3, 4], 1, 2);
 
 [default]: https://github.com/nodef/extra-array/wiki/unshift
 [update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift
+[push]: https://github.com/nodef/extra-array/wiki/push
+[pop]: https://github.com/nodef/extra-array/wiki/pop
+[shift]: https://github.com/nodef/extra-array/wiki/shift
+[unshift]: https://github.com/nodef/extra-array/wiki/unshift

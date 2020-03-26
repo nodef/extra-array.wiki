@@ -1,5 +1,6 @@
 Removes last value.
-> Alternatives: [default], [update].
+> Alternatives: [default], [update].<br>
+> Similar: [push], [pop], [shift], [unshift].
 
 ```javascript
 array.pop(x);
@@ -24,3 +25,7 @@ array.pop([1, 2, 3, 4]);
 
 [default]: https://github.com/nodef/extra-array/wiki/pop
 [update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop
+[push]: https://github.com/nodef/extra-array/wiki/push
+[pop]: https://github.com/nodef/extra-array/wiki/pop
+[shift]: https://github.com/nodef/extra-array/wiki/shift
+[unshift]: https://github.com/nodef/extra-array/wiki/unshift
