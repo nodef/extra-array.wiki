@@ -1,5 +1,6 @@
 Copies part of array within.
-> Alternatives: [default], [update].
+> Alternatives: [default], [update].<br>
+> Similar: [within], [another].
 
 ```javascript
 array.copyWithin(x, j, [i], [I]);
@@ -29,4 +30,6 @@ array.copyWithin(x, 3, 1, 2);
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 
 [default]: https://github.com/nodef/extra-array/wiki/copyWithin
-[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin
+[update]: https://github.com/nodef/extra-array/wiki/copyWithin$
+[within]: https://github.com/nodef/extra-array/wiki/copyWithin
+[another]: https://github.com/nodef/extra-array/wiki/copy

@@ -1,5 +1,6 @@
 Copies part of array to another.
-> Alternatives: [default], [update].
+> Alternatives: [default], [update].<br>
+> Similar: [within], [another].
 
 ```javascript
 array.copy$(x, y, [j], [i], [I]);
@@ -42,3 +43,5 @@ array.copy$(x, y, 1, 1, 2);
 
 [default]: https://github.com/nodef/extra-array/wiki/copy
 [update]: https://github.com/nodef/extra-array/wiki/copy$
+[within]: https://github.com/nodef/extra-array/wiki/copyWithin
+[another]: https://github.com/nodef/extra-array/wiki/copy
