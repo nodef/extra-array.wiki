@@ -6,8 +6,7 @@ array.fill(x, v, [i], [I]);
 // x: an array
 // v: value
 // i: start index (0)
-// I: end index (x.length-1)
-// --> filled
+// I: end index (end)
 ```
 
 ```javascript
@@ -30,4 +29,4 @@ array.fill(x, 2, 1, 3);
 - [Array.prototype.fill(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
 
 [default]: https://github.com/nodef/extra-array/wiki/fill
-[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill
+[update]: https://github.com/nodef/extra-array/wiki/fill$
