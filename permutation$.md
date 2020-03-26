@@ -1,4 +1,4 @@
-Rearranges values in arbitrary order.
+Picks an arbitrary permutation.
 > Alternatives: [default], [update].
 
 ```javascript

@@ -1,4 +1,4 @@
-Lists all possible arrangements.
+Lists all possible permutations.
 
 ```javascript
 array.permutations(x);
