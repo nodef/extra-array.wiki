@@ -11,10 +11,12 @@ array.pop(x);
 ```javascript
 const array = require('extra-array');
 
-array.pop([1, 2, 3]);
+var x = [1, 2, 3];
+array.pop(x);
 // [3, [1, 2]]
 
-array.pop([1, 2, 3, 4]);
+var x = [1, 2, 3, 4];
+array.pop(x);
 // [4, [1, 2, 3]]
 ```
 
@@ -24,7 +26,7 @@ array.pop([1, 2, 3, 4]);
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 
 [default]: https://github.com/nodef/extra-array/wiki/pop
-[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop
+[update]: https://github.com/nodef/extra-array/wiki/pop$
 [push]: https://github.com/nodef/extra-array/wiki/push
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [shift]: https://github.com/nodef/extra-array/wiki/shift

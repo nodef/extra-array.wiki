@@ -6,16 +6,17 @@ Adds values to the end.
 array.push(x, ...vs);
 // x:  an array
 // vs: values to add
-// --> pushed
+// --> array
 ```
 
 ```javascript
 const array = require('extra-array');
 
-array.push([1, 2], 3);
+var x = [1, 2];
+array.push(x, 3);
 // [1, 2, 3]
 
-array.push([1, 2], 3, 4);
+array.push(x, 3, 4);
 // [1, 2, 3, 4]
 ```
 
@@ -25,7 +26,7 @@ array.push([1, 2], 3, 4);
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 
 [default]: https://github.com/nodef/extra-array/wiki/push
-[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push
+[update]: https://github.com/nodef/extra-array/wiki/push$
 [push]: https://github.com/nodef/extra-array/wiki/push
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [shift]: https://github.com/nodef/extra-array/wiki/shift
