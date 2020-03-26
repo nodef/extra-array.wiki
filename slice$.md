@@ -1,11 +1,11 @@
-Keeps only the selected region.
+Gets a part of array.
 > Alternatives: [default], [update].
 
 ```javascript
 array.slice$(x, [i], [I]);
 // x: an array (updated)
 // i: start index (0)
-// I: end index   (x.length)
+// I: end index (end)
 // --> x
 ```
 
@@ -28,5 +28,5 @@ array.slice$(x, 2, 4);
 
 - [Array.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
-[default]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice
+[default]: https://github.com/nodef/extra-array/wiki/slice
 [update]: https://github.com/nodef/extra-array/wiki/slice$
