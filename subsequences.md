@@ -1,4 +1,4 @@
-Lists all possible partial sequences.
+Lists all possible subsequences.
 
 ```javascript
 array.subsequences(x);

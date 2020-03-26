@@ -1,4 +1,4 @@
-Gives an arbitrary prefix.
+Picks an arbitrary prefix.
 
 ```javascript
 array.prefix(x, [n], [r]);

@@ -1,4 +1,4 @@
-Gives values of an array present in another.
+Gives values present in both arrays.
 > Alternatives: [compare], [map].
 
 ```javascript

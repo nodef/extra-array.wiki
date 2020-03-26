@@ -1,4 +1,4 @@
-Gives union of first array with another.
+Gives values present in any array.
 > Alternatives: [compare], [compare-update], [map], [map-update].
 
 ```javascript

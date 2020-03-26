@@ -1,4 +1,4 @@
-Gives an arbitrary suffix.
+Picks an arbitrary suffix.
 
 ```javascript
 array.suffix(x, [n], [r]);

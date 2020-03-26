@@ -1,4 +1,4 @@
-Gives an arbitrary infix.
+Picks an arbitrary infix.
 
 ```javascript
 array.infix(x, [n], [r]);

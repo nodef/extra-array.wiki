@@ -1,4 +1,4 @@
-Gives an arbitrary subsequence.
+Picks an arbitrary subsequence.
 
 ```javascript
 array.subsequence(x, [n], [r]);
