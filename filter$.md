@@ -1,4 +1,4 @@
-Keeps the values which pass the test.
+Keeps values which pass a test.
 > Alternatives: [default], [update].
 
 ```javascript
@@ -26,5 +26,5 @@ x;
 - [array_filter: PHP](https://www.php.net/manual/en/function.array-filter.php)
 - [Data.List.filter(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 
-[default]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter
+[default]: https://github.com/nodef/extra-array/wiki/filter
 [update]: https://github.com/nodef/extra-array/wiki/filter$

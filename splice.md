@@ -7,7 +7,7 @@ array.splice(x, i, [n], ...vs);
 // i:  remove index
 // n:  no. of values to remove
 // vs: values to insert
-// --> [[...removed], [...updated]]
+// --> [removed, array]
 ```
 
 ```javascript
@@ -30,4 +30,4 @@ array.splice(x, 2, 2, 30, 40);
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 
 [default]: https://github.com/nodef/extra-array/wiki/splice
-[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
+[update]: https://github.com/nodef/extra-array/wiki/splice$
