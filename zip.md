@@ -1,8 +1,8 @@
-Combines values from n arrays, with a function.
+Combines values from n arrays.
 
 ```javascript
 array.zip(x, [fn], [ths]);
-// xs:  n arrays
+// xs:  arrays
 // fn:  combine function (a, b, c, ...)
 // ths: this argument
 // --> combined values
