@@ -1,5 +1,5 @@
 Gets values from the left.
-> Alternatives: [default], [update].
+> Alternatives: [default], [update].<br>
 > Similar: [left], [middle], [right].
 
 ```javascript
