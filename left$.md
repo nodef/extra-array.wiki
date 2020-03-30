@@ -1,0 +1,35 @@
+Gets values from the left.
+> Similar: [left], [middle], [right].
+
+```javascript
+array.left$(x, [n]);
+// x: an array (updated)
+// n: number of values (1)
+// --> x
+```
+
+```javascript
+const array = require('extra-array');
+
+var x = [1, 2, 3];
+array.left$(x, 1);
+// [1]
+
+x;
+// [1]
+
+var x = [1, 2, 3];
+array.left$(x, 2);
+// [1, 2]
+```
+
+### references
+
+- [LEFT$(): QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/LEFT_.htm)
+- [Strings.Left(): Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.left?view=netframework-4.8)
+- [Left(): Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/left-function)
+- [Data.List.init(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
+
+[left]: https://github.com/nodef/extra-array/wiki/left
+[middle]: https://github.com/nodef/extra-array/wiki/middle
+[right]: https://github.com/nodef/extra-array/wiki/right
