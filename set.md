@@ -1,4 +1,4 @@
-Sets value at index (+ve, -ve).
+Sets value at index.
 > Alternatives: [default], [update].
 
 ```javascript
@@ -6,7 +6,6 @@ array.set(x, i, v);
 // x: an array
 // i: index (-ve: from right)
 // v: value
-// --> set array
 ```
 
 ```javascript

@@ -1,4 +1,4 @@
-Sets value at index (+ve, -ve).
+Sets value at index.
 > Alternatives: [default], [update].
 
 ```javascript

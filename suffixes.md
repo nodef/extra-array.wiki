@@ -1,8 +1,9 @@
 Lists all possible suffixes.
 
 ```javascript
-array.suffixes(x);
+array.suffixes(x, [n]);
 // x: an array
+// n: number of values (-1 => any)
 // --> ...suffixes
 ```
 

@@ -6,7 +6,6 @@ array.isPrefix(x, y, [fn]);
 // x:  an array
 // y:  prefix?
 // fn: compare function (a, b)
-// --> true if prefix
 ```
 
 ```javascript

@@ -1,8 +1,9 @@
 Lists all possible infixes.
 
 ```javascript
-array.infixes(x);
+array.infixes(x, [n]);
 // x: an array
+// n: number of values (-1 => any)
 // --> ...infixes
 ```
 

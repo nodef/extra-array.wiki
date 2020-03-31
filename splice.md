@@ -5,7 +5,7 @@ Removes or replaces existing values.
 array.splice(x, i, [n], ...vs);
 // x:  an array
 // i:  remove index
-// n:  no. of values to remove
+// n:  number of values to remove (rest)
 // vs: values to insert
 // --> [removed, array]
 ```

@@ -6,7 +6,6 @@ array.isSubsequence(x, y, [fn]);
 // x:  an array
 // y:  subsequence?
 // fn: compare function (a, b)
-// --> true if subsequence
 ```
 
 ```javascript

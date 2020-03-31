@@ -1,4 +1,4 @@
-Removes duplicate elements.
+Removes duplicate values.
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -6,7 +6,6 @@ array.uniqueOn(x, [fn], [ths]);
 // x:   an array
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> unique values
 ```
 
 ```javascript

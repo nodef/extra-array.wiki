@@ -6,6 +6,7 @@ array.union$(x, y, [fn]);
 // x:  an array (updated)
 // y:  another array
 // fn: compare function (a, b)
+// --> x
 ```
 
 ```javascript

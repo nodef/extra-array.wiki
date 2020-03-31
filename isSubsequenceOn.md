@@ -7,7 +7,6 @@ array.isSubsequenceOn(x, y, [fn], [ths]);
 // y:   subsequence?
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> true if subsequence
 ```
 
 ```javascript

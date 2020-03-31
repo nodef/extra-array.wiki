@@ -7,7 +7,6 @@ array.isPermutationOn(x, y, [fn], [ths]);
 // y:   permutation?
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> true if permutation
 ```
 
 ```javascript

@@ -2,10 +2,9 @@ Gets value at fractional index.
 > Alternatives: [one], [all], [fractional].
 
 ```javascript
-array.getLerp(x, [n]);
+array.getLerp(x, f);
 // x: an array
 // f: fractional index 0->1
-// --> value
 ```
 
 ```javascript

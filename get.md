@@ -1,11 +1,10 @@
-Gets value at index (+ve, -ve).
+Gets value at index.
 > Alternatives: [one], [all], [fractional].
 
 ```javascript
 array.get(x, i);
 // x: an array
 // i: index (-ve: from right)
-// --> value
 ```
 
 ```javascript

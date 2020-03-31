@@ -7,7 +7,6 @@ array.isDisjointOn(x, y, [fn], [ths]);
 // y:   another array
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> true if disjoint
 ```
 
 ```javascript

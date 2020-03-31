@@ -6,7 +6,6 @@ array.isDisjoint(x, y, [fn]);
 // x:  an array
 // y:  another array
 // fn: compare function (a, b)
-// --> true if disjoint
 ```
 
 ```javascript

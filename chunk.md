@@ -1,4 +1,4 @@
-Splits array into chunks of given size.
+Breaks array into chunks of given size.
 
 ```javascript
 array.chunk(x, [n]);

@@ -1,11 +1,10 @@
-Removes duplicate elements.
+Removes duplicate values.
 > Alternatives: [compare], [map].
 
 ```javascript
 array.unique(x, [fn]);
 // x:  an array
 // fn: compare function (a, b)
-// --> unique values
 ```
 
 ```javascript

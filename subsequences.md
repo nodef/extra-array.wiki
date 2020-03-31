@@ -1,8 +1,9 @@
 Lists all possible subsequences.
 
 ```javascript
-array.subsequences(x);
+array.subsequences(x, [n]);
 // x: an array
+// n: number of values (-1 => any)
 // --> ...subsequences
 ```
 

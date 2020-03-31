@@ -1,4 +1,4 @@
-Gets values from the middle.
+Gets values from middle.
 > Alternatives: [default], [update].<br>
 > Similar: [left], [middle], [right].
 

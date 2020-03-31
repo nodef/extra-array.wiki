@@ -5,7 +5,6 @@ Checks if there are no duplicate values.
 array.isUnique(x, [fn]);
 // x:  an array
 // fn: compare function (a, b)
-// --> true if no duplicates
 ```
 
 ```javascript

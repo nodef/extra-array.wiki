@@ -1,4 +1,4 @@
-Keeps similar values together and in order.
+Breaks array keeping similar values together.
 > Alternatives: [compare], [map].
 
 ```javascript

@@ -7,7 +7,6 @@ array.isInfixOn(x, y, [fn], [ths]);
 // y:   infix?
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> true if infix
 ```
 
 ```javascript

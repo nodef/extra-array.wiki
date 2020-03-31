@@ -2,7 +2,7 @@ Counts values which satisfy a test.
 > Alternatives: [one], [all].
 
 ```javascript
-array.count(x, v, [fn]);
+array.count(x, fn, [ths]);
 // x:   an array
 // fn:  test function (v, i, x)
 // ths: this argument

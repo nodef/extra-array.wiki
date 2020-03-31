@@ -1,8 +1,9 @@
 Lists all possible prefixes.
 
 ```javascript
-array.prefixes(x);
+array.prefixes(x, [n]);
 // x: an array
+// n: number of values (-1 => any)
 // --> ...prefixes
 ```
 

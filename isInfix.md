@@ -6,7 +6,6 @@ array.isInfix(x, y, [fn]);
 // x:  an array
 // y:  infix?
 // fn: compare function (a, b)
-// --> true if infix
 ```
 
 ```javascript

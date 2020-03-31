@@ -1,7 +1,7 @@
 Repeats an array given times.
 
 ```javascript
-array.repeat(x, n)
+array.repeat(x, n);
 // x: an array
 // n: times
 ```

@@ -6,7 +6,6 @@ array.isPermutation(x, y, [fn]);
 // x:  an array
 // y:  permutation?
 // fn: compare function (a, b)
-// --> true if permutation
 ```
 
 ```javascript

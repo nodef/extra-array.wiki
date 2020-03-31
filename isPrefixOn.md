@@ -5,9 +5,8 @@ Checks if array starts with a prefix.
 array.isPrefixOn(x, y, [fn], [ths]);
 // x:   an array
 // y:   prefix?
-// fn   map function (v, i, x)
+// fn:  map function (v, i, x)
 // ths: this argument
-// --> true if prefix
 ```
 
 ```javascript

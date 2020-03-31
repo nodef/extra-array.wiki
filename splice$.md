@@ -3,9 +3,9 @@ Removes or replaces existing values.
 
 ```javascript
 array.splice$(x, i, [n], ...vs);
-// x:  an array
+// x:  an array (updated)
 // i:  remove index
-// n:  no. of values to remove
+// n:  number of values to remove (rest)
 // vs: values to insert
 // --> removed
 ```

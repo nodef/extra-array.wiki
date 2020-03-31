@@ -6,7 +6,6 @@ array.isSuffix(x, y, [fn]);
 // x:  an array
 // y:  suffix?
 // fn: compare function (a, b)
-// --> true if suffix
 ```
 
 ```javascript

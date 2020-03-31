@@ -5,6 +5,7 @@ Finds smallest and largest values.
 array.range(x, [fn]);
 // x:  an array
 // fn: compare function (a, b)
+// --> [min, max]
 ```
 
 ```javascript

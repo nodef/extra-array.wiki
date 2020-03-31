@@ -2,10 +2,11 @@ Finds smallest and largest values.
 > Alternatives: [compare], [map].
 
 ```javascript
-array.rangeOn(x, [fn]);
+array.rangeOn(x, [fn], [ths]);
 // x:   an array
 // fn:  map function (v, i, x)
 // ths: this argument
+// --> [min, max]
 ```
 
 ```javascript

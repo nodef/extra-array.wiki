@@ -1,4 +1,4 @@
-Breaks array into values, by test.
+Segregates array keeping similar values together.
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -6,7 +6,7 @@ array.partition(x, fn, [ths]);
 // x:   an array
 // fn:  test function (v, i, x)
 // ths: this argument
-// --> [[...satisfies], [...doesnt]]
+// --> [satisfies, doesnt]
 ```
 
 ```javascript

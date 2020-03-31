@@ -1,8 +1,9 @@
 Lists all possible permutations.
 
 ```javascript
-array.permutations(x);
+array.permutations(x, [n]);
 // x: an array
+// n: number of values (-1 => any)
 // --> ...permutations
 ```
 
