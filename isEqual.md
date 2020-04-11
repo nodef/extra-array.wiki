@@ -5,7 +5,6 @@ array.isEqual(x, y, [fn]);
 // x:  an array
 // y:  another array
 // fn: compare function (a, b)
-// --> true if equal
 ```
 
 ```javascript
