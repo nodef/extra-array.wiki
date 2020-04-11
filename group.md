@@ -1,4 +1,4 @@
-Breaks array keeping similar values together.
+Breaks array keeping similar values together. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -26,3 +26,6 @@ array.group(x, (a, b) => Math.abs(a) - Math.abs(b));
 
 [compare]: https://github.com/nodef/extra-array/wiki/group
 [map]: https://github.com/nodef/extra-array/wiki/groupOn
+[:running:]: https://npm.runkit.com/@extra-array/group
+[:package:]: https://www.npmjs.com/package/@extra-array/group
+[:moon:]: https://www.npmjs.com/package/@extra-array/group.min

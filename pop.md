@@ -1,4 +1,4 @@
-Removes last value.
+Removes last value. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
@@ -31,3 +31,6 @@ array.pop(x);
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [shift]: https://github.com/nodef/extra-array/wiki/shift
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
+[:running:]: https://npm.runkit.com/@extra-array/pop
+[:package:]: https://www.npmjs.com/package/@extra-array/pop
+[:moon:]: https://www.npmjs.com/package/@extra-array/pop.min

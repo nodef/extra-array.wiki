@@ -1,4 +1,4 @@
-Removes duplicate values.
+Removes duplicate values. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -29,3 +29,6 @@ array.uniqueOn(x, v => Math.abs(v));
 
 [compare]: https://github.com/nodef/extra-array/wiki/unique
 [map]: https://github.com/nodef/extra-array/wiki/uniqueOn
+[:running:]: https://npm.runkit.com/@extra-array/unique-on
+[:package:]: https://www.npmjs.com/package/@extra-array/unique-on
+[:moon:]: https://www.npmjs.com/package/@extra-array/unique-on.min

@@ -1,4 +1,4 @@
-Counts values which satisfy a test.
+Counts values which satisfy a test. [:running:] [:package:] [:moon:]
 > Alternatives: [one], [all].
 
 ```javascript
@@ -24,3 +24,6 @@ array.count(x, v => v % 2 === 0);
 
 [one]: https://github.com/nodef/extra-array/wiki/count
 [all]: https://github.com/nodef/extra-array/wiki/countOn
+[:running:]: https://npm.runkit.com/@extra-array/count
+[:package:]: https://www.npmjs.com/package/@extra-array/count
+[:moon:]: https://www.npmjs.com/package/@extra-array/count.min

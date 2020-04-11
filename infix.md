@@ -1,4 +1,4 @@
-Picks an arbitrary infix.
+Picks an arbitrary infix. [:running:] [:package:] [:moon:]
 
 ```javascript
 array.infix(x, [n], [r]);
@@ -20,3 +20,6 @@ array.infix(x, 1);
 array.infix(x, 1, 0.5);
 // [2]
 ```
+[:running:]: https://npm.runkit.com/@extra-array/infix
+[:package:]: https://www.npmjs.com/package/@extra-array/infix
+[:moon:]: https://www.npmjs.com/package/@extra-array/infix.min

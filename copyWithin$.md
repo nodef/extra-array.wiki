@@ -1,4 +1,4 @@
-Copies part of array within.
+Copies part of array within. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [within], [another].
 
@@ -39,3 +39,6 @@ array.copyWithin$(x, 3, 1, 2);
 [update]: https://github.com/nodef/extra-array/wiki/copyWithin$
 [within]: https://github.com/nodef/extra-array/wiki/copyWithin
 [another]: https://github.com/nodef/extra-array/wiki/copy
+[:running:]: https://npm.runkit.com/@extra-array/copy-within-update
+[:package:]: https://www.npmjs.com/package/@extra-array/copy-within-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/copy-within-update.min

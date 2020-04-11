@@ -1,4 +1,4 @@
-Finds index of leftmost value passing the test.
+Finds index of leftmost value passing the test. [:running:] [:package:] [:moon:]
 > Alternatives: [left], [all].
 
 ```javascript
@@ -28,3 +28,6 @@ array.findIndex(x, v => v % 2 == 1);
 
 [left]: https://github.com/nodef/extra-array/wiki/findIndex
 [all]: https://github.com/nodef/extra-array/wiki/findIndices
+[:running:]: https://npm.runkit.com/@extra-array/find-index
+[:package:]: https://www.npmjs.com/package/@extra-array/find-index
+[:moon:]: https://www.npmjs.com/package/@extra-array/find-index.min

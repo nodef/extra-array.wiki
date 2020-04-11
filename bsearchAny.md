@@ -1,4 +1,4 @@
-Binary searches value in [sorted] array.
+Binary searches value in [sorted] array. [:running:] [:package:] [:moon:]
 > Alternatives: [left], [right], [any], [closest].
 
 ```javascript
@@ -38,3 +38,6 @@ array.bsearchAny(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 [right]: https://github.com/nodef/extra-array/wiki/bsearchRight
 [any]: https://github.com/nodef/extra-array/wiki/bsearchAny
 [closest]: https://github.com/nodef/extra-array/wiki/bsearchClosest
+[:running:]: https://npm.runkit.com/@extra-array/bsearch-any
+[:package:]: https://www.npmjs.com/package/@extra-array/bsearch-any
+[:moon:]: https://www.npmjs.com/package/@extra-array/bsearch-any.min

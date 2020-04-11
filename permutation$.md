@@ -1,4 +1,4 @@
-Picks an arbitrary permutation.
+Picks an arbitrary permutation. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -37,3 +37,6 @@ array.permutation$(x, 3, 0.3);
 
 [default]: https://github.com/nodef/extra-array/wiki/permutation
 [update]: https://github.com/nodef/extra-array/wiki/permutation$
+[:running:]: https://npm.runkit.com/@extra-array/permutation-update
+[:package:]: https://www.npmjs.com/package/@extra-array/permutation-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/permutation-update.min

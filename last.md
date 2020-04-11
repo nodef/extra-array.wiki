@@ -1,4 +1,4 @@
-Gets last value.
+Gets last value. [:running:] [:package:] [:moon:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -24,3 +24,6 @@ array.last([]);
 [tail]: https://github.com/nodef/extra-array/wiki/tail
 [init]: https://github.com/nodef/extra-array/wiki/init
 [last]: https://github.com/nodef/extra-array/wiki/last
+[:running:]: https://npm.runkit.com/@extra-array/last
+[:package:]: https://www.npmjs.com/package/@extra-array/last
+[:moon:]: https://www.npmjs.com/package/@extra-array/last.min

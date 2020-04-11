@@ -1,4 +1,4 @@
-Lists all possible permutations.
+Lists all possible permutations. [:running:] [:package:] [:moon:]
 
 ```javascript
 array.permutations(x, [n]);
@@ -27,3 +27,6 @@ const array = require('extra-array');
 ### references
 
 - [Data.List.permutations(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:permutations)
+[:running:]: https://npm.runkit.com/@extra-array/permutations
+[:package:]: https://www.npmjs.com/package/@extra-array/permutations
+[:moon:]: https://www.npmjs.com/package/@extra-array/permutations.min

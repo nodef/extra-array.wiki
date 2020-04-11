@@ -1,4 +1,4 @@
-Searches a value from left.
+Searches a value from left. [:running:] [:package:] [:moon:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -30,3 +30,6 @@ array.search(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 [left]: https://github.com/nodef/extra-array/wiki/search
 [right]: https://github.com/nodef/extra-array/wiki/searchRight
 [all]: https://github.com/nodef/extra-array/wiki/searchAll
+[:running:]: https://npm.runkit.com/@extra-array/search
+[:package:]: https://www.npmjs.com/package/@extra-array/search
+[:moon:]: https://www.npmjs.com/package/@extra-array/search.min

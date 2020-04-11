@@ -1,4 +1,4 @@
-Counts occurrences of values.
+Counts occurrences of values. [:running:] [:package:] [:moon:]
 > Alternatives: [one], [all].
 
 ```javascript
@@ -29,3 +29,6 @@ array.countOn(x, v => v % 2);
 
 [one]: https://github.com/nodef/extra-array/wiki/count
 [all]: https://github.com/nodef/extra-array/wiki/countOn
+[:running:]: https://npm.runkit.com/@extra-array/count-on
+[:package:]: https://www.npmjs.com/package/@extra-array/count-on
+[:moon:]: https://www.npmjs.com/package/@extra-array/count-on.min

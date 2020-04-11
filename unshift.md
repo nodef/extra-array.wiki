@@ -1,4 +1,4 @@
-Adds values to the start.
+Adds values to the start. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
@@ -31,3 +31,6 @@ array.unshift(x, 1, 2);
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [shift]: https://github.com/nodef/extra-array/wiki/shift
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
+[:running:]: https://npm.runkit.com/@extra-array/unshift
+[:package:]: https://www.npmjs.com/package/@extra-array/unshift
+[:moon:]: https://www.npmjs.com/package/@extra-array/unshift.min

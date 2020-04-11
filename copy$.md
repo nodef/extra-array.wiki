@@ -1,4 +1,4 @@
-Copies part of array to another.
+Copies part of array to another. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [within], [another].
 
@@ -45,3 +45,6 @@ array.copy$(x, y, 1, 1, 2);
 [update]: https://github.com/nodef/extra-array/wiki/copy$
 [within]: https://github.com/nodef/extra-array/wiki/copyWithin
 [another]: https://github.com/nodef/extra-array/wiki/copy
+[:running:]: https://npm.runkit.com/@extra-array/copy-update
+[:package:]: https://www.npmjs.com/package/@extra-array/copy-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/copy-update.min

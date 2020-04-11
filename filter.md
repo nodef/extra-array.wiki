@@ -1,4 +1,4 @@
-Keeps values which pass a test.
+Keeps values which pass a test. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -24,3 +24,6 @@ array.filter(x, v => v % 2 === 0);
 
 [default]: https://github.com/nodef/extra-array/wiki/filter
 [update]: https://github.com/nodef/extra-array/wiki/filter$
+[:running:]: https://npm.runkit.com/@extra-array/filter
+[:package:]: https://www.npmjs.com/package/@extra-array/filter
+[:moon:]: https://www.npmjs.com/package/@extra-array/filter.min

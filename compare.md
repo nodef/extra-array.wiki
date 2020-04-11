@@ -1,4 +1,4 @@
-Compares two arrays.
+Compares two arrays. [:running:] [:package:] [:moon:]
 
 ```javascript
 array.compare(x, y, [fn]);
@@ -30,3 +30,6 @@ array.compare(x, [1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 - [String.prototype.localeCompare(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare)
 - [string::compare: cplusplus](http://www.cplusplus.com/reference/string/string/compare/)
 - [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
+[:running:]: https://npm.runkit.com/@extra-array/compare
+[:package:]: https://www.npmjs.com/package/@extra-array/compare
+[:moon:]: https://www.npmjs.com/package/@extra-array/compare.min

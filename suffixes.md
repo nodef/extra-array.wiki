@@ -1,4 +1,4 @@
-Lists all possible suffixes.
+Lists all possible suffixes. [:running:] [:package:] [:moon:]
 
 ```javascript
 array.suffixes(x, [n]);
@@ -20,3 +20,6 @@ const array = require('extra-array');
 ### references
 
 - [Data.List.tails(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tails)
+[:running:]: https://npm.runkit.com/@extra-array/suffixes
+[:package:]: https://www.npmjs.com/package/@extra-array/suffixes
+[:moon:]: https://www.npmjs.com/package/@extra-array/suffixes.min

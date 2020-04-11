@@ -1,4 +1,4 @@
-Gets zero-based index.
+Gets zero-based index. [:running:] [:package:] [:moon:]
 > Similar: [index], [indexRange], [length].
 
 ```javascript
@@ -28,3 +28,6 @@ array.index(x, -10);
 [index]: https://github.com/nodef/extra-array/wiki/index
 [indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
 [length]: https://github.com/nodef/extra-array/wiki/length
+[:running:]: https://npm.runkit.com/@extra-array/index
+[:package:]: https://www.npmjs.com/package/@extra-array/index
+[:moon:]: https://www.npmjs.com/package/@extra-array/index.min

@@ -1,4 +1,4 @@
-Gets values except first.
+Gets values except first. [:running:] [:package:] [:moon:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -24,3 +24,6 @@ array.tail([1]);
 [tail]: https://github.com/nodef/extra-array/wiki/tail
 [init]: https://github.com/nodef/extra-array/wiki/init
 [last]: https://github.com/nodef/extra-array/wiki/last
+[:running:]: https://npm.runkit.com/@extra-array/tail
+[:package:]: https://www.npmjs.com/package/@extra-array/tail
+[:moon:]: https://www.npmjs.com/package/@extra-array/tail.min

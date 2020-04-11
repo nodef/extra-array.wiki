@@ -1,4 +1,4 @@
-Reverses the values.
+Reverses the values. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -22,3 +22,6 @@ array.reverse([1, 2, 3, 4]);
 
 [default]: https://github.com/nodef/extra-array/wiki/reverse
 [update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse
+[:running:]: https://npm.runkit.com/@extra-array/reverse
+[:package:]: https://www.npmjs.com/package/@extra-array/reverse
+[:moon:]: https://www.npmjs.com/package/@extra-array/reverse.min

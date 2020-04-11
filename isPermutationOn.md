@@ -1,4 +1,4 @@
-Checks if array has a permutation.
+Checks if array has a permutation. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -30,3 +30,6 @@ array.isPermutationOn(x, [3, -1, -2, 4], v => Math.abs(v));
 
 [compare]: https://github.com/nodef/extra-array/wiki/isPermutation
 [map]: https://github.com/nodef/extra-array/wiki/isPermutationOn
+[:running:]: https://npm.runkit.com/@extra-array/is-permutation-on
+[:package:]: https://www.npmjs.com/package/@extra-array/is-permutation-on
+[:moon:]: https://www.npmjs.com/package/@extra-array/is-permutation-on.min

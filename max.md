@@ -1,4 +1,4 @@
-Finds largest value.
+Finds largest value. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -24,3 +24,6 @@ array.max(x, (a, b) => Math.abs(a) - Math.abs(b));
 
 [compare]: https://github.com/nodef/extra-array/wiki/max
 [map]: https://github.com/nodef/extra-array/wiki/maxOn
+[:running:]: https://npm.runkit.com/@extra-array/max
+[:package:]: https://www.npmjs.com/package/@extra-array/max
+[:moon:]: https://www.npmjs.com/package/@extra-array/max.min

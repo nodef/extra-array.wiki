@@ -1,4 +1,4 @@
-Finds indices of values passing the test.
+Finds indices of values passing the test. [:running:] [:package:] [:moon:]
 > Alternatives: [left], [all].
 
 ```javascript
@@ -27,3 +27,6 @@ array.findIndices(x, v => v % 2 == 1);
 
 [left]: https://github.com/nodef/extra-array/wiki/findIndex
 [all]: https://github.com/nodef/extra-array/wiki/findIndices
+[:running:]: https://npm.runkit.com/@extra-array/find-indices
+[:package:]: https://www.npmjs.com/package/@extra-array/find-indices
+[:moon:]: https://www.npmjs.com/package/@extra-array/find-indices.min

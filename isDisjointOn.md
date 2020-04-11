@@ -1,4 +1,4 @@
-Checks if arrays have no value in common.
+Checks if arrays have no value in common. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -30,3 +30,6 @@ array.isDisjointOn(x, [-2, -5], v => Math.abs(v));
 
 [compare]: https://github.com/nodef/extra-array/wiki/isDisjoint
 [map]: https://github.com/nodef/extra-array/wiki/isDisjointOn
+[:running:]: https://npm.runkit.com/@extra-array/is-disjoint-on
+[:package:]: https://www.npmjs.com/package/@extra-array/is-disjoint-on
+[:moon:]: https://www.npmjs.com/package/@extra-array/is-disjoint-on.min

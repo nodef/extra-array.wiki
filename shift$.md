@@ -1,4 +1,4 @@
-Removes first value.
+Removes first value. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
@@ -33,3 +33,6 @@ array.shift$(x);
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [shift]: https://github.com/nodef/extra-array/wiki/shift
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
+[:running:]: https://npm.runkit.com/@extra-array/shift-update
+[:package:]: https://www.npmjs.com/package/@extra-array/shift-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/shift-update.min

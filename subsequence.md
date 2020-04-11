@@ -1,4 +1,4 @@
-Picks an arbitrary subsequence.
+Picks an arbitrary subsequence. [:running:] [:package:] [:moon:]
 
 ```javascript
 array.subsequence(x, [n], [r]);
@@ -27,3 +27,6 @@ array.subsequence(x, 2, 0.3);
 - [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [shuffle(): PHP](https://www.php.net/manual/en/function.shuffle.php)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
+[:running:]: https://npm.runkit.com/@extra-array/subsequence
+[:package:]: https://www.npmjs.com/package/@extra-array/subsequence
+[:moon:]: https://www.npmjs.com/package/@extra-array/subsequence.min

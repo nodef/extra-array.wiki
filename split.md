@@ -1,4 +1,4 @@
-Breaks array considering test as separator.
+Breaks array considering test as separator. [:running:] [:package:] [:moon:]
 
 ```javascript
 array.split(x, fn, [ths]);
@@ -23,3 +23,6 @@ array.split(x, v => v % 2===0);
 ### references
 
 - [String.prototype.split(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
+[:running:]: https://npm.runkit.com/@extra-array/split
+[:package:]: https://www.npmjs.com/package/@extra-array/split
+[:moon:]: https://www.npmjs.com/package/@extra-array/split.min

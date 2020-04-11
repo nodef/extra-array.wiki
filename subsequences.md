@@ -1,4 +1,4 @@
-Lists all possible subsequences.
+Lists all possible subsequences. [:running:] [:package:] [:moon:]
 
 ```javascript
 array.subsequences(x, [n]);
@@ -25,3 +25,6 @@ const array = require('extra-array');
 ### references
 
 - [Data.List.subsequences(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
+[:running:]: https://npm.runkit.com/@extra-array/subsequences
+[:package:]: https://www.npmjs.com/package/@extra-array/subsequences
+[:moon:]: https://www.npmjs.com/package/@extra-array/subsequences.min

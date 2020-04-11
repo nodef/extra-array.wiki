@@ -1,4 +1,4 @@
-Gets values from middle.
+Gets values from middle. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [left], [middle], [right].
 
@@ -31,3 +31,6 @@ array.middle(x, 1, 2);
 [left]: https://github.com/nodef/extra-array/wiki/left
 [middle]: https://github.com/nodef/extra-array/wiki/middle
 [right]: https://github.com/nodef/extra-array/wiki/right
+[:running:]: https://npm.runkit.com/@extra-array/middle
+[:package:]: https://www.npmjs.com/package/@extra-array/middle
+[:moon:]: https://www.npmjs.com/package/@extra-array/middle.min

@@ -1,4 +1,4 @@
-Removes or replaces existing values.
+Removes or replaces existing values. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -31,3 +31,6 @@ array.splice(x, 2, 2, 30, 40);
 
 [default]: https://github.com/nodef/extra-array/wiki/splice
 [update]: https://github.com/nodef/extra-array/wiki/splice$
+[:running:]: https://npm.runkit.com/@extra-array/splice
+[:package:]: https://www.npmjs.com/package/@extra-array/splice
+[:moon:]: https://www.npmjs.com/package/@extra-array/splice.min

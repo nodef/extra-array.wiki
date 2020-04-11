@@ -1,4 +1,4 @@
-Rotates values in array.
+Rotates values in array. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -34,3 +34,6 @@ array.rotate$(x, -1);
 
 [default]: https://github.com/nodef/extra-array/wiki/rotate
 [update]: https://github.com/nodef/extra-array/wiki/rotate$
+[:running:]: https://npm.runkit.com/@extra-array/rotate-update
+[:package:]: https://www.npmjs.com/package/@extra-array/rotate-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/rotate-update.min

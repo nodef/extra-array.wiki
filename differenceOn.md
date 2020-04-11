@@ -1,4 +1,4 @@
-Gives values of an array not present in another.
+Gives values of an array not present in another. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -31,3 +31,6 @@ array.differenceOn(x, [-2, -4], v => Math.abs(v));
 
 [compare]: https://github.com/nodef/extra-array/wiki/difference
 [map]: https://github.com/nodef/extra-array/wiki/differenceOn
+[:running:]: https://npm.runkit.com/@extra-array/difference-on
+[:package:]: https://www.npmjs.com/package/@extra-array/difference-on
+[:moon:]: https://www.npmjs.com/package/@extra-array/difference-on.min

@@ -1,4 +1,4 @@
-Places values of an array between another.
+Places values of an array between another. [:running:] [:package:] [:moon:]
 
 ```javascript
 array.interleave(x, y, [m], [n]);
@@ -30,3 +30,6 @@ array.interleave(x, y, 1, 2);
 
 - [Data.List.intersperse(): Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
 - [Data.List.intercalate(): Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
+[:running:]: https://npm.runkit.com/@extra-array/interleave
+[:package:]: https://www.npmjs.com/package/@extra-array/interleave
+[:moon:]: https://www.npmjs.com/package/@extra-array/interleave.min

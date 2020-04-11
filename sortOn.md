@@ -1,4 +1,4 @@
-Arranges values in an order.
+Arranges values in an order. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [compare-update], [map], [map-update].
 
 ```javascript
@@ -28,3 +28,6 @@ array.sortOn(x, v => v.toLowerCase());
 [compare-update]: https://github.com/nodef/extra-array/wiki/sort$
 [map]: https://github.com/nodef/extra-array/wiki/sortOn
 [map-update]: https://github.com/nodef/extra-array/wiki/sortOn$
+[:running:]: https://npm.runkit.com/@extra-array/sort-on
+[:package:]: https://www.npmjs.com/package/@extra-array/sort-on
+[:moon:]: https://www.npmjs.com/package/@extra-array/sort-on.min

@@ -1,4 +1,4 @@
-Gets value at fractional index.
+Gets value at fractional index. [:running:] [:package:] [:moon:]
 > Alternatives: [one], [all], [fractional].
 
 ```javascript
@@ -26,3 +26,6 @@ array.getLerp(x, 0.9);
 [one]: https://github.com/nodef/extra-array/wiki/get
 [all]: https://github.com/nodef/extra-array/wiki/getAll
 [fractional]: https://github.com/nodef/extra-array/wiki/getLerp
+[:running:]: https://npm.runkit.com/@extra-array/get-lerp
+[:package:]: https://www.npmjs.com/package/@extra-array/get-lerp
+[:moon:]: https://www.npmjs.com/package/@extra-array/get-lerp.min

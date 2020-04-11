@@ -1,4 +1,4 @@
-Updates values based on map function.
+Updates values based on map function. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -28,3 +28,6 @@ x;
 
 [default]: https://github.com/nodef/extra-array/wiki/map
 [update]: https://github.com/nodef/extra-array/wiki/map$
+[:running:]: https://npm.runkit.com/@extra-array/map-update
+[:package:]: https://www.npmjs.com/package/@extra-array/map-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/map-update.min

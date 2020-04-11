@@ -1,4 +1,4 @@
-Binary searches closest value in [sorted] array.
+Binary searches closest value in [sorted] array. [:running:] [:package:] [:moon:]
 > Alternatives: [left], [right], [any], [closest].
 
 ```javascript
@@ -38,3 +38,6 @@ array.bsearchClosest(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 [right]: https://github.com/nodef/extra-array/wiki/bsearchRight
 [any]: https://github.com/nodef/extra-array/wiki/bsearchAny
 [closest]: https://github.com/nodef/extra-array/wiki/bsearchClosest
+[:running:]: https://npm.runkit.com/@extra-array/bsearch-closest
+[:package:]: https://www.npmjs.com/package/@extra-array/bsearch-closest
+[:moon:]: https://www.npmjs.com/package/@extra-array/bsearch-closest.min

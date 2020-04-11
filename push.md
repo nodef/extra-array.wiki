@@ -1,4 +1,4 @@
-Adds values to the end. 
+Adds values to the end. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
@@ -31,3 +31,6 @@ array.push(x, 3, 4);
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [shift]: https://github.com/nodef/extra-array/wiki/shift
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
+[:running:]: https://npm.runkit.com/@extra-array/push
+[:package:]: https://www.npmjs.com/package/@extra-array/push
+[:moon:]: https://www.npmjs.com/package/@extra-array/push.min

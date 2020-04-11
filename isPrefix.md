@@ -1,4 +1,4 @@
-Checks if array starts with a prefix.
+Checks if array starts with a prefix. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -31,3 +31,6 @@ array.isPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 
 [compare]: https://github.com/nodef/extra-array/wiki/isPrefix
 [map]: https://github.com/nodef/extra-array/wiki/isPrefixOn
+[:running:]: https://npm.runkit.com/@extra-array/is-prefix
+[:package:]: https://www.npmjs.com/package/@extra-array/is-prefix
+[:moon:]: https://www.npmjs.com/package/@extra-array/is-prefix.min

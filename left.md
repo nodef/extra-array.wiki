@@ -1,4 +1,4 @@
-Gets values from the left.
+Gets values from the left. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [left], [middle], [right].
 
@@ -31,3 +31,6 @@ array.left(x, 2);
 [left]: https://github.com/nodef/extra-array/wiki/left
 [middle]: https://github.com/nodef/extra-array/wiki/middle
 [right]: https://github.com/nodef/extra-array/wiki/right
+[:running:]: https://npm.runkit.com/@extra-array/left
+[:package:]: https://www.npmjs.com/package/@extra-array/left
+[:moon:]: https://www.npmjs.com/package/@extra-array/left.min

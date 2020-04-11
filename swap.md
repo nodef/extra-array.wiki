@@ -1,4 +1,4 @@
-Exchanges two values.
+Exchanges two values. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -30,3 +30,6 @@ array.swap(x, 0, 0);
 
 [default]: https://github.com/nodef/extra-array/wiki/swap
 [update]: https://github.com/nodef/extra-array/wiki/swap$
+[:running:]: https://npm.runkit.com/@extra-array/swap
+[:package:]: https://www.npmjs.com/package/@extra-array/swap
+[:moon:]: https://www.npmjs.com/package/@extra-array/swap.min

@@ -1,4 +1,4 @@
-Breaks array at given indices.
+Breaks array at given indices. [:running:] [:package:] [:moon:]
 > Alternatives: [left], [right].
 
 ```javascript
@@ -31,3 +31,6 @@ array.cut(x, [0, 4]);
 
 [left]: https://github.com/nodef/extra-array/wiki/cut
 [right]: https://github.com/nodef/extra-array/wiki/cutRight
+[:running:]: https://npm.runkit.com/@extra-array/cut
+[:package:]: https://www.npmjs.com/package/@extra-array/cut
+[:moon:]: https://www.npmjs.com/package/@extra-array/cut.min

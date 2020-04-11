@@ -1,4 +1,4 @@
-Fills with given value.
+Fills with given value. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -36,3 +36,6 @@ array.fill$(x, 2, 1, 3);
 
 [default]: https://github.com/nodef/extra-array/wiki/fill
 [update]: https://github.com/nodef/extra-array/wiki/fill$
+[:running:]: https://npm.runkit.com/@extra-array/fill-update
+[:package:]: https://www.npmjs.com/package/@extra-array/fill-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/fill-update.min

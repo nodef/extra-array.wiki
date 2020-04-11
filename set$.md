@@ -1,4 +1,4 @@
-Sets value at index.
+Sets value at index. [:running:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -31,3 +31,6 @@ array.set$(x, -1, -8);
 
 [default]: https://github.com/nodef/extra-array/wiki/set
 [update]: https://github.com/nodef/extra-array/wiki/set$
+[:running:]: https://npm.runkit.com/@extra-array/set-update
+[:package:]: https://www.npmjs.com/package/@extra-array/set-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/set-update.min

@@ -1,4 +1,4 @@
-Lists all possible infixes.
+Lists all possible infixes. [:running:] [:package:] [:moon:]
 
 ```javascript
 array.infixes(x, [n]);
@@ -20,3 +20,6 @@ const array = require('extra-array');
 ### references
 
 - [Data.List.infixes(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:infixes)
+[:running:]: https://npm.runkit.com/@extra-array/infixes
+[:package:]: https://www.npmjs.com/package/@extra-array/infixes
+[:moon:]: https://www.npmjs.com/package/@extra-array/infixes.min

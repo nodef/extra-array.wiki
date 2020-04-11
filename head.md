@@ -1,4 +1,4 @@
-Gets first value.
+Gets first value. [:running:] [:package:] [:moon:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -24,3 +24,6 @@ array.head([]);
 [tail]: https://github.com/nodef/extra-array/wiki/tail
 [init]: https://github.com/nodef/extra-array/wiki/init
 [last]: https://github.com/nodef/extra-array/wiki/last
+[:running:]: https://npm.runkit.com/@extra-array/head
+[:package:]: https://www.npmjs.com/package/@extra-array/head
+[:moon:]: https://www.npmjs.com/package/@extra-array/head.min

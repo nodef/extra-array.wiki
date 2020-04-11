@@ -1,4 +1,4 @@
-Checks if there are no duplicate values.
+Checks if there are no duplicate values. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -28,3 +28,6 @@ array.isUniqueOn(x, v => Math.abs(v));
 
 [compare]: https://github.com/nodef/extra-array/wiki/isUnique
 [map]: https://github.com/nodef/extra-array/wiki/isUniqueOn
+[:running:]: https://npm.runkit.com/@extra-array/is-unique-on
+[:package:]: https://www.npmjs.com/package/@extra-array/is-unique-on
+[:moon:]: https://www.npmjs.com/package/@extra-array/is-unique-on.min

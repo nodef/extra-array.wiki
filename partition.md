@@ -1,4 +1,4 @@
-Segregates array keeping similar values together.
+Segregates array keeping similar values together. [:running:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -27,3 +27,6 @@ array.partition(x, v => v % 2 == 1);
 
 [compare]: https://github.com/nodef/extra-array/wiki/partition
 [map]: https://github.com/nodef/extra-array/wiki/partitionOn
+[:running:]: https://npm.runkit.com/@extra-array/partition
+[:package:]: https://www.npmjs.com/package/@extra-array/partition
+[:moon:]: https://www.npmjs.com/package/@extra-array/partition.min
