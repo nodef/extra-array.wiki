@@ -1,4 +1,4 @@
-Binary searches value in [sorted] array. [:running:] [:package:] [:moon:]
+Binary searches value in [sorted] array. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right], [any], [closest].
 
 ```javascript
@@ -41,3 +41,4 @@ array.bsearchAny(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 [:running:]: https://npm.runkit.com/@extra-array/bsearch-any
 [:package:]: https://www.npmjs.com/package/@extra-array/bsearch-any
 [:moon:]: https://www.npmjs.com/package/@extra-array/bsearch-any.min
+[:vhs:]: https://asciinema.org/a/319330

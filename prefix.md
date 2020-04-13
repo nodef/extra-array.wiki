@@ -1,4 +1,4 @@
-Picks an arbitrary prefix. [:running:] [:package:] [:moon:]
+Picks an arbitrary prefix. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.prefix(x, [n], [r]);
@@ -23,3 +23,4 @@ array.prefix(x, -1, 0.5);
 [:running:]: https://npm.runkit.com/@extra-array/prefix
 [:package:]: https://www.npmjs.com/package/@extra-array/prefix
 [:moon:]: https://www.npmjs.com/package/@extra-array/prefix.min
+[:vhs:]: https://asciinema.org/a/319406

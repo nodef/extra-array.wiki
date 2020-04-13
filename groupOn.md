@@ -1,4 +1,4 @@
-Breaks array keeping similar values together. [:running:] [:package:] [:moon:]
+Breaks array keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -30,3 +30,4 @@ array.groupOn(x, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/group-on
 [:package:]: https://www.npmjs.com/package/@extra-array/group-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/group-on.min
+[:vhs:]: https://asciinema.org/a/319362

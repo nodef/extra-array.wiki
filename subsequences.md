@@ -1,4 +1,4 @@
-Lists all possible subsequences. [:running:] [:package:] [:moon:]
+Lists all possible subsequences. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.subsequences(x, [n]);
@@ -28,3 +28,4 @@ const array = require('extra-array');
 [:running:]: https://npm.runkit.com/@extra-array/subsequences
 [:package:]: https://www.npmjs.com/package/@extra-array/subsequences
 [:moon:]: https://www.npmjs.com/package/@extra-array/subsequences.min
+[:vhs:]: https://asciinema.org/a/319435

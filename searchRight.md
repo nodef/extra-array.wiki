@@ -1,4 +1,4 @@
-Searches a value from right. [:running:] [:package:] [:moon:]
+Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -33,3 +33,4 @@ array.searchRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-array/search-right
 [:package:]: https://www.npmjs.com/package/@extra-array/search-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/search-right.min
+[:vhs:]: https://asciinema.org/a/319420

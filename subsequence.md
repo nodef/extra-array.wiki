@@ -1,4 +1,4 @@
-Picks an arbitrary subsequence. [:running:] [:package:] [:moon:]
+Picks an arbitrary subsequence. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.subsequence(x, [n], [r]);
@@ -30,3 +30,4 @@ array.subsequence(x, 2, 0.3);
 [:running:]: https://npm.runkit.com/@extra-array/subsequence
 [:package:]: https://www.npmjs.com/package/@extra-array/subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-array/subsequence.min
+[:vhs:]: https://asciinema.org/a/319434

@@ -1,4 +1,4 @@
-Lists all possible suffixes. [:running:] [:package:] [:moon:]
+Lists all possible suffixes. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.suffixes(x, [n]);
@@ -23,3 +23,4 @@ const array = require('extra-array');
 [:running:]: https://npm.runkit.com/@extra-array/suffixes
 [:package:]: https://www.npmjs.com/package/@extra-array/suffixes
 [:moon:]: https://www.npmjs.com/package/@extra-array/suffixes.min
+[:vhs:]: https://asciinema.org/a/319437

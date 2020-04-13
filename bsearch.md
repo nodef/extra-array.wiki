@@ -1,4 +1,4 @@
-Binary searches leftmost value in [sorted] array. [:running:] [:package:] [:moon:]
+Binary searches leftmost value in [sorted] array. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right], [any], [closest].
 
 ```javascript
@@ -41,3 +41,4 @@ array.bsearch(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 [:running:]: https://npm.runkit.com/@extra-array/bsearch
 [:package:]: https://www.npmjs.com/package/@extra-array/bsearch
 [:moon:]: https://www.npmjs.com/package/@extra-array/bsearch.min
+[:vhs:]: https://asciinema.org/a/319329

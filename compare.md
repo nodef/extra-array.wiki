@@ -1,4 +1,4 @@
-Compares two arrays. [:running:] [:package:] [:moon:]
+Compares two arrays. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.compare(x, y, [fn]);
@@ -33,3 +33,4 @@ array.compare(x, [1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-array/compare
 [:package:]: https://www.npmjs.com/package/@extra-array/compare
 [:moon:]: https://www.npmjs.com/package/@extra-array/compare.min
+[:vhs:]: https://asciinema.org/a/319334

@@ -1,4 +1,4 @@
-Keeps values which pass a test. [:running:] [:package:] [:moon:]
+Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -27,3 +27,4 @@ array.filter(x, v => v % 2 === 0);
 [:running:]: https://npm.runkit.com/@extra-array/filter
 [:package:]: https://www.npmjs.com/package/@extra-array/filter
 [:moon:]: https://www.npmjs.com/package/@extra-array/filter.min
+[:vhs:]: https://asciinema.org/a/319352

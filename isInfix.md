@@ -1,4 +1,4 @@
-Checks if array contains an infix. [:running:] [:package:] [:moon:]
+Checks if array contains an infix. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -32,3 +32,4 @@ array.isInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-array/is-infix
 [:package:]: https://www.npmjs.com/package/@extra-array/is-infix
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-infix.min
+[:vhs:]: https://asciinema.org/a/319375

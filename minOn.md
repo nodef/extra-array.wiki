@@ -1,4 +1,4 @@
-Finds smallest value. [:running:] [:package:] [:moon:]
+Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -28,3 +28,4 @@ array.minOn(x, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/min-on
 [:package:]: https://www.npmjs.com/package/@extra-array/min-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/min-on.min
+[:vhs:]: https://asciinema.org/a/319398

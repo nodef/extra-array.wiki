@@ -1,4 +1,4 @@
-Finds smallest and largest values. [:running:] [:package:] [:moon:]
+Finds smallest and largest values. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -28,3 +28,4 @@ array.range(x, (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-array/range
 [:package:]: https://www.npmjs.com/package/@extra-array/range
 [:moon:]: https://www.npmjs.com/package/@extra-array/range.min
+[:vhs:]: https://asciinema.org/a/319410

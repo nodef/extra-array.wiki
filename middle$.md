@@ -1,4 +1,4 @@
-Gets values from middle. [:running:] [:package:] [:moon:]
+Gets values from middle. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [left], [middle], [right].
 
@@ -39,3 +39,4 @@ array.middle$(x, 1, 2);
 [:running:]: https://npm.runkit.com/@extra-array/middle-update
 [:package:]: https://www.npmjs.com/package/@extra-array/middle-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/middle-update.min
+[:vhs:]: https://asciinema.org/a/319395

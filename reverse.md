@@ -1,4 +1,4 @@
-Reverses the values. [:running:] [:package:] [:moon:]
+Reverses the values. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -25,3 +25,4 @@ array.reverse([1, 2, 3, 4]);
 [:running:]: https://npm.runkit.com/@extra-array/reverse
 [:package:]: https://www.npmjs.com/package/@extra-array/reverse
 [:moon:]: https://www.npmjs.com/package/@extra-array/reverse.min
+[:vhs:]: https://asciinema.org/a/319413

@@ -1,4 +1,4 @@
-Gets zero-based index. [:running:] [:package:] [:moon:]
+Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [index], [indexRange], [length].
 
 ```javascript
@@ -31,3 +31,4 @@ array.index(x, -10);
 [:running:]: https://npm.runkit.com/@extra-array/index
 [:package:]: https://www.npmjs.com/package/@extra-array/index
 [:moon:]: https://www.npmjs.com/package/@extra-array/index.min
+[:vhs:]: https://asciinema.org/a/319364

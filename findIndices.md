@@ -1,4 +1,4 @@
-Finds indices of values passing the test. [:running:] [:package:] [:moon:]
+Finds indices of values passing the test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [all].
 
 ```javascript
@@ -30,3 +30,4 @@ array.findIndices(x, v => v % 2 == 1);
 [:running:]: https://npm.runkit.com/@extra-array/find-indices
 [:package:]: https://www.npmjs.com/package/@extra-array/find-indices
 [:moon:]: https://www.npmjs.com/package/@extra-array/find-indices.min
+[:vhs:]: https://asciinema.org/a/319355

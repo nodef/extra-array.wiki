@@ -1,4 +1,4 @@
-Sets value at index. [:running:] [:package:] [:moon:]
+Sets value at index. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -29,3 +29,4 @@ array.set(x, -1, -8);
 [:running:]: https://npm.runkit.com/@extra-array/set
 [:package:]: https://www.npmjs.com/package/@extra-array/set
 [:moon:]: https://www.npmjs.com/package/@extra-array/set.min
+[:vhs:]: https://asciinema.org/a/319422

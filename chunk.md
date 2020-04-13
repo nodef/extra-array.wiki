@@ -1,4 +1,4 @@
-Breaks array into chunks of given size. [:running:] [:package:] [:moon:]
+Breaks array into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.chunk(x, [n]);
@@ -30,3 +30,4 @@ array.chunk(x, 3);
 [:running:]: https://npm.runkit.com/@extra-array/chunk
 [:package:]: https://www.npmjs.com/package/@extra-array/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-array/chunk.min
+[:vhs:]: https://asciinema.org/a/319333

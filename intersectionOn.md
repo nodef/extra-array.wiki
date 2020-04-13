@@ -1,4 +1,4 @@
-Gives values present in both arrays. [:running:] [:package:] [:moon:]
+Gives values present in both arrays. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -30,3 +30,4 @@ array.intersectionOn(x, [-2, -3, -5], v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/intersection-on
 [:package:]: https://www.npmjs.com/package/@extra-array/intersection-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/intersection-on.min
+[:vhs:]: https://asciinema.org/a/319371

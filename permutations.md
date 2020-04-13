@@ -1,4 +1,4 @@
-Lists all possible permutations. [:running:] [:package:] [:moon:]
+Lists all possible permutations. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.permutations(x, [n]);
@@ -30,3 +30,4 @@ const array = require('extra-array');
 [:running:]: https://npm.runkit.com/@extra-array/permutations
 [:package:]: https://www.npmjs.com/package/@extra-array/permutations
 [:moon:]: https://www.npmjs.com/package/@extra-array/permutations.min
+[:vhs:]: https://asciinema.org/a/319403

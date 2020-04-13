@@ -1,4 +1,4 @@
-Gets length of part of array. [:running:] [:package:] [:moon:]
+Gets length of part of array. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [index], [indexRange], [length].
 
 ```javascript
@@ -32,3 +32,4 @@ array.length(x, 1, -10);
 [:running:]: https://npm.runkit.com/@extra-array/length
 [:package:]: https://www.npmjs.com/package/@extra-array/length
 [:moon:]: https://www.npmjs.com/package/@extra-array/length.min
+[:vhs:]: https://asciinema.org/a/319390

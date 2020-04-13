@@ -1,4 +1,4 @@
-Breaks array considering test as separator. [:running:] [:package:] [:moon:]
+Breaks array considering test as separator. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.split(x, fn, [ths]);
@@ -26,3 +26,4 @@ array.split(x, v => v % 2===0);
 [:running:]: https://npm.runkit.com/@extra-array/split
 [:package:]: https://www.npmjs.com/package/@extra-array/split
 [:moon:]: https://www.npmjs.com/package/@extra-array/split.min
+[:vhs:]: https://asciinema.org/a/319433

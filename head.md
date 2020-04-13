@@ -1,4 +1,4 @@
-Gets first value. [:running:] [:package:] [:moon:]
+Gets first value. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -27,3 +27,4 @@ array.head([]);
 [:running:]: https://npm.runkit.com/@extra-array/head
 [:package:]: https://www.npmjs.com/package/@extra-array/head
 [:moon:]: https://www.npmjs.com/package/@extra-array/head.min
+[:vhs:]: https://asciinema.org/a/319363

@@ -1,4 +1,4 @@
-Finds largest value. [:running:] [:package:] [:moon:]
+Finds largest value. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -28,3 +28,4 @@ array.maxOn(x, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/max-on
 [:package:]: https://www.npmjs.com/package/@extra-array/max-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/max-on.min
+[:vhs:]: https://asciinema.org/a/319394

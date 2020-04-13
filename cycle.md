@@ -1,4 +1,4 @@
-Gives values that cycle through an array. [:running:] [:package:] [:moon:]
+Gives values that cycle through an array. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.cycle(x, n);
@@ -27,3 +27,4 @@ array.cycle(x, 6);
 [:running:]: https://npm.runkit.com/@extra-array/cycle
 [:package:]: https://www.npmjs.com/package/@extra-array/cycle
 [:moon:]: https://www.npmjs.com/package/@extra-array/cycle.min
+[:vhs:]: https://asciinema.org/a/319345

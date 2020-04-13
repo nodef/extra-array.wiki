@@ -1,4 +1,4 @@
-Gets a part of array. [:running:] [:package:] [:moon:]
+Gets a part of array. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -33,3 +33,4 @@ array.slice$(x, 2, 4);
 [:running:]: https://npm.runkit.com/@extra-array/slice-update
 [:package:]: https://www.npmjs.com/package/@extra-array/slice-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/slice-update.min
+[:vhs:]: https://asciinema.org/a/319425

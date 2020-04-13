@@ -1,4 +1,4 @@
-Lists all possible prefixes. [:running:] [:package:] [:moon:]
+Lists all possible prefixes. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.prefixes(x, [n]);
@@ -23,3 +23,4 @@ const array = require('extra-array');
 [:running:]: https://npm.runkit.com/@extra-array/prefixes
 [:package:]: https://www.npmjs.com/package/@extra-array/prefixes
 [:moon:]: https://www.npmjs.com/package/@extra-array/prefixes.min
+[:vhs:]: https://asciinema.org/a/319407

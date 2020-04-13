@@ -1,4 +1,4 @@
-Combines values from n arrays, with a function. [:running:] [:package:] [:moon:]
+Combines values from n arrays, with a function. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.zip(xs, [fn], [ths]);
@@ -31,3 +31,4 @@ array.zip([[1, 2, 3], [4, 5, 6]], (a, b) => a + b);
 [:running:]: https://npm.runkit.com/@extra-array/zip
 [:package:]: https://www.npmjs.com/package/@extra-array/zip
 [:moon:]: https://www.npmjs.com/package/@extra-array/zip.min
+[:vhs:]: https://asciinema.org/a/319449

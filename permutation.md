@@ -1,4 +1,4 @@
-Picks an arbitrary permutation. [:running:] [:package:] [:moon:]
+Picks an arbitrary permutation. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -34,3 +34,4 @@ array.permutation(x, 3, 0.3);
 [:running:]: https://npm.runkit.com/@extra-array/permutation
 [:package:]: https://www.npmjs.com/package/@extra-array/permutation
 [:moon:]: https://www.npmjs.com/package/@extra-array/permutation.min
+[:vhs:]: https://asciinema.org/a/319402

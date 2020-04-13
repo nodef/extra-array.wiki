@@ -1,4 +1,4 @@
-Arranges values in an order. [:running:] [:package:] [:moon:]
+Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [compare-update], [map], [map-update].
 
 ```javascript
@@ -34,3 +34,4 @@ array.sort$(x, (a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
 [:running:]: https://npm.runkit.com/@extra-array/sort-update
 [:package:]: https://www.npmjs.com/package/@extra-array/sort-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/sort-update.min
+[:vhs:]: https://asciinema.org/a/319427

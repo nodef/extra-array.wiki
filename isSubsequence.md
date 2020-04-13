@@ -1,4 +1,4 @@
-Checks if array has a subsequence. [:running:] [:package:] [:moon:]
+Checks if array has a subsequence. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -32,3 +32,4 @@ array.isSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-array/is-subsequence
 [:package:]: https://www.npmjs.com/package/@extra-array/is-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-subsequence.min
+[:vhs:]: https://asciinema.org/a/319381

@@ -1,4 +1,4 @@
-Gives values present in any array. [:running:] [:package:] [:moon:]
+Gives values present in any array. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [compare-update], [map], [map-update].
 
 ```javascript
@@ -37,3 +37,4 @@ array.union$(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-array/union-update
 [:package:]: https://www.npmjs.com/package/@extra-array/union-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/union-update.min
+[:vhs:]: https://asciinema.org/a/319441

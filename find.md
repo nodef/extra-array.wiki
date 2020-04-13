@@ -1,4 +1,4 @@
-Finds leftmost value passing the test. [:running:] [:package:] [:moon:]
+Finds leftmost value passing the test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -31,3 +31,4 @@ array.find(x, v => v % 2 == 1);
 [:running:]: https://npm.runkit.com/@extra-array/find
 [:package:]: https://www.npmjs.com/package/@extra-array/find
 [:moon:]: https://www.npmjs.com/package/@extra-array/find.min
+[:vhs:]: https://asciinema.org/a/319353

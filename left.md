@@ -1,4 +1,4 @@
-Gets values from the left. [:running:] [:package:] [:moon:]
+Gets values from the left. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [left], [middle], [right].
 
@@ -34,3 +34,4 @@ array.left(x, 2);
 [:running:]: https://npm.runkit.com/@extra-array/left
 [:package:]: https://www.npmjs.com/package/@extra-array/left
 [:moon:]: https://www.npmjs.com/package/@extra-array/left.min
+[:vhs:]: https://asciinema.org/a/319389

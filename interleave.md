@@ -1,4 +1,4 @@
-Places values of an array between another. [:running:] [:package:] [:moon:]
+Places values of an array between another. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.interleave(x, y, [m], [n]);
@@ -33,3 +33,4 @@ array.interleave(x, y, 1, 2);
 [:running:]: https://npm.runkit.com/@extra-array/interleave
 [:package:]: https://www.npmjs.com/package/@extra-array/interleave
 [:moon:]: https://www.npmjs.com/package/@extra-array/interleave.min
+[:vhs:]: https://asciinema.org/a/319369

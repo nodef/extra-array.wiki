@@ -1,4 +1,4 @@
-Binary searches rightmost value in [sorted] array. [:running:] [:package:] [:moon:]
+Binary searches rightmost value in [sorted] array. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right], [any], [closest].
 
 ```javascript
@@ -41,3 +41,4 @@ array.bsearchRight(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 [:running:]: https://npm.runkit.com/@extra-array/bsearch-right
 [:package:]: https://www.npmjs.com/package/@extra-array/bsearch-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/bsearch-right.min
+[:vhs:]: https://asciinema.org/a/319332

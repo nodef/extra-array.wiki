@@ -1,4 +1,4 @@
-Removes duplicate values. [:running:] [:package:] [:moon:]
+Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -31,3 +31,4 @@ array.unique(x, (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-array/unique
 [:package:]: https://www.npmjs.com/package/@extra-array/unique
 [:moon:]: https://www.npmjs.com/package/@extra-array/unique.min
+[:vhs:]: https://asciinema.org/a/319445

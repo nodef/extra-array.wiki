@@ -1,4 +1,4 @@
-Gets values except last. [:running:] [:package:] [:moon:]
+Gets values except last. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -27,3 +27,4 @@ array.init([1]);
 [:running:]: https://npm.runkit.com/@extra-array/init
 [:package:]: https://www.npmjs.com/package/@extra-array/init
 [:moon:]: https://www.npmjs.com/package/@extra-array/init.min
+[:vhs:]: https://asciinema.org/a/319368

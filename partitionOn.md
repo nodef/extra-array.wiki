@@ -1,4 +1,4 @@
-Segregates array keeping similar values together. [:running:] [:package:] [:moon:]
+Segregates array keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -30,3 +30,4 @@ array.partitionOn(x, v => v % 3);
 [:running:]: https://npm.runkit.com/@extra-array/partition-on
 [:package:]: https://www.npmjs.com/package/@extra-array/partition-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/partition-on.min
+[:vhs:]: https://asciinema.org/a/319400

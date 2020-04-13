@@ -1,4 +1,4 @@
-Checks if array ends with a suffix. [:running:] [:package:] [:moon:]
+Checks if array ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -34,3 +34,4 @@ array.isSuffix(x, [-3, -4], (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-array/is-suffix
 [:package:]: https://www.npmjs.com/package/@extra-array/is-suffix
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-suffix.min
+[:vhs:]: https://asciinema.org/a/319383

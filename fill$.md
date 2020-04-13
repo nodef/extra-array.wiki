@@ -1,4 +1,4 @@
-Fills with given value. [:running:] [:package:] [:moon:]
+Fills with given value. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -39,3 +39,4 @@ array.fill$(x, 2, 1, 3);
 [:running:]: https://npm.runkit.com/@extra-array/fill-update
 [:package:]: https://www.npmjs.com/package/@extra-array/fill-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/fill-update.min
+[:vhs:]: https://asciinema.org/a/319349

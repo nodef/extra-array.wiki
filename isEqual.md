@@ -1,4 +1,4 @@
-Checks if two arrays are equal. [:running:] [:package:] [:moon:]
+Checks if two arrays are equal. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.isEqual(x, y, [fn]);
@@ -28,3 +28,4 @@ array.isEqual(x, [11, 12], (a, b) => (a % 10) - (b % 10));
 [:running:]: https://npm.runkit.com/@extra-array/is-equal
 [:package:]: https://www.npmjs.com/package/@extra-array/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-equal.min
+[:vhs:]: https://asciinema.org/a/319374

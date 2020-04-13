@@ -1,4 +1,4 @@
-Counts occurrences of values. [:running:] [:package:] [:moon:]
+Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [one], [all].
 
 ```javascript
@@ -32,3 +32,4 @@ array.countOn(x, v => v % 2);
 [:running:]: https://npm.runkit.com/@extra-array/count-on
 [:package:]: https://www.npmjs.com/package/@extra-array/count-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/count-on.min
+[:vhs:]: https://asciinema.org/a/319342

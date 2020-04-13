@@ -1,4 +1,4 @@
-Exchanges two values. [:running:] [:package:] [:moon:]
+Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -39,3 +39,4 @@ array.swap$(x, 0, 0);
 [:running:]: https://npm.runkit.com/@extra-array/swap-update
 [:package:]: https://www.npmjs.com/package/@extra-array/swap-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/swap-update.min
+[:vhs:]: https://asciinema.org/a/319438

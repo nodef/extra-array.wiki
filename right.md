@@ -1,4 +1,4 @@
-Gets values from the right. [:running:] [:package:] [:moon:]
+Gets values from the right. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [left], [middle], [right].
 
@@ -34,3 +34,4 @@ array.right(x, 2);
 [:running:]: https://npm.runkit.com/@extra-array/right
 [:package:]: https://www.npmjs.com/package/@extra-array/right
 [:moon:]: https://www.npmjs.com/package/@extra-array/right.min
+[:vhs:]: https://asciinema.org/a/319415

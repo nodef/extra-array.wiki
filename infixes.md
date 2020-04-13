@@ -1,4 +1,4 @@
-Lists all possible infixes. [:running:] [:package:] [:moon:]
+Lists all possible infixes. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.infixes(x, [n]);
@@ -23,3 +23,4 @@ const array = require('extra-array');
 [:running:]: https://npm.runkit.com/@extra-array/infixes
 [:package:]: https://www.npmjs.com/package/@extra-array/infixes
 [:moon:]: https://www.npmjs.com/package/@extra-array/infixes.min
+[:vhs:]: https://asciinema.org/a/319367

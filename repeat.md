@@ -1,4 +1,4 @@
-Repeats an array given times. [:running:] [:package:] [:moon:]
+Repeats an array given times. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.repeat(x, n);
@@ -24,3 +24,4 @@ array.repeat(x, 3);
 [:running:]: https://npm.runkit.com/@extra-array/repeat
 [:package:]: https://www.npmjs.com/package/@extra-array/repeat
 [:moon:]: https://www.npmjs.com/package/@extra-array/repeat.min
+[:vhs:]: https://asciinema.org/a/319412

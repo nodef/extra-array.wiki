@@ -1,4 +1,4 @@
-Searches a value throughout. [:running:] [:package:] [:moon:]
+Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -33,3 +33,4 @@ array.searchAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 [:running:]: https://npm.runkit.com/@extra-array/search-all
 [:package:]: https://www.npmjs.com/package/@extra-array/search-all
 [:moon:]: https://www.npmjs.com/package/@extra-array/search-all.min
+[:vhs:]: https://asciinema.org/a/319419

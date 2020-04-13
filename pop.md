@@ -1,4 +1,4 @@
-Removes last value. [:running:] [:package:] [:moon:]
+Removes last value. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
@@ -34,3 +34,4 @@ array.pop(x);
 [:running:]: https://npm.runkit.com/@extra-array/pop
 [:package:]: https://www.npmjs.com/package/@extra-array/pop
 [:moon:]: https://www.npmjs.com/package/@extra-array/pop.min
+[:vhs:]: https://asciinema.org/a/319405

@@ -1,4 +1,4 @@
-Gets value at index. [:running:] [:package:] [:moon:]
+Gets value at index. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [one], [all], [fractional].
 
 ```javascript
@@ -28,3 +28,4 @@ array.get(x, -1);
 [:running:]: https://npm.runkit.com/@extra-array/get
 [:package:]: https://www.npmjs.com/package/@extra-array/get
 [:moon:]: https://www.npmjs.com/package/@extra-array/get.min
+[:vhs:]: https://asciinema.org/a/319358

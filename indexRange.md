@@ -1,4 +1,4 @@
-Gets index range of part of array. [:running:] [:package:] [:moon:]
+Gets index range of part of array. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [index], [indexRange], [length].
 
 ```javascript
@@ -33,3 +33,4 @@ array.indexRange(x, 1, -10);
 [:running:]: https://npm.runkit.com/@extra-array/index-range
 [:package:]: https://www.npmjs.com/package/@extra-array/index-range
 [:moon:]: https://www.npmjs.com/package/@extra-array/index-range.min
+[:vhs:]: https://asciinema.org/a/319365

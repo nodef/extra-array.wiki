@@ -1,4 +1,4 @@
-Updates values based on map function. [:running:] [:package:] [:moon:]
+Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -27,3 +27,4 @@ array.map(x, v => v * 2);
 [:running:]: https://npm.runkit.com/@extra-array/map
 [:package:]: https://www.npmjs.com/package/@extra-array/map
 [:moon:]: https://www.npmjs.com/package/@extra-array/map.min
+[:vhs:]: https://asciinema.org/a/319392

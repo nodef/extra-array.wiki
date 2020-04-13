@@ -1,4 +1,4 @@
-Picks an arbitrary suffix. [:running:] [:package:] [:moon:]
+Picks an arbitrary suffix. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.suffix(x, [n], [r]);
@@ -23,3 +23,4 @@ array.suffix(x, -1, 0.5);
 [:running:]: https://npm.runkit.com/@extra-array/suffix
 [:package:]: https://www.npmjs.com/package/@extra-array/suffix
 [:moon:]: https://www.npmjs.com/package/@extra-array/suffix.min
+[:vhs:]: https://asciinema.org/a/319436
