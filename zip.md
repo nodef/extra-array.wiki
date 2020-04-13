@@ -27,6 +27,7 @@ array.zip([[1, 2, 3], [4, 5, 6]], ([a, b]) => a + b);
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
 - [List-Extra.zip(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)
+
 [:running:]: https://npm.runkit.com/@extra-array/zip
 [:package:]: https://www.npmjs.com/package/@extra-array/zip
 [:moon:]: https://www.npmjs.com/package/@extra-array/zip.min
