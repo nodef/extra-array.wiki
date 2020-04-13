@@ -1,11 +1,10 @@
-Combines values from n arrays, with a function. [:running:] [:vhs:] [:package:] [:moon:]
+Combines values from n arrays. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.zip(xs, [fn], [ths]);
 // xs:  n arrays
-// fn:  combine function (a, b, c, ...)
+// fn:  map function ([...vs], i, x)
 // ths: this argument
-// --> combined values
 ```
 
 ```javascript
@@ -17,7 +16,7 @@ array.zip([[1, 2, 3], [4, 5, 6]]);
 array.zip([[1, 2, 3], [4, 5, 6], [0, 0, 0]]);
 // [ [ 1, 4, 0 ], [ 2, 5, 0 ], [ 3, 6, 0 ] ]
 
-array.zip([[1, 2, 3], [4, 5, 6]], (a, b) => a + b);
+array.zip([[1, 2, 3], [4, 5, 6]], ([a, b]) => a + b);
 // [ 5, 7, 9 ]
 ```
 
@@ -31,4 +30,4 @@ array.zip([[1, 2, 3], [4, 5, 6]], (a, b) => a + b);
 [:running:]: https://npm.runkit.com/@extra-array/zip
 [:package:]: https://www.npmjs.com/package/@extra-array/zip
 [:moon:]: https://www.npmjs.com/package/@extra-array/zip.min
-[:vhs:]: https://asciinema.org/a/319449
+[:vhs:]: https://asciinema.org/a/319471
