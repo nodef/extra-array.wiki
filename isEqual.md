@@ -25,6 +25,7 @@ array.isEqual(x, [11, 12], (a, b) => (a % 10) - (b % 10));
 
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
+
 [:running:]: https://npm.runkit.com/@extra-array/is-equal
 [:package:]: https://www.npmjs.com/package/@extra-array/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-equal.min

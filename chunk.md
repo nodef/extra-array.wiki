@@ -27,6 +27,7 @@ array.chunk(x, 3);
 - [chunk-array: @haio](https://www.npmjs.com/package/chunk-array)
 - [array_chunk: PHP](https://www.php.net/manual/en/function.array-chunk.php)
 - [List-Extra.groupsOf(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupsOf)
+
 [:running:]: https://npm.runkit.com/@extra-array/chunk
 [:package:]: https://www.npmjs.com/package/@extra-array/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-array/chunk.min
