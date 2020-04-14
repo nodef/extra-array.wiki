@@ -1,5 +1,5 @@
 Gets index range of part of array. [:running:] [:vhs:] [:package:] [:moon:]
-> Similar: [index], [indexRange], [length].
+> Similar: [index], [indexRange], [size].
 
 ```javascript
 array.indexRange(x, [i], [I]);
@@ -29,7 +29,7 @@ array.indexRange(x, 1, -10);
 
 [index]: https://github.com/nodef/extra-array/wiki/index
 [indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
-[length]: https://github.com/nodef/extra-array/wiki/length
+[size]: https://github.com/nodef/extra-array/wiki/size
 [:running:]: https://npm.runkit.com/@extra-array/index-range
 [:package:]: https://www.npmjs.com/package/@extra-array/index-range
 [:moon:]: https://www.npmjs.com/package/@extra-array/index-range.min
