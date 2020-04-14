@@ -32,7 +32,7 @@ array.size(x, 1, -10);
 [:running:]: https://npm.runkit.com/@extra-array/length
 [:package:]: https://www.npmjs.com/package/@extra-array/length
 [:moon:]: https://www.npmjs.com/package/@extra-array/length.min
-[:vhs:]: https://asciinema.org/a/319390
 [:running:]: https://npm.runkit.com/@extra-array/size
 [:package:]: https://www.npmjs.com/package/@extra-array/size
 [:moon:]: https://www.npmjs.com/package/@extra-array/size.min
+[:vhs:]: https://asciinema.org/a/319896
