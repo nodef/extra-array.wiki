@@ -1,0 +1,35 @@
+Gets size of part of array. [:running:] [:vhs:] [:package:] [:moon:]
+> Similar: [index], [indexRange], [size].
+
+```javascript
+array.size(x, [i], [I]);
+// x: an array
+// i: start index (-ve: from right) (0)
+// I: end index (-ve: from right) (end)
+```
+
+```javascript
+const array = require('extra-array');
+
+var x = [2, 4, 6, 8];
+array.size(x, 1);
+// 3
+
+array.size(x, 1, -1);
+// 2
+
+array.size(x, 1, -10);
+// 0
+```
+
+### references
+
+- [Array.prototype.slice(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+
+[index]: https://github.com/nodef/extra-array/wiki/index
+[indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
+[size]: https://github.com/nodef/extra-array/wiki/size
+[:running:]: https://npm.runkit.com/@extra-array/length
+[:package:]: https://www.npmjs.com/package/@extra-array/length
+[:moon:]: https://www.npmjs.com/package/@extra-array/length.min
+[:vhs:]: https://asciinema.org/a/319390

@@ -1,5 +1,5 @@
-Gets length of part of array. [:running:] [:vhs:] [:package:] [:moon:]
-> Similar: [index], [indexRange], [length].
+Gets size of part of array. [:running:] [:vhs:] [:package:] [:moon:]
+> Similar: [index], [indexRange], [size].
 
 ```javascript
 array.length(x, [i], [I]);
@@ -28,7 +28,7 @@ array.length(x, 1, -10);
 
 [index]: https://github.com/nodef/extra-array/wiki/index
 [indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
-[length]: https://github.com/nodef/extra-array/wiki/length
+[size]: https://github.com/nodef/extra-array/wiki/size
 [:running:]: https://npm.runkit.com/@extra-array/length
 [:package:]: https://www.npmjs.com/package/@extra-array/length
 [:moon:]: https://www.npmjs.com/package/@extra-array/length.min
