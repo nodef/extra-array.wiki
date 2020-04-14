@@ -1,5 +1,5 @@
 Gets value at index. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [one], [all], [fractional].
+> Alternatives: [one], [all].
 
 ```javascript
 array.get(x, i);
@@ -24,7 +24,6 @@ array.get(x, -1);
 
 [one]: https://github.com/nodef/extra-array/wiki/get
 [all]: https://github.com/nodef/extra-array/wiki/getAll
-[fractional]: https://github.com/nodef/extra-array/wiki/getLerp
 [:running:]: https://npm.runkit.com/@extra-array/get
 [:package:]: https://www.npmjs.com/package/@extra-array/get
 [:moon:]: https://www.npmjs.com/package/@extra-array/get.min
