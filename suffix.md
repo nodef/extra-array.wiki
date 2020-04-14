@@ -1,4 +1,5 @@
 Picks an arbitrary suffix. [:running:] [:vhs:] [:package:] [:moon:]
+> Similar: [suffix], [suffixes], [isSuffix].
 
 ```javascript
 array.suffix(x, [n], [r]);
@@ -24,3 +25,6 @@ array.suffix(x, -1, 0.5);
 [:package:]: https://www.npmjs.com/package/@extra-array/suffix
 [:moon:]: https://www.npmjs.com/package/@extra-array/suffix.min
 [:vhs:]: https://asciinema.org/a/319436
+[suffix]: https://github.com/nodef/extra-array/wiki/suffix
+[suffixes]: https://github.com/nodef/extra-array/wiki/suffixes
+[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix

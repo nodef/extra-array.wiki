@@ -1,4 +1,5 @@
 Picks an arbitrary infix. [:running:] [:vhs:] [:package:] [:moon:]
+> Similar: [infix], [infixes], [isInfix].
 
 ```javascript
 array.infix(x, [n], [r]);
@@ -24,3 +25,6 @@ array.infix(x, 1, 0.5);
 [:package:]: https://www.npmjs.com/package/@extra-array/infix
 [:moon:]: https://www.npmjs.com/package/@extra-array/infix.min
 [:vhs:]: https://asciinema.org/a/319366
+[infix]: https://github.com/nodef/extra-array/wiki/infix
+[infixes]: https://github.com/nodef/extra-array/wiki/infixes
+[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix

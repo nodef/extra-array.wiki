@@ -1,5 +1,6 @@
 Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [compare], [map].
+> Alternatives: [compare], [map].<br>
+> Similar: [value], [values], [isValue].
 
 ```javascript
 array.isValueOn(x, v, [fn], [ths]);
@@ -36,3 +37,6 @@ array.isValueOn(x, -3, v => Math.abs(v));
 [:vhs:]: https://asciinema.org/a/320031
 [:package:]: https://www.npmjs.com/package/@extra-array/is-value-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-value-on.min
+[value]: https://github.com/nodef/extra-array/wiki/value
+[values]: https://github.com/nodef/extra-array/wiki/values
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue

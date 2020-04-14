@@ -1,5 +1,6 @@
 Checks if array has a subsequence. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [compare], [map].
+> Alternatives: [compare], [map].<br>
+> Similar: [subsequence], [subsequences], [isSubsequence].
 
 ```javascript
 array.isSubsequenceOn(x, y, [fn], [ths]);
@@ -34,3 +35,6 @@ array.isSubsequenceOn(x, [-2, -4], v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/is-subsequence-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-subsequence-on.min
 [:vhs:]: https://asciinema.org/a/319382
+[subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
+[subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
+[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence

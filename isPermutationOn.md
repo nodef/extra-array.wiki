@@ -1,5 +1,6 @@
 Checks if array has a permutation. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [compare], [map].
+> Alternatives: [compare], [map].<br>
+> Similar: [permutation], [permutations], [isPermutation].
 
 ```javascript
 array.isPermutationOn(x, y, [fn], [ths]);
@@ -34,3 +35,6 @@ array.isPermutationOn(x, [3, -1, -2, 4], v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/is-permutation-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-permutation-on.min
 [:vhs:]: https://asciinema.org/a/319378
+[permutation]: https://github.com/nodef/extra-array/wiki/permutation
+[permutations]: https://github.com/nodef/extra-array/wiki/permutations
+[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

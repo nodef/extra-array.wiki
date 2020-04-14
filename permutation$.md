@@ -1,5 +1,6 @@
 Picks an arbitrary permutation. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [default], [update].
+> Alternatives: [default], [update].<br>
+> Similar: [permutation], [permutations], [isPermutation].
 
 ```javascript
 array.permutation$(x, [n], [r]);
@@ -41,3 +42,6 @@ array.permutation$(x, 3, 0.3);
 [:package:]: https://www.npmjs.com/package/@extra-array/permutation-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/permutation-update.min
 [:vhs:]: https://asciinema.org/a/319401
+[permutation]: https://github.com/nodef/extra-array/wiki/permutation
+[permutations]: https://github.com/nodef/extra-array/wiki/permutations
+[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

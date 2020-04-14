@@ -1,4 +1,5 @@
 Lists all possible values. [:running:] [:vhs:] [:package:] [:moon:]
+> Similar: [value], [values], [isValue].
 
 ```javascript
 array.values(x);
@@ -27,3 +28,6 @@ const array = require('extra-array');
 [:vhs:]: https://asciinema.org/a/320033
 [:package:]: https://www.npmjs.com/package/@extra-array/values
 [:moon:]: https://www.npmjs.com/package/@extra-array/values.min
+[value]: https://github.com/nodef/extra-array/wiki/value
+[values]: https://github.com/nodef/extra-array/wiki/values
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue

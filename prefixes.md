@@ -1,4 +1,5 @@
 Lists all possible prefixes. [:running:] [:vhs:] [:package:] [:moon:]
+> Similar: [prefix], [prefixes], [isPrefix].
 
 ```javascript
 array.prefixes(x, [n]);
@@ -25,3 +26,6 @@ const array = require('extra-array');
 [:package:]: https://www.npmjs.com/package/@extra-array/prefixes
 [:moon:]: https://www.npmjs.com/package/@extra-array/prefixes.min
 [:vhs:]: https://asciinema.org/a/319407
+[prefix]: https://github.com/nodef/extra-array/wiki/prefix
+[prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
+[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix

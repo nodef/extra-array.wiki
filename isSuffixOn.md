@@ -1,5 +1,6 @@
 Checks if array ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [compare], [map].
+> Alternatives: [compare], [map].<br>
+> Similar: [suffix], [suffixes], [isSuffix].
 
 ```javascript
 array.isSuffixOn(x, y, [fn], [ths]);
@@ -36,3 +37,6 @@ array.isSuffixOn(x, [-3, -4], v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/is-suffix-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-suffix-on.min
 [:vhs:]: https://asciinema.org/a/319384
+[suffix]: https://github.com/nodef/extra-array/wiki/suffix
+[suffixes]: https://github.com/nodef/extra-array/wiki/suffixes
+[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix

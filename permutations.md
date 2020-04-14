@@ -1,4 +1,5 @@
 Lists all possible permutations. [:running:] [:vhs:] [:package:] [:moon:]
+> Similar: [permutation], [permutations], [isPermutation].
 
 ```javascript
 array.permutations(x, [n]);
@@ -32,3 +33,6 @@ const array = require('extra-array');
 [:package:]: https://www.npmjs.com/package/@extra-array/permutations
 [:moon:]: https://www.npmjs.com/package/@extra-array/permutations.min
 [:vhs:]: https://asciinema.org/a/319403
+[permutation]: https://github.com/nodef/extra-array/wiki/permutation
+[permutations]: https://github.com/nodef/extra-array/wiki/permutations
+[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
