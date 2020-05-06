@@ -1,10 +1,9 @@
-Appends arrays to the end. [:running:] [:vhs:] [:package:] [:moon:]
+Appends arrays together. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [default], [update].
 
 ```javascript
-array.concat(x, ...ys);
-// x:  an array
-// ys: iterables to append
+array.concat(...xs);
+// xs: arrays to append
 ```
 
 ```javascript
