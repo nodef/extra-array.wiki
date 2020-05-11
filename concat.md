@@ -23,7 +23,7 @@ array.concat(x, y, y);
 
 ### references
 
-- [Array.prototype.concat(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
+- [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 
 [default]: https://github.com/nodef/extra-array/wiki/concat
 [update]: https://github.com/nodef/extra-array/wiki/concat$

@@ -1,4 +1,5 @@
 Combines values from arrays. [:running:] [:vhs:] [:package:] [:moon:]
+> Alternatives: [zip], [zipLongest].
 
 ```javascript
 array.zip(xs, [fn], [ths]);

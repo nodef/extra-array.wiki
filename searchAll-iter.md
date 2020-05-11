@@ -1,0 +1,36 @@
+Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:]
+> Alternatives: [left], [right], [all].
+
+```javascript
+iterable.searchAll(x, v, [fn]);
+// x:  an iterable
+// v:  search value
+// fn: compare function (a, b)
+// --> indices of value
+```
+
+```javascript
+const iterable = require('extra-iterable');
+
+var x = [1, 2, 3, 2, 5];
+[...iterable.searchAll(x, 2)];
+// [ 1, 3 ] ^     ^
+
+var x = [1, 2, 3, -2, 5];
+[...iterable.searchAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b))];
+// [ 1, 3 ] ^      ^
+```
+
+### references
+
+- [List-Extra.elemIndices: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndices)
+- [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
+- [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+
+[left]: https://github.com/nodef/extra-iterable/wiki/search
+[right]: https://github.com/nodef/extra-iterable/wiki/searchRight
+[all]: https://github.com/nodef/extra-iterable/wiki/searchAll
+[:running:]: https://npm.runkit.com/@extra-iterable/search-all
+[:package:]: https://www.npmjs.com/package/@extra-iterable/search-all
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-all.min
+[:vhs:]: https://asciinema.org/a/328777

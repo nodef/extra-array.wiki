@@ -16,9 +16,9 @@ array.reverse([1, 2, 3, 4]);
 
 ### references
 
-- [Array.prototype.reverse(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
+- [Array.prototype.reverse: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
+- [Collections.reverse: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#reverse(java.util.List))
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
-- [Collections.reverse(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#reverse(java.util.List))
 
 [default]: https://github.com/nodef/extra-array/wiki/reverse
 [update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse

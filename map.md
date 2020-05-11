@@ -18,9 +18,9 @@ array.map(x, v => v * 2);
 
 ### references
 
-- [Array.prototype.map(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
-- [array_filter: PHP](https://www.php.net/manual/en/function.array-reduce.php)
-- [Data.List.map(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
+- [Data.List.map: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
+- [Array.prototype.map: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+- [array_map: PHP](https://www.php.net/manual/en/function.array-map.php)
 
 [default]: https://github.com/nodef/extra-array/wiki/map
 [update]: https://github.com/nodef/extra-array/wiki/map$

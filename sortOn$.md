@@ -26,7 +26,8 @@ array.sortOn$(x, v => v.toLowerCase());
 
 ### references
 
-- [Data.Sort.sortOn(): Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortOn)
+- [Data.Sort.sortOn: Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortOn)
+- [Array.prototype.sort: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
 
 [compare]: https://github.com/nodef/extra-array/wiki/sort
 [compare-update]: https://github.com/nodef/extra-array/wiki/sort$

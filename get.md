@@ -20,7 +20,7 @@ array.get(x, -1);
 
 ### references
 
-- [ArrayList.get(): Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
+- [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 
 [one]: https://github.com/nodef/extra-array/wiki/get
 [all]: https://github.com/nodef/extra-array/wiki/getAll

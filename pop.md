@@ -21,8 +21,8 @@ array.pop(x);
 
 ### references
 
-- [Array.prototype.pop(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
-- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+- [Array.prototype.pop: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
+- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
 [default]: https://github.com/nodef/extra-array/wiki/pop
 [update]: https://github.com/nodef/extra-array/wiki/pop$

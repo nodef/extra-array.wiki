@@ -22,4 +22,4 @@ array.linspace(0, 1);
 
 ### references
 
-- [linspace(): MATLAB](https://in.mathworks.com/help/matlab/ref/linspace.html)
+- [linspace: MATLAB](https://in.mathworks.com/help/matlab/ref/linspace.html)

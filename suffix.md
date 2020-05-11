@@ -21,6 +21,7 @@ array.suffix(x, 1);
 array.suffix(x, -1, 0.5);
 // [2, 3]
 ```
+
 [:running:]: https://npm.runkit.com/@extra-array/suffix
 [:package:]: https://www.npmjs.com/package/@extra-array/suffix
 [:moon:]: https://www.npmjs.com/package/@extra-array/suffix.min

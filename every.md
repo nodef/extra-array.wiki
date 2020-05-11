@@ -21,6 +21,7 @@ array.every(x, v => v > -10);
 ### references
 
 - [Array.prototype.every: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
+- [all: Python](https://docs.python.org/3/library/functions.html#all)
 
 [:running:]: https://npm.runkit.com/@extra-array/every
 [:vhs:]: https://asciinema.org/a/329090

@@ -20,13 +20,8 @@ array.cutRight(x, [0, 4]);
 
 ### references
 
-- [Data.List.splitAt(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
-- [Data.List.takeWhile(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:takeWhile)
-- [Data.List.takeWhileEnd(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:takeWhileEnd)
-- [Data.List.dropWhile(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:dropWhile)
-- [Data.List.dropWhileEnd(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:dropWhileEnd)
-- [Data.List.span(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:span)
-- [Data.List.break(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:break)
+- [Data.List.splitAt: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
+- [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
 
 [left]: https://github.com/nodef/extra-array/wiki/cut
 [right]: https://github.com/nodef/extra-array/wiki/cutRight

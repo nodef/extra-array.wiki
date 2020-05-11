@@ -26,8 +26,7 @@ array.push$(x, 3, 4);
 
 ### references
 
-- [Array.prototype.push(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
-- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+- [Array.prototype.push: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 
 [default]: https://github.com/nodef/extra-array/wiki/push
 [update]: https://github.com/nodef/extra-array/wiki/push$

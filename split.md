@@ -22,7 +22,10 @@ array.split(x, v => v % 2===0);
 
 ### references
 
-- [String.prototype.split(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
+- [String.prototype.split: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
+- [String.split: Java](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html#split(java.lang.String))
+- [String.Split: C#](https://docs.microsoft.com/en-us/dotnet/api/system.string.split?view=netcore-3.1)
+- [explode: PHP](https://www.php.net/manual/en/function.explode.php)
 
 [:running:]: https://npm.runkit.com/@extra-array/split
 [:package:]: https://www.npmjs.com/package/@extra-array/split

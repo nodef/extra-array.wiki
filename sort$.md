@@ -25,7 +25,8 @@ array.sort$(x, (a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
 
 ### references
 
-- [Array.prototype.sort(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
+- [Data.Sort.sortBy: Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortBy)
+- [Array.prototype.sort: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
 
 [compare]: https://github.com/nodef/extra-array/wiki/sort
 [compare-update]: https://github.com/nodef/extra-array/wiki/sort$

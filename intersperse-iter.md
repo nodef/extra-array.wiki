@@ -1,0 +1,32 @@
+Places a separator between every value. [:running:] [:vhs:] [:package:] [:moon:]
+> Similar: [interleave], [intersperse].
+
+```javascript
+iterable.intersperse(x, v);
+// x: an iterable
+// v: separator
+```
+
+```javascript
+const iterable = require('extra-iterable');
+
+var x = [1, 2, 3];
+[...iterable.intersperse(x, 10)];
+// [ 1, 10, 2, 10, 3 ]
+
+var x = [1, 2, 3, 4];
+[...iterable.intersperse(x, 10)];
+// [ 1, 10, 2, 10, 3, 10, 4 ]
+```
+
+### references
+
+- [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
+- [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
+
+[interleave]: https://github.com/nodef/extra-iterable/wiki/interleave
+[intersperse]: https://github.com/nodef/extra-iterable/wiki/intersperse
+[:running:]: https://npm.runkit.com/@extra-iterable/intersperse
+[:vhs:]: https://asciinema.org/a/328807
+[:package:]: https://www.npmjs.com/package/@extra-iterable/intersperse
+[:moon:]: https://www.npmjs.com/package/@extra-iterable/intersperse.min

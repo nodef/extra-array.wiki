@@ -26,10 +26,10 @@ array.left$(x, 2);
 
 ### references
 
-- [LEFT$(): QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/LEFT_.htm)
-- [Strings.Left(): Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.left?view=netframework-4.8)
-- [Left(): Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/left-function)
-- [Data.List.init(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
+- [LEFT$: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/LEFT_.htm)
+- [Strings.Left: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.left?view=netframework-4.8)
+- [Left: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/left-function)
+- [Data.List.init: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
 
 [default]: https://github.com/nodef/extra-array/wiki/left
 [update]: https://github.com/nodef/extra-array/wiki/left$

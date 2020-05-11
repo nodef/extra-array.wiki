@@ -26,8 +26,8 @@ array.copyWithin(x, 3, 1, 2);
 
 ### references
 
-- [Array.prototype.copyWithin(): MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
-- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
+- [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
+- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
 [default]: https://github.com/nodef/extra-array/wiki/copyWithin
 [update]: https://github.com/nodef/extra-array/wiki/copyWithin$

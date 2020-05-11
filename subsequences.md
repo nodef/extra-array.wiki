@@ -25,7 +25,7 @@ const array = require('extra-array');
 
 ### references
 
-- [Data.List.subsequences(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
+- [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 
 [:running:]: https://npm.runkit.com/@extra-array/subsequences
 [:package:]: https://www.npmjs.com/package/@extra-array/subsequences

@@ -22,8 +22,8 @@ array.intersectionOn(x, [-2, -3, -5], v => Math.abs(v));
 
 ### references
 
-- [Data.Set.intersection(): Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
-- [Set.intersection(): Python](https://www.programiz.com/python-programming/methods/set/intersection)
+- [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
+- [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)
 
 [compare]: https://github.com/nodef/extra-array/wiki/intersection
 [map]: https://github.com/nodef/extra-array/wiki/intersectionOn

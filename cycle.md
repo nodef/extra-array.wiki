@@ -22,8 +22,8 @@ array.cycle(x, 6);
 
 ### references
 
-- [List-Extra.cycle(): elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#cycle)
-- [Data.List.cycle(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:cycle)
+- [List-Extra.cycle: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#cycle)
+- [Data.List.cycle: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:cycle)
 
 [:running:]: https://npm.runkit.com/@extra-array/cycle
 [:package:]: https://www.npmjs.com/package/@extra-array/cycle
