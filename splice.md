@@ -15,13 +15,13 @@ const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
 array.splice(x, 2);
-// [ [ 3, 4, 5 ], [ 1, 2 ] ]
+// [ 1, 2 ]
 
 array.splice(x, 2, 2);
-// [ [ 3, 4 ], [ 1, 2, 5 ] ]
+// [ 1, 2, 5 ]
 
 array.splice(x, 2, 2, 30, 40);
-// [ [ 3, 4 ], [ 1, 2, 30, 40, 5 ] ]
+// [ 1, 2, 30, 40, 5 ]
 ```
 
 ### references

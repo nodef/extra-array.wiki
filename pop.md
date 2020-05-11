@@ -13,11 +13,11 @@ const array = require('extra-array');
 
 var x = [1, 2, 3];
 array.pop(x);
-// [3, [1, 2]]
+// [1, 2]
 
 var x = [1, 2, 3, 4];
 array.pop(x);
-// [4, [1, 2, 3]]
+// [1, 2, 3]
 ```
 
 ### references
