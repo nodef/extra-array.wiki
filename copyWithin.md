@@ -3,9 +3,9 @@ Copies part of array within. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [within], [another].
 
 ```javascript
-array.copyWithin(x, j, [i], [I]);
+array.copyWithin(x, [j], [i], [I]);
 // x: an array
-// j: write index
+// j: write index (0)
 // i: read start index (0)
 // I: read end index (end)
 ```

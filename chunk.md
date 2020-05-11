@@ -4,7 +4,6 @@ Breaks array into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:]
 array.chunk(x, [n]);
 // x: an array
 // n: chunk size (1)
-// --> chunks
 ```
 
 ```javascript

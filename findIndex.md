@@ -1,4 +1,4 @@
-Finds index of leftmost value passing the test. [:running:] [:vhs:] [:package:] [:moon:]
+Finds index of leftmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [all].
 
 ```javascript

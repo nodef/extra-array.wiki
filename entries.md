@@ -1,28 +1,27 @@
-Lists all entries.
+Lists all index-value pairs. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [keys], [values], [entries].
 
 ```javascript
-array.values(x);
+array.entries(x);
 // x: an array
-// --> ...values
 ```
 
 ```javascript
 const array = require('extra-array');
 
-var x = [1, 2, 3];
+var x = ['A', 'B', 'C'];
 [...array.entries(x)];
-// []
+// [[0, 'A'], [1, 'B'], [2, 'C']]
 ```
 
 ### references
 
-- [Data.List.tails(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tails)
+- [Array.prototype.entries: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries)
 
-[:running:]: https://npm.runkit.com/@extra-array/values
-[:vhs:]: https://asciinema.org/a/320033
-[:package:]: https://www.npmjs.com/package/@extra-array/values
-[:moon:]: https://www.npmjs.com/package/@extra-array/values.min
-[value]: https://github.com/nodef/extra-array/wiki/value
+[keys]: https://github.com/nodef/extra-array/wiki/keys
 [values]: https://github.com/nodef/extra-array/wiki/values
-[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[entries]: https://github.com/nodef/extra-array/wiki/entries
+[:running:]: https://npm.runkit.com/@extra-array/entries
+[:package:]: https://www.npmjs.com/package/@extra-array/entries
+[:moon:]: https://www.npmjs.com/package/@extra-array/entries.min
+[:vhs:]: https://asciinema.org/a/320033

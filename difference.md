@@ -1,4 +1,4 @@
-Gives values of an array not present in another. [:running:] [:vhs:] [:package:] [:moon:]
+Gives values of array not present in another. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [compare], [map].
 
 ```javascript

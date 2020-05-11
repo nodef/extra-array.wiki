@@ -1,4 +1,4 @@
-Gives values that cycle through an array. [:running:] [:vhs:] [:package:] [:moon:]
+Gives values that cycle through array. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.cycle(x, n);

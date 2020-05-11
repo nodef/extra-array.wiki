@@ -3,7 +3,7 @@ Appends arrays together. [:running:] [:vhs:] [:package:] [:moon:]
 
 ```javascript
 array.concat(...xs);
-// xs: arrays to append
+// xs: arrays
 ```
 
 ```javascript

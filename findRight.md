@@ -1,4 +1,4 @@
-Finds rightmost value passing the test. [:running:] [:vhs:] [:package:] [:moon:]
+Finds rightmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [right], [all].
 
 ```javascript

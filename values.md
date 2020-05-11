@@ -1,10 +1,9 @@
-Lists all possible values. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all values. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [value], [values], [isValue].
 
 ```javascript
 array.values(x);
 // x: an array
-// --> ...values
 ```
 
 ```javascript
@@ -19,7 +18,7 @@ const array = require('extra-array');
 
 ### references
 
-- [Data.List.tails(): Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tails)
+- [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 
 [:running:]: https://npm.runkit.com/@extra-array/values
 [:vhs:]: https://asciinema.org/a/320033

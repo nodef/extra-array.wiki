@@ -1,0 +1,32 @@
+Flattens nested array, based on map function. [:running:] [:vhs:] [:package:] [:moon:]
+
+```javascript
+array.flatMap(x, [fn], [ths]);
+// x:   an array
+// fn:  map function (v, i, x)
+// ths: this argument
+```
+
+```javascript
+const array = require('extra-array');
+
+var x = [[1, 2], [3, [4, [5]]]];
+array.flatMap(x);
+// [ 1, 2, 3, [ 4, [ 5 ] ] ]
+
+array.flatMap(x, v => array.flat(v, 1));
+// [ 1, 2, 3, 4, [ 5 ] ]
+
+array.flatMap(x, v => array.flat(v));
+// [ 1, 2, 3, 4, 5 ]
+```
+
+### references
+
+- [Array.prototype.flatMap: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap)
+- [_.flatten: lodash](https://lodash.com/docs/#flatten)
+
+[:running:]: https://npm.runkit.com/@extra-array/flat-map
+[:vhs:]: https://asciinema.org/a/329091
+[:package:]: https://www.npmjs.com/package/@extra-array/flat-map
+[:moon:]: https://www.npmjs.com/package/@extra-array/flat-map.min

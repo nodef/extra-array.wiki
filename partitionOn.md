@@ -6,7 +6,7 @@ array.partitionOn(x, [fn], [ths]);
 // x:   an array
 // fn:  map function (v, i, x)
 // ths: this argument
-// --> {key => values}
+// --> Map {key => values}
 ```
 
 ```javascript

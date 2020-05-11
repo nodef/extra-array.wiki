@@ -4,7 +4,7 @@ Appends arrays to the end. [:running:] [:vhs:] [:package:] [:moon:]
 ```javascript
 array.concat$(x, ...ys);
 // x:  an array (updated)
-// ys: iterables to append
+// ys: arrays to append
 // --> x
 ```
 

@@ -1,0 +1,29 @@
+Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:]
+
+```javascript
+array.forEach(x, fn, [ths]);
+// x:   an array
+// fn:  called function (v, i, x)
+// ths: this argument
+```
+
+```javascript
+const array = require('extra-array');
+
+var x = [1, 2, -3, -4];
+array.forEach(x, v => console.log(v));
+// 1
+// 2
+// -3
+// -4
+```
+
+### references
+
+- [Array.prototype.forEach: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+- [array_walk: PHP](https://www.php.net/manual/en/function.array-walk.php)
+
+[:running:]: https://npm.runkit.com/@extra-array/for-each
+[:vhs:]: https://asciinema.org/a/329092
+[:package:]: https://www.npmjs.com/package/@extra-array/for-each
+[:moon:]: https://www.npmjs.com/package/@extra-array/for-each.min

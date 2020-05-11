@@ -7,7 +7,6 @@ array.splice(x, i, [n], ...vs);
 // i:  remove index
 // n:  number of values to remove (rest)
 // vs: values to insert
-// --> [removed, array]
 ```
 
 ```javascript

@@ -5,7 +5,6 @@ Breaks array after given indices. [:running:] [:vhs:] [:package:] [:moon:]
 array.cutRight(x, is);
 // x:  an array
 // is: split indices (sorted)
-// --> [...pieces]
 ```
 
 ```javascript

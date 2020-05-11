@@ -1,4 +1,4 @@
-Finds indices of values passing the test. [:running:] [:vhs:] [:package:] [:moon:]
+Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [left], [all].
 
 ```javascript

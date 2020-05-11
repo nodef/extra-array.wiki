@@ -1,0 +1,23 @@
+Lists all indices. [:running:] [:vhs:] [:package:] [:moon:]
+
+```javascript
+array.keys(x);
+// x: an array
+```
+
+```javascript
+const array = require('extra-array');
+
+var x = [1, 2, 3];
+[...array.keys(x)];
+// [ 0, 1, 2 ]
+```
+
+### references
+
+- [Array.prototype.keys: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/keys)
+
+[:running:]: https://npm.runkit.com/@extra-array/keys
+[:vhs:]: https://asciinema.org/a/329094
+[:package:]: https://www.npmjs.com/package/@extra-array/keys
+[:moon:]: https://www.npmjs.com/package/@extra-array/keys.min

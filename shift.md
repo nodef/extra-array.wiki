@@ -5,7 +5,6 @@ Removes first value. [:running:] [:vhs:] [:package:] [:moon:]
 ```javascript
 array.shift(x);
 // x: an array
-// --> [value, array]
 ```
 
 ```javascript
