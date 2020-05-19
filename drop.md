@@ -1,5 +1,5 @@
 Drops given number of values from array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [take], [takeWhile].<br>
+> Alternatives: [drop], [dropWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
@@ -24,9 +24,9 @@ array.drop(x, 3);
 - [Data.List.drop: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:drop)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
-[take]: https://github.com/nodef/extra-array/wiki/take
-[takeWhile]: https://github.com/nodef/extra-array/wiki/takeWhile
 [drop]: https://github.com/nodef/extra-array/wiki/drop
+[dropWhile]: https://github.com/nodef/extra-array/wiki/dropWhile
+[take]: https://github.com/nodef/extra-array/wiki/take
 [:running:]: https://npm.runkit.com/@extra-array/drop
 [:vhs:]: https://asciinema.org/a/331732
 [:package:]: https://www.npmjs.com/package/@extra-array/drop
