@@ -35,3 +35,4 @@ array.length(x, 1, 3);
 [:moon:]: https://www.npmjs.com/package/@extra-array/length.min
 [:vhs:]: https://asciinema.org/a/319390
 [:ledger:]: https://unpkg.com/@extra-array/length/
+[isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty

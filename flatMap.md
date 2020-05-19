@@ -32,3 +32,5 @@ array.flatMap(x, v => array.flat(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-array/flat-map.min
 [:ledger:]: https://unpkg.com/@extra-array/flat-map/
+[flat]: https://github.com/nodef/extra-array/wiki/flat
+[flatMap]: https://github.com/nodef/extra-array/wiki/flatMap

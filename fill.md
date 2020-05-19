@@ -33,3 +33,5 @@ array.fill(x, 2, 1, 3);
 [:moon:]: https://www.npmjs.com/package/@extra-array/fill.min
 [:vhs:]: https://asciinema.org/a/319350
 [:ledger:]: https://unpkg.com/@extra-array/fill/
+[fill]: https://github.com/nodef/extra-array/wiki/fill
+[fill$]: https://github.com/nodef/extra-array/wiki/fill$

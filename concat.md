@@ -27,3 +27,5 @@ array.concat(x, y, y);
 [:moon:]: https://www.npmjs.com/package/@extra-array/concat.min
 [:vhs:]: https://asciinema.org/a/319336
 [:ledger:]: https://unpkg.com/@extra-array/concat/
+[concat]: https://github.com/nodef/extra-array/wiki/concat
+[concat$]: https://github.com/nodef/extra-array/wiki/concat$

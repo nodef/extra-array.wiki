@@ -30,3 +30,6 @@ array.findRight(x, v => v % 2 == 1);
 [:moon:]: https://www.npmjs.com/package/@extra-array/find-right.min
 [:vhs:]: https://asciinema.org/a/319356
 [:ledger:]: https://unpkg.com/@extra-array/find-right/
+[find]: https://github.com/nodef/extra-array/wiki/find
+[findRight]: https://github.com/nodef/extra-array/wiki/findRight
+[findIndex]: https://github.com/nodef/extra-array/wiki/findIndex

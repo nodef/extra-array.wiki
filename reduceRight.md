@@ -31,3 +31,7 @@ array.reduceRight(x, (acc, v) => acc+v, 100);
 [:package:]: https://www.npmjs.com/package/@extra-array/reduce-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/reduce-right.min
 [:ledger:]: https://unpkg.com/@extra-array/reduce-right/
+[reduce]: https://github.com/nodef/extra-array/wiki/reduce
+[reduceRight]: https://github.com/nodef/extra-array/wiki/reduceRight
+[map]: https://github.com/nodef/extra-array/wiki/map
+[filter]: https://github.com/nodef/extra-array/wiki/filter

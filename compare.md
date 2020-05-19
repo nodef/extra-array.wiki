@@ -44,3 +44,5 @@ array.compare(x, y, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-array/compare.min
 [:vhs:]: https://asciinema.org/a/319334
 [:ledger:]: https://unpkg.com/@extra-array/compare/
+[compare]: https://github.com/nodef/extra-array/wiki/compare
+[isEqual]: https://github.com/nodef/extra-array/wiki/isEqual

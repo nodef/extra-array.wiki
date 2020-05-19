@@ -46,3 +46,5 @@ array.merge([x, y], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/merge
 [:moon:]: https://www.npmjs.com/package/@extra-array/merge.min
 [:ledger:]: https://unpkg.com/@extra-array/merge/
+[sort]: https://github.com/nodef/extra-array/wiki/sort
+[merge]: https://github.com/nodef/extra-array/wiki/merge

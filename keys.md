@@ -23,3 +23,6 @@ var x = [1, 2, 3];
 [:package:]: https://www.npmjs.com/package/@extra-array/keys
 [:moon:]: https://www.npmjs.com/package/@extra-array/keys.min
 [:ledger:]: https://unpkg.com/@extra-array/keys/
+[keys]: https://github.com/nodef/extra-array/wiki/keys
+[values]: https://github.com/nodef/extra-array/wiki/values
+[entries]: https://github.com/nodef/extra-array/wiki/entries

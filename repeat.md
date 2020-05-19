@@ -28,3 +28,5 @@ array.repeat(x, 3);
 [:moon:]: https://www.npmjs.com/package/@extra-array/repeat.min
 [:vhs:]: https://asciinema.org/a/319412
 [:ledger:]: https://unpkg.com/@extra-array/repeat/
+[repeat]: https://github.com/nodef/extra-array/wiki/repeat
+[cycle]: https://github.com/nodef/extra-array/wiki/cycle

@@ -30,3 +30,6 @@ array.set(x, 3, 80);
 [:moon:]: https://www.npmjs.com/package/@extra-array/set.min
 [:vhs:]: https://asciinema.org/a/319422
 [:ledger:]: https://unpkg.com/@extra-array/set/
+[set]: https://github.com/nodef/extra-array/wiki/set
+[set$]: https://github.com/nodef/extra-array/wiki/set$
+[get]: https://github.com/nodef/extra-array/wiki/get

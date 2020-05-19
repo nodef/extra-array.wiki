@@ -29,3 +29,5 @@ array.every(x, v => v > -10);
 [:package:]: https://www.npmjs.com/package/@extra-array/every
 [:moon:]: https://www.npmjs.com/package/@extra-array/every.min
 [:ledger:]: https://unpkg.com/@extra-array/every/
+[some]: https://github.com/nodef/extra-array/wiki/some
+[every]: https://github.com/nodef/extra-array/wiki/every

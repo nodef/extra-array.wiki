@@ -36,3 +36,6 @@ array.searchRight(x, 2, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-array/search-right.min
 [:vhs:]: https://asciinema.org/a/319420
 [:ledger:]: https://unpkg.com/@extra-array/search-right/
+[search]: https://github.com/nodef/extra-array/wiki/search
+[searchRight]: https://github.com/nodef/extra-array/wiki/searchRight
+[searchAll]: https://github.com/nodef/extra-array/wiki/searchAll

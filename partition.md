@@ -31,3 +31,6 @@ array.partition(x, v => v % 2 == 1);
 [:moon:]: https://www.npmjs.com/package/@extra-array/partition.min
 [:vhs:]: https://asciinema.org/a/319399
 [:ledger:]: https://unpkg.com/@extra-array/partition/
+[partition]: https://github.com/nodef/extra-array/wiki/partition
+[partitionAs]: https://github.com/nodef/extra-array/wiki/partitionAs
+[group]: https://github.com/nodef/extra-array/wiki/group

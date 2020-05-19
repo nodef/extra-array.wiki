@@ -33,3 +33,8 @@ array.push$(x, 3, 4);
 [:moon:]: https://www.npmjs.com/package/@extra-array/push-update.min
 [:vhs:]: https://asciinema.org/a/319408
 [:ledger:]: https://unpkg.com/@extra-array/push-update/
+[push]: https://github.com/nodef/extra-array/wiki/push
+[push$]: https://github.com/nodef/extra-array/wiki/push$
+[pop]: https://github.com/nodef/extra-array/wiki/pop
+[shift]: https://github.com/nodef/extra-array/wiki/shift
+[unshift]: https://github.com/nodef/extra-array/wiki/unshift

@@ -41,3 +41,7 @@ array.permutation$(x, 3, 0.3);
 [:moon:]: https://www.npmjs.com/package/@extra-array/permutation-update.min
 [:vhs:]: https://asciinema.org/a/319401
 [:ledger:]: https://unpkg.com/@extra-array/permutation-update/
+[permutation]: https://github.com/nodef/extra-array/wiki/permutation
+[permutation$]: https://github.com/nodef/extra-array/wiki/permutation$
+[permutations]: https://github.com/nodef/extra-array/wiki/permutations
+[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

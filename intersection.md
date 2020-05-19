@@ -36,3 +36,9 @@ array.intersection(x, y, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-array/intersection.min
 [:vhs:]: https://asciinema.org/a/319370
 [:ledger:]: https://unpkg.com/@extra-array/intersection/
+[union]: https://github.com/nodef/extra-array/wiki/union
+[intersection]: https://github.com/nodef/extra-array/wiki/intersection
+[difference]: https://github.com/nodef/extra-array/wiki/difference
+[unique]: https://github.com/nodef/extra-array/wiki/unique
+[isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
+[isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint

@@ -30,3 +30,7 @@ array.index(x, -10);
 [:moon:]: https://www.npmjs.com/package/@extra-array/index.min
 [:vhs:]: https://asciinema.org/a/319364
 [:ledger:]: https://unpkg.com/@extra-array/index/
+[index]: https://github.com/nodef/extra-array/wiki/index
+[indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
+[size]: https://github.com/nodef/extra-array/wiki/size
+[isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty

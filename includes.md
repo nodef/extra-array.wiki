@@ -27,3 +27,7 @@ array.includes(x, -3);
 [:package:]: https://www.npmjs.com/package/@extra-array/includes
 [:moon:]: https://www.npmjs.com/package/@extra-array/includes.min
 [:ledger:]: https://unpkg.com/@extra-array/includes/
+[search]: https://github.com/nodef/extra-array/wiki/search
+[indexOf]: https://github.com/nodef/extra-array/wiki/indexOf
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[includes]: https://github.com/nodef/extra-array/wiki/includes

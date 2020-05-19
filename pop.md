@@ -29,3 +29,8 @@ array.pop(x);
 [:moon:]: https://www.npmjs.com/package/@extra-array/pop.min
 [:vhs:]: https://asciinema.org/a/319405
 [:ledger:]: https://unpkg.com/@extra-array/pop/
+[pop]: https://github.com/nodef/extra-array/wiki/pop
+[pop$]: https://github.com/nodef/extra-array/wiki/pop$
+[push]: https://github.com/nodef/extra-array/wiki/push
+[shift]: https://github.com/nodef/extra-array/wiki/shift
+[unshift]: https://github.com/nodef/extra-array/wiki/unshift

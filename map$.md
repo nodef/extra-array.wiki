@@ -32,3 +32,7 @@ x;
 [:moon:]: https://www.npmjs.com/package/@extra-array/map-update.min
 [:vhs:]: https://asciinema.org/a/319391
 [:ledger:]: https://unpkg.com/@extra-array/map-update/
+[map]: https://github.com/nodef/extra-array/wiki/map
+[map$]: https://github.com/nodef/extra-array/wiki/map$
+[filter]: https://github.com/nodef/extra-array/wiki/filter
+[reduce]: https://github.com/nodef/extra-array/wiki/reduce

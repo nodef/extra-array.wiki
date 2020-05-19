@@ -31,3 +31,7 @@ array.reduce(x, (acc, v) => acc+v, 100);
 [:package:]: https://www.npmjs.com/package/@extra-array/reduce
 [:moon:]: https://www.npmjs.com/package/@extra-array/reduce.min
 [:ledger:]: https://unpkg.com/@extra-array/reduce/
+[reduce]: https://github.com/nodef/extra-array/wiki/reduce
+[reduceRight]: https://github.com/nodef/extra-array/wiki/reduceRight
+[map]: https://github.com/nodef/extra-array/wiki/map
+[filter]: https://github.com/nodef/extra-array/wiki/filter

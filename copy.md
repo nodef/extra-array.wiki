@@ -39,3 +39,6 @@ array.copy(x, y, 1, 1, 2);
 [:moon:]: https://www.npmjs.com/package/@extra-array/copy.min
 [:vhs:]: https://asciinema.org/a/319338
 [:ledger:]: https://unpkg.com/@extra-array/copy/
+[copy]: https://github.com/nodef/extra-array/wiki/copy
+[copy$]: https://github.com/nodef/extra-array/wiki/copy$
+[copyWithin]: https://github.com/nodef/extra-array/wiki/copyWithin

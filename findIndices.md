@@ -30,3 +30,6 @@ array.findIndices(x, v => v % 2 == 1);
 [:moon:]: https://www.npmjs.com/package/@extra-array/find-indices.min
 [:vhs:]: https://asciinema.org/a/319355
 [:ledger:]: https://unpkg.com/@extra-array/find-indices/
+[findIndex]: https://github.com/nodef/extra-array/wiki/findIndex
+[findIndices]: https://github.com/nodef/extra-array/wiki/findIndices
+[find]: https://github.com/nodef/extra-array/wiki/find

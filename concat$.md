@@ -33,3 +33,5 @@ array.concat$(x, y, y);
 [:moon:]: https://www.npmjs.com/package/@extra-array/concat-update.min
 [:vhs:]: https://asciinema.org/a/319335
 [:ledger:]: https://unpkg.com/@extra-array/concat-update/
+[concat]: https://github.com/nodef/extra-array/wiki/concat
+[concat$]: https://github.com/nodef/extra-array/wiki/concat$

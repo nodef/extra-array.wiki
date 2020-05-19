@@ -31,3 +31,8 @@ array.indexOf(x, 2, 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/index-of
 [:moon:]: https://www.npmjs.com/package/@extra-array/index-of.min
 [:ledger:]: https://unpkg.com/@extra-array/index-of/
+[indexOf]: https://github.com/nodef/extra-array/wiki/indexOf
+[lastIndexOf]: https://github.com/nodef/extra-array/wiki/lastIndexOf
+[search]: https://github.com/nodef/extra-array/wiki/search
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[includes]: https://github.com/nodef/extra-array/wiki/includes

@@ -29,3 +29,5 @@ array.some(x, v => v < 0);
 [:package:]: https://www.npmjs.com/package/@extra-array/some
 [:moon:]: https://www.npmjs.com/package/@extra-array/some.min
 [:ledger:]: https://unpkg.com/@extra-array/some/
+[some]: https://github.com/nodef/extra-array/wiki/some
+[every]: https://github.com/nodef/extra-array/wiki/every

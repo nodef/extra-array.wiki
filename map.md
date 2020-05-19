@@ -28,3 +28,7 @@ array.map(x, v => v * 2);
 [:moon:]: https://www.npmjs.com/package/@extra-array/map.min
 [:vhs:]: https://asciinema.org/a/319392
 [:ledger:]: https://unpkg.com/@extra-array/map/
+[map]: https://github.com/nodef/extra-array/wiki/map
+[map$]: https://github.com/nodef/extra-array/wiki/map$
+[filter]: https://github.com/nodef/extra-array/wiki/filter
+[reduce]: https://github.com/nodef/extra-array/wiki/reduce

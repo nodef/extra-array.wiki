@@ -20,3 +20,7 @@ array.interpolate(x, (a, b) => (a + b)/2);
 [:package:]: https://www.npmjs.com/package/@extra-array/interpolate
 [:moon:]: https://www.npmjs.com/package/@extra-array/interpolate.min
 [:ledger:]: https://unpkg.com/@extra-array/interpolate/
+[interleave]: https://github.com/nodef/extra-array/wiki/interleave
+[intermix]: https://github.com/nodef/extra-array/wiki/intermix
+[interpolate]: https://github.com/nodef/extra-array/wiki/interpolate
+[intersperse]: https://github.com/nodef/extra-array/wiki/intersperse

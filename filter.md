@@ -31,3 +31,7 @@ array.filter(x, v => v % 2 === 0);
 [:moon:]: https://www.npmjs.com/package/@extra-array/filter.min
 [:vhs:]: https://asciinema.org/a/319352
 [:ledger:]: https://unpkg.com/@extra-array/filter/
+[filter]: https://github.com/nodef/extra-array/wiki/filter
+[filter$]: https://github.com/nodef/extra-array/wiki/filter$
+[map]: https://github.com/nodef/extra-array/wiki/map
+[reduce]: https://github.com/nodef/extra-array/wiki/reduce

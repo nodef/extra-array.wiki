@@ -29,3 +29,6 @@ array.cut(x, [0, 4]);
 [:moon:]: https://www.npmjs.com/package/@extra-array/cut.min
 [:vhs:]: https://asciinema.org/a/319343
 [:ledger:]: https://unpkg.com/@extra-array/cut/
+[cut]: https://github.com/nodef/extra-array/wiki/cut
+[cutRight]: https://github.com/nodef/extra-array/wiki/cutRight
+[split]: https://github.com/nodef/extra-array/wiki/split

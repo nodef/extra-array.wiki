@@ -30,3 +30,5 @@ array.swap(x, 0, 3);
 [:moon:]: https://www.npmjs.com/package/@extra-array/swap.min
 [:vhs:]: https://asciinema.org/a/319439
 [:ledger:]: https://unpkg.com/@extra-array/swap/
+[swap]: https://github.com/nodef/extra-array/wiki/swap
+[swap$]: https://github.com/nodef/extra-array/wiki/swap$

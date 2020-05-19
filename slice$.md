@@ -37,3 +37,5 @@ array.slice$(x, -3, -1);
 [:moon:]: https://www.npmjs.com/package/@extra-array/slice-update.min
 [:vhs:]: https://asciinema.org/a/319425
 [:ledger:]: https://unpkg.com/@extra-array/slice-update/
+[slice]: https://github.com/nodef/extra-array/wiki/slice
+[slice$]: https://github.com/nodef/extra-array/wiki/slice$

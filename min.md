@@ -32,3 +32,7 @@ array.min(x, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-array/min.min
 [:vhs:]: https://asciinema.org/a/319397
 [:ledger:]: https://unpkg.com/@extra-array/min/
+[min]: https://github.com/nodef/extra-array/wiki/min
+[minIndex]: https://github.com/nodef/extra-array/wiki/minIndex
+[max]: https://github.com/nodef/extra-array/wiki/max
+[range]: https://github.com/nodef/extra-array/wiki/range

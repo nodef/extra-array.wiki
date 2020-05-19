@@ -39,3 +39,6 @@ array.sort$(x, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-array/sort-update.min
 [:vhs:]: https://asciinema.org/a/319427
 [:ledger:]: https://unpkg.com/@extra-array/sort-update/
+[sort]: https://github.com/nodef/extra-array/wiki/sort
+[sort$]: https://github.com/nodef/extra-array/wiki/sort$
+[merge]: https://github.com/nodef/extra-array/wiki/merge

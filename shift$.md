@@ -31,3 +31,8 @@ array.shift$(x);
 [:moon:]: https://www.npmjs.com/package/@extra-array/shift-update.min
 [:vhs:]: https://asciinema.org/a/319423
 [:ledger:]: https://unpkg.com/@extra-array/shift-update/
+[shift]: https://github.com/nodef/extra-array/wiki/shift
+[shift$]: https://github.com/nodef/extra-array/wiki/shift$
+[push]: https://github.com/nodef/extra-array/wiki/push
+[pop]: https://github.com/nodef/extra-array/wiki/pop
+[unshift]: https://github.com/nodef/extra-array/wiki/unshift

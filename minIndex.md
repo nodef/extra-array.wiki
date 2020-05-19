@@ -33,3 +33,6 @@ array.minIndex(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/min-index
 [:moon:]: https://www.npmjs.com/package/@extra-array/min-index.min
 [:ledger:]: https://unpkg.com/@extra-array/min-index/
+[min]: https://github.com/nodef/extra-array/wiki/min
+[minIndex]: https://github.com/nodef/extra-array/wiki/minIndex
+[max]: https://github.com/nodef/extra-array/wiki/max

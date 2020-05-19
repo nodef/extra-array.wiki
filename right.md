@@ -31,3 +31,7 @@ array.right(x, 2);
 [:moon:]: https://www.npmjs.com/package/@extra-array/right.min
 [:vhs:]: https://asciinema.org/a/319415
 [:ledger:]: https://unpkg.com/@extra-array/right/
+[right]: https://github.com/nodef/extra-array/wiki/right
+[right$]: https://github.com/nodef/extra-array/wiki/right$
+[left]: https://github.com/nodef/extra-array/wiki/left
+[middle]: https://github.com/nodef/extra-array/wiki/middle

@@ -29,3 +29,7 @@ array.intersperse(x, 10);
 [:package:]: https://www.npmjs.com/package/@extra-array/intersperse
 [:moon:]: https://www.npmjs.com/package/@extra-array/intersperse.min
 [:ledger:]: https://unpkg.com/@extra-array/intersperse/
+[interleave]: https://github.com/nodef/extra-array/wiki/interleave
+[intermix]: https://github.com/nodef/extra-array/wiki/intermix
+[interpolate]: https://github.com/nodef/extra-array/wiki/interpolate
+[intersperse]: https://github.com/nodef/extra-array/wiki/intersperse

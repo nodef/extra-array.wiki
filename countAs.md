@@ -32,3 +32,5 @@ array.countAs(x, v => v % 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/count-as
 [:moon:]: https://www.npmjs.com/package/@extra-array/count-as.min
 [:ledger:]: https://unpkg.com/@extra-array/count-as/
+[count]: https://github.com/nodef/extra-array/wiki/count
+[countAs]: https://github.com/nodef/extra-array/wiki/countAs

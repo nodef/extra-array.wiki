@@ -32,3 +32,8 @@ array.unshift(x, 1, 2);
 [:moon:]: https://www.npmjs.com/package/@extra-array/unshift.min
 [:vhs:]: https://asciinema.org/a/319448
 [:ledger:]: https://unpkg.com/@extra-array/unshift/
+[unshift]: https://github.com/nodef/extra-array/wiki/unshift
+[unshift$]: https://github.com/nodef/extra-array/wiki/unshift$
+[push]: https://github.com/nodef/extra-array/wiki/push
+[pop]: https://github.com/nodef/extra-array/wiki/pop
+[shift]: https://github.com/nodef/extra-array/wiki/shift

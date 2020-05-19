@@ -39,3 +39,7 @@ array.intermix(x, y, 1, 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/intermix
 [:moon:]: https://www.npmjs.com/package/@extra-array/intermix.min
 [:ledger:]: https://unpkg.com/@extra-array/intermix/
+[interleave]: https://github.com/nodef/extra-array/wiki/interleave
+[intermix]: https://github.com/nodef/extra-array/wiki/intermix
+[interpolate]: https://github.com/nodef/extra-array/wiki/interpolate
+[intersperse]: https://github.com/nodef/extra-array/wiki/intersperse
