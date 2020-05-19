@@ -1,10 +1,10 @@
 Breaks array into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.chunk(x, [s], [n]);
+array.chunk(x, [n], [s]);
 // x: an array
-// s: chunk step (1)
-// n: chunk size (s)
+// n: chunk size (1)
+// s: chunk step (n)
 ```
 
 ```javascript

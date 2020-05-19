@@ -2,13 +2,13 @@ Places values of an array between another. [:running:] [:vhs:] [:package:] [:moo
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
 ```javascript
-array.intermix(x, y, [s], [t], [m], [n]);
+array.intermix(x, y, [m], [n], [s], [t]);
 // x: an array
 // y: another array
-// s: step size for x (1)
-// t: step size for y (1)
-// m: number of values from x (s)
-// n: number of values from y (t)
+// m: number of values from x (1)
+// n: number of values from y (1)
+// s: step size for x (m)
+// t: step size for y (n)
 ```
 
 ```javascript

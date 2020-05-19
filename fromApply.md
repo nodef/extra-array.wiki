@@ -2,9 +2,9 @@ Generates array from function application. [:running:] [:vhs:] [:package:] [:moo
 > Alternatives: [from], [fromRange], [fromApply].
 
 ```javascript
-array.fromApply(v, fn, [n]);
-// v:  start value
+array.fromApply(fn, v, [n]);
 // fn: map function (v, i, x)
+// v:  start value
 // n:  number of values (0)
 ```
 

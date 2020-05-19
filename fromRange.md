@@ -2,10 +2,10 @@ Generates array from given number range. [:running:] [:vhs:] [:package:] [:moon:
 > Alternatives: [from], [fromRange], [fromApply].
 
 ```javascript
-array.fromRange(v, [s], [V]);
+array.fromRange(v, [V], [s]);
 // v: start number
-// s: step size (1)
 // V: end number, excluding (v)
+// s: step size (1)
 ```
 
 ```javascript
