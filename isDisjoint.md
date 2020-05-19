@@ -32,8 +32,6 @@ array.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 - [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
 
-[compare]: https://github.com/nodef/extra-array/wiki/isDisjoint
-[map]: https://github.com/nodef/extra-array/wiki/isDisjointOn
 [:running:]: https://npm.runkit.com/@extra-array/is-disjoint
 [:package:]: https://www.npmjs.com/package/@extra-array/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-disjoint.min
