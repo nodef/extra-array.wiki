@@ -1,10 +1,10 @@
-Reverses the values. [:running:] [:vhs:] [:package:] [:moon:]
+Reverses the values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [reverse], [reverse$].
 
 ```javascript
-array.reverse(x);
-// x: an array
-// --> reversed
+array.reverse$(x);
+// x: an array (updated)
+// --> x
 ```
 
 ```javascript
@@ -24,6 +24,10 @@ x;
 - [Collections.reverse: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#reverse(java.util.List))
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-array/reverse
-[:package:]: https://www.npmjs.com/package/@extra-array/reverse
-[:moon:]: https://www.npmjs.com/package/@extra-array/reverse.min
+[reverse]: https://github.com/nodef/extra-array/wiki/reverse
+[reverse$]: https://github.com/nodef/extra-array/wiki/reverse$
+[:running:]: https://npm.runkit.com/@extra-array/reverse-update
+[:vhs:]: https://asciinema.org/a/332156
+[:package:]: https://www.npmjs.com/package/@extra-array/reverse-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/reverse-update.min
+[:ledger:]: https://unpkg.com/@extra-array/reverse-update/
