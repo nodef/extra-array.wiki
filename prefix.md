@@ -13,13 +13,13 @@ const array = require('extra-array');
 
 var x = [1, 2, 3];
 array.prefix(x);
-// [1, 2]
+// [ 1, 2 ]
 
 array.prefix(x, 1);
-// [1]
+// [ 1 ]
 
 array.prefix(x, -1, 0.5);
-// [1, 2]
+// [ 1, 2 ]
 ```
 
 [:running:]: https://npm.runkit.com/@extra-array/prefix

@@ -13,13 +13,13 @@ const array = require('extra-array');
 
 var x = [1, 2, 3];
 array.infix(x);
-// [1, 2]
+// [ 1, 2 ]
 
 array.infix(x, 1);
-// [2]
+// [ 2 ]
 
 array.infix(x, 1, 0.5);
-// [2]
+// [ 2 ]
 ```
 
 [:running:]: https://npm.runkit.com/@extra-array/infix

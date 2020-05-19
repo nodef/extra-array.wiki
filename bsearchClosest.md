@@ -1,5 +1,5 @@
 Binary searches closest value in [sorted] array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [right], [any], [closest].
+> Alternatives: [bsearch], [bsearchRight], [bsearchAny], [bsearchClosest].
 
 ```javascript
 array.bsearchClosest(x, v, [fc], [fm]);
@@ -13,19 +13,19 @@ array.bsearchClosest(x, v, [fc], [fm]);
 ```javascript
 const array = require('extra-array');
 
-array.bsearchClosest([1, 3, 5, 7], 5);
-// 2                        ^ found
+var x = [1, 3, 3, 3, 5];
+array.bsearchClosest(x, 3);
+// 2           ^ found
 
-array.bsearchClosest([1, 3, 5, 7], 4);
-// 2                        ^ closest
+array.bsearchClosest(x, 4);
+// 4                  ^ not found, closest
 
-array.bsearchClosest([4, 4, 4, 4], 4);
-// 2                        ^ not left/right most
+var x = [1, -3, -3, -3, 5];
+array.bsearchClosest(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+// 2             ^
 
-array.bsearchClosest(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
-  return a.toLowerCase().localeCompare(b.toLowerCase());
-});
-// 2                              ^ case insensitive
+array.bsearchClosest(x, 3, null, v => Math.abs(v));
+// 2             ^
 ```
 
 ### references
@@ -35,10 +35,6 @@ array.bsearchClosest(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 - [binary-search: @darkskyapp](https://www.npmjs.com/package/binary-search)
 
 [sorted]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
-[left]: https://github.com/nodef/extra-array/wiki/bsearch
-[right]: https://github.com/nodef/extra-array/wiki/bsearchRight
-[any]: https://github.com/nodef/extra-array/wiki/bsearchAny
-[closest]: https://github.com/nodef/extra-array/wiki/bsearchClosest
 [:running:]: https://npm.runkit.com/@extra-array/bsearch-closest
 [:package:]: https://www.npmjs.com/package/@extra-array/bsearch-closest
 [:moon:]: https://www.npmjs.com/package/@extra-array/bsearch-closest.min

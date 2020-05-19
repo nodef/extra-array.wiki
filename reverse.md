@@ -11,7 +11,7 @@ const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
 array.reverse(x);
-// [4, 3, 2, 1]
+// [ 4, 3, 2, 1 ]
 ```
 
 ### references

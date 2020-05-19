@@ -12,14 +12,14 @@ array.pop$(x);
 const array = require('extra-array');
 
 var x = [1, 2, 3];
-array.pop(x);
+array.pop$(x);
 // [ 1, 2 ]
 
 x;
 // [ 1, 2 ]
 
 var x = [1, 2, 3, 4];
-array.pop(x);
+array.pop$(x);
 // [ 1, 2, 3 ]
 ```
 
