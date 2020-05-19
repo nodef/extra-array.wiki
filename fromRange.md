@@ -11,10 +11,10 @@ array.fromRange(v, [s], [V]);
 ```javascript
 const array = require('extra-array');
 
-array.fromRange(0, 1, 4);
+array.fromRange(0, 4);
 // [ 0, 1, 2, 3 ]
 
-array.fromRange(0, 2, 8);
+array.fromRange(0, 8, 2);
 // [ 0, 2, 4, 6 ]
 ```
 

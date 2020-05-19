@@ -11,12 +11,16 @@ array.fromApply(v, fn, [n]);
 ```javascript
 const array = require('extra-array');
 
-array.fromApply(2, v => v+2, 4);
+array.fromApply(v => v+2, 2, 4);
 // [ 2, 4, 6, 8 ]
 
-array.fromApply(2, v => v*2, 4);
+array.fromApply(v => v*2, 2, 4);
 // [ 2, 4, 8, 16 ]
 ```
+
+### references
+
+- [Data.List.iterate: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:iterate)
 
 [from]: https://github.com/nodef/extra-array/wiki/from
 [fromRange]: https://github.com/nodef/extra-array/wiki/fromRange
