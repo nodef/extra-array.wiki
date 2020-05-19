@@ -40,3 +40,4 @@ array.filter$(x, v => v % 2 === 0);
 [filter$]: https://github.com/nodef/extra-array/wiki/filter$
 [map]: https://github.com/nodef/extra-array/wiki/map
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
+[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate

@@ -35,3 +35,4 @@ array.reduceRight(x, (acc, v) => acc+v, 100);
 [reduceRight]: https://github.com/nodef/extra-array/wiki/reduceRight
 [map]: https://github.com/nodef/extra-array/wiki/map
 [filter]: https://github.com/nodef/extra-array/wiki/filter
+[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate

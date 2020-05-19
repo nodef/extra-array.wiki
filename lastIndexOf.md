@@ -33,3 +33,6 @@ array.lastIndexOf(x, 2, 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/last-index-of
 [:moon:]: https://www.npmjs.com/package/@extra-array/last-index-of.min
 [:ledger:]: https://unpkg.com/@extra-array/last-index-of/
+[search]: https://github.com/nodef/extra-array/wiki/search
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[includes]: https://github.com/nodef/extra-array/wiki/includes

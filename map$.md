@@ -36,3 +36,4 @@ x;
 [map$]: https://github.com/nodef/extra-array/wiki/map$
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
+[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
