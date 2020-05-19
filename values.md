@@ -1,5 +1,5 @@
-Lists all values. [:running:] [:vhs:] [:package:] [:moon:]
-> Similar: [value], [values], [isValue].
+Lists all values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [keys], [values], [entries].
 
 ```javascript
 array.values(x);
@@ -22,6 +22,7 @@ var x = [1, 2, 3];
 [:vhs:]: https://asciinema.org/a/320033
 [:package:]: https://www.npmjs.com/package/@extra-array/values
 [:moon:]: https://www.npmjs.com/package/@extra-array/values.min
-[value]: https://github.com/nodef/extra-array/wiki/value
+[:ledger:]: https://unpkg.com/@extra-array/values/
+[keys]: https://github.com/nodef/extra-array/wiki/keys
 [values]: https://github.com/nodef/extra-array/wiki/values
-[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[entries]: https://github.com/nodef/extra-array/wiki/entries

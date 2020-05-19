@@ -1,4 +1,4 @@
-Flattens nested array to given depth. [:running:] [:vhs:] [:package:] [:moon:]
+Flattens nested array to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 array.flat(x, [dep]);
@@ -29,3 +29,4 @@ array.flat(x, 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/flat
 [:moon:]: https://www.npmjs.com/package/@extra-array/flat.min
 [:vhs:]: https://asciinema.org/a/319357
+[:ledger:]: https://unpkg.com/@extra-array/flat/

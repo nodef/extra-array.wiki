@@ -1,11 +1,12 @@
-Combines values from arrays. [:running:] [:vhs:] [:package:] [:moon:]
+Combines values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-array.zip(xs, [fn], [ths]);
-// xs:  arrays
-// fn:  map function (vs, i, xs)
-// ths: this argument
+array.zip(xs, [fm], [ft], [vd]);
+// xs: arrays
+// fm: map function (vs, i, xs)
+// ft: till function (dones) (some)
+// vd: default value
 ```
 
 ```javascript
@@ -42,3 +43,6 @@ array.zip([x, y], null, array.head, 0);
 [:package:]: https://www.npmjs.com/package/@extra-array/zip
 [:moon:]: https://www.npmjs.com/package/@extra-array/zip.min
 [:vhs:]: https://asciinema.org/a/319471
+[cartesianProduct]: https://github.com/nodef/extra-array/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-array/wiki/zip
+[:ledger:]: https://unpkg.com/@extra-array/zip/

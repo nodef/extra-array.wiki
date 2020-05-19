@@ -1,4 +1,4 @@
-Breaks array after given indices. [:running:] [:vhs:] [:package:] [:moon:]
+Breaks array after given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right].
 
 ```javascript
@@ -29,3 +29,4 @@ array.cutRight(x, [0, 4]);
 [:package:]: https://www.npmjs.com/package/@extra-array/cut-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/cut-right.min
 [:vhs:]: https://asciinema.org/a/319344
+[:ledger:]: https://unpkg.com/@extra-array/cut-right/

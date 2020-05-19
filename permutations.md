@@ -1,11 +1,10 @@
-Lists all possible permutations. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all possible permutations. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [permutation], [permutations], [isPermutation].
 
 ```javascript
 array.permutations(x, [n]);
 // x: an array
 // n: number of values (-1 => any)
-// --> ...permutations
 ```
 
 ```javascript
@@ -36,3 +35,4 @@ const array = require('extra-array');
 [permutation]: https://github.com/nodef/extra-array/wiki/permutation
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
+[:ledger:]: https://unpkg.com/@extra-array/permutations/

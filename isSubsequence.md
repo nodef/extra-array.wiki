@@ -1,12 +1,13 @@
-Checks if array has a subsequence. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if array has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].<br>
 > Similar: [subsequence], [subsequences], [isSubsequence].
 
 ```javascript
-array.isSubsequence(x, y, [fn]);
+array.isSubsequence(x, y, [fc], [fm]);
 // x:  an array
 // y:  subsequence?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -40,3 +41,4 @@ array.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
+[:ledger:]: https://unpkg.com/@extra-array/is-subsequence/

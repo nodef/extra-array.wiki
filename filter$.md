@@ -1,4 +1,4 @@
-Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:]
+Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -36,3 +36,4 @@ array.filter(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-array/filter-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/filter-update.min
 [:vhs:]: https://asciinema.org/a/319351
+[:ledger:]: https://unpkg.com/@extra-array/filter-update/

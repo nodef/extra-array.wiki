@@ -1,9 +1,10 @@
-Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:]
+Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.unique(x, [fn]);
+array.unique(x, [fc], [fm]);
 // x:  an array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 > :stopwatch: Compare function => O(n²).
 
@@ -29,9 +30,8 @@ array.unique(x, null, v => Math.abs(v));
 - [List-Extra.uniqueBy: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#uniqueBy)
 - [_.uniq: lodash](https://lodash.com/docs/4.17.15#uniq)
 
-[compare]: https://github.com/nodef/extra-array/wiki/unique
-[map]: https://github.com/nodef/extra-array/wiki/uniqueOn
 [:running:]: https://npm.runkit.com/@extra-array/unique
 [:package:]: https://www.npmjs.com/package/@extra-array/unique
 [:moon:]: https://www.npmjs.com/package/@extra-array/unique.min
 [:vhs:]: https://asciinema.org/a/319445
+[:ledger:]: https://unpkg.com/@extra-array/unique/

@@ -1,10 +1,9 @@
-Reverses the values. [:running:] [:vhs:] [:package:] [:moon:]
+Reverses the values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].
 
 ```javascript
 array.reverse(x);
 // x: an array
-// --> reversed
 ```
 
 ```javascript
@@ -27,3 +26,4 @@ array.reverse(x);
 [:package:]: https://www.npmjs.com/package/@extra-array/reverse
 [:moon:]: https://www.npmjs.com/package/@extra-array/reverse.min
 [:vhs:]: https://asciinema.org/a/319413
+[:ledger:]: https://unpkg.com/@extra-array/reverse/

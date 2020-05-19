@@ -1,11 +1,10 @@
-Lists all possible subsequences. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all possible subsequences. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subsequence], [subsequences], [isSubsequence].
 
 ```javascript
 array.subsequences(x, [n]);
 // x: an array
 // n: number of values (-1 => any)
-// --> ...subsequences
 ```
 
 ```javascript
@@ -34,3 +33,4 @@ const array = require('extra-array');
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
+[:ledger:]: https://unpkg.com/@extra-array/subsequences/

@@ -1,4 +1,4 @@
-Gets values at indices. [:running:] [:vhs:] [:package:] [:moon:]
+Gets values at indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [one], [all].
 
 ```javascript
@@ -28,3 +28,4 @@ array.getAll(x, [1, 3]);
 [:package:]: https://www.npmjs.com/package/@extra-array/get-all
 [:moon:]: https://www.npmjs.com/package/@extra-array/get-all.min
 [:vhs:]: https://asciinema.org/a/319359
+[:ledger:]: https://unpkg.com/@extra-array/get-all/

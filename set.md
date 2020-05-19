@@ -1,10 +1,10 @@
-Sets value at index. [:running:] [:vhs:] [:package:] [:moon:]
+Sets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].
 
 ```javascript
 array.set(x, i, v);
 // x: an array
-// i: index (-ve: from right)
+// i: index
 // v: value
 ```
 
@@ -30,3 +30,4 @@ array.set(x, 3, 80);
 [:package:]: https://www.npmjs.com/package/@extra-array/set
 [:moon:]: https://www.npmjs.com/package/@extra-array/set.min
 [:vhs:]: https://asciinema.org/a/319422
+[:ledger:]: https://unpkg.com/@extra-array/set/

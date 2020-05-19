@@ -1,4 +1,4 @@
-Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:]
+Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -31,3 +31,4 @@ array.find(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-array/find
 [:moon:]: https://www.npmjs.com/package/@extra-array/find.min
 [:vhs:]: https://asciinema.org/a/319353
+[:ledger:]: https://unpkg.com/@extra-array/find/

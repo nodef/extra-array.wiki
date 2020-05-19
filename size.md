@@ -1,4 +1,4 @@
-Gets size of part of array. [:running:] [:vhs:] [:package:] [:moon:]
+Gets size of part of array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [index], [indexRange], [size].
 
 ```javascript
@@ -37,3 +37,4 @@ array.size(x, 1, 3);
 [:package:]: https://www.npmjs.com/package/@extra-array/size
 [:moon:]: https://www.npmjs.com/package/@extra-array/size.min
 [:vhs:]: https://asciinema.org/a/319896
+[:ledger:]: https://unpkg.com/@extra-array/size/

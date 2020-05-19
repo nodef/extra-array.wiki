@@ -1,9 +1,10 @@
-Gives values that cycle through array. [:running:] [:vhs:] [:package:] [:moon:]
+Gives values that cycle through array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.cycle(x, n);
+array.cycle(x, [i], [n]);
 // x: an array
-// n: number of values
+// i: start index (0)
+// n: number of values (X)
 ```
 
 ```javascript
@@ -29,3 +30,4 @@ array.cycle(x, 1, 6);
 [:package:]: https://www.npmjs.com/package/@extra-array/cycle
 [:moon:]: https://www.npmjs.com/package/@extra-array/cycle.min
 [:vhs:]: https://asciinema.org/a/319345
+[:ledger:]: https://unpkg.com/@extra-array/cycle/

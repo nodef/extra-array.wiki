@@ -1,11 +1,11 @@
-Generates iterable from function application. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Generates array from function application. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [fromRange], [fromApply].
 
 ```javascript
-iterable.fromApply(v, [fn], [n]);
+array.fromApply(v, fn, [n]);
 // v:  start value
 // fn: map function (v, i, x)
-// n:  number of values (-1 => Inf)
+// n:  number of values (0)
 ```
 
 ```javascript
@@ -17,3 +17,12 @@ array.fromApply(2, v => v+2, 4);
 array.fromApply(2, v => v*2, 4);
 // [ 2, 4, 8, 16 ]
 ```
+
+[from]: https://github.com/nodef/extra-array/wiki/from
+[fromRange]: https://github.com/nodef/extra-array/wiki/fromRange
+[fromApply]: https://github.com/nodef/extra-array/wiki/fromApply
+[:running:]: https://npm.runkit.com/@extra-array/from-apply
+[:vhs:]: https://asciinema.org/a/331735
+[:package:]: https://www.npmjs.com/package/@extra-array/from-apply
+[:moon:]: https://www.npmjs.com/package/@extra-array/from-apply.min
+[:ledger:]: https://unpkg.com/@extra-array/from-apply/

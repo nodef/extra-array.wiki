@@ -1,10 +1,11 @@
-Compares two arrays. [:running:] [:vhs:] [:package:] [:moon:]
+Compares two arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.compare(x, y, [fn]);
+array.compare(x, y, [fc], [fm]);
 // x:  an array
 // y:  another array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 // --> x<y: -1, x=y: 0, x>y: 1
 ```
 
@@ -41,3 +42,4 @@ array.compare(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/compare
 [:moon:]: https://www.npmjs.com/package/@extra-array/compare.min
 [:vhs:]: https://asciinema.org/a/319334
+[:ledger:]: https://unpkg.com/@extra-array/compare/

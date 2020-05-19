@@ -2,8 +2,8 @@ Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [indexOf], [lastIndexOf].
 
 ```javascript
-iterable.lastIndexOf(x, v, [i]);
-// x: an iterable
+array.lastIndexOf(x, v, [i]);
+// x: an array
 // v: search value
 // i: start index
 ```
@@ -24,3 +24,11 @@ array.lastIndexOf(x, 2, 2);
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
+
+[indexOf]: https://github.com/nodef/extra-array/wiki/indexOf
+[lastIndexOf]: https://github.com/nodef/extra-array/wiki/lastIndexOf
+[:running:]: https://npm.runkit.com/@extra-array/last-index-of
+[:vhs:]: https://asciinema.org/a/331745
+[:package:]: https://www.npmjs.com/package/@extra-array/last-index-of
+[:moon:]: https://www.npmjs.com/package/@extra-array/last-index-of.min
+[:ledger:]: https://unpkg.com/@extra-array/last-index-of/

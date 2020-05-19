@@ -1,10 +1,11 @@
-Gives values of array not present in another. [:running:] [:vhs:] [:package:] [:moon:]
+Gives values of array not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.difference(x, y, [fn]);
+array.difference(x, y, [fc], [fm]);
 // x:  an array
 // y:  another array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 > :stopwatch: Compare function => O(n²).
 
@@ -37,3 +38,4 @@ array.difference(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/difference
 [:moon:]: https://www.npmjs.com/package/@extra-array/difference.min
 [:vhs:]: https://asciinema.org/a/319347
+[:ledger:]: https://unpkg.com/@extra-array/difference/

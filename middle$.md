@@ -1,4 +1,4 @@
-Gets values from middle. [:running:] [:vhs:] [:package:] [:moon:]
+Gets values from middle. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].<br>
 > Similar: [left], [middle], [right].
 
@@ -40,3 +40,4 @@ array.middle(x, 1, 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/middle-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/middle-update.min
 [:vhs:]: https://asciinema.org/a/319395
+[:ledger:]: https://unpkg.com/@extra-array/middle-update/

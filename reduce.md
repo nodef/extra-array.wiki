@@ -1,8 +1,8 @@
 Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-iterable.reduce(x, fn, [acc]);
-// x:   an iterable
+array.reduce(x, fn, [acc]);
+// x:   an array
 // fn:  reduce function (acc, v, i, x)
 // acc: initial value
 ```
@@ -24,8 +24,8 @@ array.reduce(x, (acc, v) => acc+v, 100);
 - [Array.prototype.reduce: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 
-[:running:]: https://npm.runkit.com/@extra-iterable/reduce
-[:package:]: https://www.npmjs.com/package/@extra-iterable/reduce
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/reduce.min
-[:ledger:]: https://unpkg.com/@extra-iterable/reduce/
 [:vhs:]: https://asciinema.org/a/331205
+[:running:]: https://npm.runkit.com/@extra-array/reduce
+[:package:]: https://www.npmjs.com/package/@extra-array/reduce
+[:moon:]: https://www.npmjs.com/package/@extra-array/reduce.min
+[:ledger:]: https://unpkg.com/@extra-array/reduce/

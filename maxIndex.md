@@ -3,8 +3,8 @@ Finds index of largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Similar: [min], [max], [range].
 
 ```javascript
-iterable.maxIndex(x, [fc], [fm]);
-// x:  an iterable
+array.maxIndex(x, [fc], [fm]);
+// x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
@@ -26,3 +26,13 @@ array.maxIndex(x, null, v => Math.abs(v));
 ### references
 
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
+
+[max]: https://github.com/nodef/extra-array/wiki/max
+[maxIndex]: https://github.com/nodef/extra-array/wiki/maxIndex
+[min]: https://github.com/nodef/extra-array/wiki/min
+[range]: https://github.com/nodef/extra-array/wiki/range
+[:running:]: https://npm.runkit.com/@extra-array/max-index
+[:vhs:]: https://asciinema.org/a/331746
+[:package:]: https://www.npmjs.com/package/@extra-array/max-index
+[:moon:]: https://www.npmjs.com/package/@extra-array/max-index.min
+[:ledger:]: https://unpkg.com/@extra-array/max-index/

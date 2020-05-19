@@ -1,12 +1,13 @@
-Checks if array starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if array starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].<br>
 > Similar: [prefix], [prefixes], [isPrefix].
 
 ```javascript
-array.isPrefix(x, y, [fn]);
+array.isPrefix(x, y, [fc], [fm]);
 // x:  an array
 // y:  prefix?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -42,3 +43,4 @@ array.isPrefix(x, [-1, -2], null, v => Math.abs(v));
 [prefix]: https://github.com/nodef/extra-array/wiki/prefix
 [prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
 [isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
+[:ledger:]: https://unpkg.com/@extra-array/is-prefix/

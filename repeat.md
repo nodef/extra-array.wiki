@@ -1,9 +1,9 @@
-Repeats an array given times. [:running:] [:vhs:] [:package:] [:moon:]
+Repeats an array given times. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.repeat(x, n);
+array.repeat(x, [n]);
 // x: an array
-// n: times
+// n: times (1)
 ```
 
 ```javascript
@@ -26,3 +26,4 @@ array.repeat(x, 3);
 [:package:]: https://www.npmjs.com/package/@extra-array/repeat
 [:moon:]: https://www.npmjs.com/package/@extra-array/repeat.min
 [:vhs:]: https://asciinema.org/a/319412
+[:ledger:]: https://unpkg.com/@extra-array/repeat/

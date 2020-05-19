@@ -1,4 +1,4 @@
-Picks an arbitrary infix. [:running:] [:vhs:] [:package:] [:moon:]
+Picks an arbitrary infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [infix], [infixes], [isInfix].
 
 ```javascript
@@ -29,3 +29,4 @@ array.infix(x, 1, 0.5);
 [infix]: https://github.com/nodef/extra-array/wiki/infix
 [infixes]: https://github.com/nodef/extra-array/wiki/infixes
 [isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[:ledger:]: https://unpkg.com/@extra-array/infix/

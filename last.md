@@ -1,4 +1,4 @@
-Gets last value. [:running:] [:vhs:] [:package:] [:moon:]
+Gets last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -28,3 +28,4 @@ array.last([]);
 [:package:]: https://www.npmjs.com/package/@extra-array/last
 [:moon:]: https://www.npmjs.com/package/@extra-array/last.min
 [:vhs:]: https://asciinema.org/a/319387
+[:ledger:]: https://unpkg.com/@extra-array/last/

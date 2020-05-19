@@ -1,5 +1,5 @@
-Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:]
-> Similar: [keys], [values], [entries].
+Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [value], [values], [isValue].
 
 ```javascript
 array.value(x, [r]);
@@ -22,3 +22,7 @@ array.value(x, 0.5);
 [:vhs:]: https://asciinema.org/a/320032
 [:package:]: https://www.npmjs.com/package/@extra-array/value
 [:moon:]: https://www.npmjs.com/package/@extra-array/value.min
+[:ledger:]: https://unpkg.com/@extra-array/value/
+[value]: https://github.com/nodef/extra-array/wiki/value
+[values]: https://github.com/nodef/extra-array/wiki/values
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue

@@ -1,11 +1,10 @@
-Lists all possible infixes. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all possible infixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [infix], [infixes], [isInfix].
 
 ```javascript
 array.infixes(x, [n]);
 // x: an array
 // n: number of values (-1 => any)
-// --> ...infixes
 ```
 
 ```javascript
@@ -29,3 +28,4 @@ const array = require('extra-array');
 [infix]: https://github.com/nodef/extra-array/wiki/infix
 [infixes]: https://github.com/nodef/extra-array/wiki/infixes
 [isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[:ledger:]: https://unpkg.com/@extra-array/infixes/

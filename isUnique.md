@@ -1,10 +1,11 @@
-Checks if there are no duplicate values. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if there are no duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
-array.isUnique(x, [fn]);
+array.isUnique(x, [fc], [fm]);
 // x:  an array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 > :stopwatch: Compare function => O(n²).
 
@@ -35,3 +36,4 @@ array.isUnique(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/is-unique
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-unique.min
 [:vhs:]: https://asciinema.org/a/319385
+[:ledger:]: https://unpkg.com/@extra-array/is-unique/

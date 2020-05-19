@@ -1,4 +1,4 @@
-Picks an arbitrary permutation. [:running:] [:vhs:] [:package:] [:moon:]
+Picks an arbitrary permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].
 > Similar: [permutation], [permutations], [isPermutation].
 
@@ -39,3 +39,4 @@ array.permutation(x, 3, 0.3);
 [permutation]: https://github.com/nodef/extra-array/wiki/permutation
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
+[:ledger:]: https://unpkg.com/@extra-array/permutation/

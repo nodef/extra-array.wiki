@@ -1,11 +1,12 @@
-Binary searches rightmost value in [sorted] array. [:running:] [:vhs:] [:package:] [:moon:]
+Binary searches rightmost value in [sorted] array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [any], [closest].
 
 ```javascript
-array.bsearchRight(x, v, [fn]);
+array.bsearchRight(x, v, [fc], [fm]);
 // x:  an array (sorted)
 // v:  search value
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 // --> last index of value | ~(index of closest value)
 ```
 
@@ -42,3 +43,4 @@ array.bsearchRight(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 [:package:]: https://www.npmjs.com/package/@extra-array/bsearch-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/bsearch-right.min
 [:vhs:]: https://asciinema.org/a/319332
+[:ledger:]: https://unpkg.com/@extra-array/bsearch-right/

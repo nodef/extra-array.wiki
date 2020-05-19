@@ -1,4 +1,4 @@
-Finds index of leftmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:]
+Finds index of leftmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [all].
 
 ```javascript
@@ -31,3 +31,4 @@ array.findIndex(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-array/find-index
 [:moon:]: https://www.npmjs.com/package/@extra-array/find-index.min
 [:vhs:]: https://asciinema.org/a/319354
+[:ledger:]: https://unpkg.com/@extra-array/find-index/

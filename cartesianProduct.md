@@ -1,9 +1,9 @@
-Lists cartesian product of iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists cartesian product of arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-iterable.cartesianProduct(xs, [fn]);
-// xs: iterables
+array.cartesianProduct(xs, [fn]);
+// xs: arrays
 // fn: map function (vs, i, xs)
 ```
 
@@ -37,3 +37,11 @@ array.cartesianProduct([x, y], ([a, b]) => a + b);
 - [fast-cartesian-product: @fisker](https://www.npmjs.com/package/fast-cartesian-product)
 - [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
 - [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
+
+[cartesianProduct]: https://github.com/nodef/extra-array/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-array/wiki/zip
+[:running:]: https://npm.runkit.com/@extra-array/cartesian-product
+[:vhs:]: https://asciinema.org/a/331730
+[:package:]: https://www.npmjs.com/package/@extra-array/cartesian-product
+[:moon:]: https://www.npmjs.com/package/@extra-array/cartesian-product.min
+[:ledger:]: https://unpkg.com/@extra-array/cartesian-product/

@@ -1,10 +1,10 @@
-Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [some], [every].
 
 ```javascript
 array.some(x, fn, [ths]);
 // x:   an array
-// fn:  test function (v, i, x)
+// fn:  test function (v, i ,x)
 // ths: this argument
 ```
 
@@ -28,3 +28,6 @@ array.some(x, v => v < 0);
 [:vhs:]: https://asciinema.org/a/329095
 [:package:]: https://www.npmjs.com/package/@extra-array/some
 [:moon:]: https://www.npmjs.com/package/@extra-array/some.min
+[some]: https://github.com/nodef/extra-array/wiki/some
+[every]: https://github.com/nodef/extra-array/wiki/every
+[:ledger:]: https://unpkg.com/@extra-array/some/

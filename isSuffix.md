@@ -1,12 +1,13 @@
-Checks if array ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if array ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].<br>
 > Similar: [suffix], [suffixes], [isSuffix].
 
 ```javascript
-array.isSuffix(x, y, [fn]);
+array.isSuffix(x, y, [fc], [fm]);
 // x:  an array
 // y:  suffix?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -42,3 +43,4 @@ array.isSuffix(x, [-3, -4], null, v => Math.abs(v));
 [suffix]: https://github.com/nodef/extra-array/wiki/suffix
 [suffixes]: https://github.com/nodef/extra-array/wiki/suffixes
 [isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
+[:ledger:]: https://unpkg.com/@extra-array/is-suffix/

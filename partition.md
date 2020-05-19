@@ -1,4 +1,4 @@
-Segregates array keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:]
+Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
@@ -31,3 +31,4 @@ array.partition(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-array/partition
 [:moon:]: https://www.npmjs.com/package/@extra-array/partition.min
 [:vhs:]: https://asciinema.org/a/319399
+[:ledger:]: https://unpkg.com/@extra-array/partition/

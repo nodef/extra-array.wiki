@@ -1,4 +1,4 @@
-Finds rightmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:]
+Finds rightmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
@@ -31,3 +31,4 @@ array.findRight(x, v => v % 2 == 1);
 [:package:]: https://www.npmjs.com/package/@extra-array/find-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/find-right.min
 [:vhs:]: https://asciinema.org/a/319356
+[:ledger:]: https://unpkg.com/@extra-array/find-right/

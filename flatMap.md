@@ -1,4 +1,4 @@
-Flattens nested array, based on map function. [:running:] [:vhs:] [:package:] [:moon:]
+Flattens nested array, based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 array.flatMap(x, [fn], [ths]);
@@ -30,3 +30,4 @@ array.flatMap(x, v => array.flat(v));
 [:vhs:]: https://asciinema.org/a/329091
 [:package:]: https://www.npmjs.com/package/@extra-array/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-array/flat-map.min
+[:ledger:]: https://unpkg.com/@extra-array/flat-map/

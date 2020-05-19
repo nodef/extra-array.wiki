@@ -1,11 +1,12 @@
-Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:]
+Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [all].
 
 ```javascript
-array.searchRight(x, v, [fn]);
+array.searchRight(x, v, [fc], [fm]);
 // x:  an array
 // v:  search value
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 // --> index of value, -1 if not found
 ```
 
@@ -37,3 +38,4 @@ array.searchRight(x, 2, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/search-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/search-right.min
 [:vhs:]: https://asciinema.org/a/319420
+[:ledger:]: https://unpkg.com/@extra-array/search-right/

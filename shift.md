@@ -1,4 +1,4 @@
-Removes first value. [:running:] [:vhs:] [:package:] [:moon:]
+Removes first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
@@ -34,3 +34,4 @@ array.shift(x);
 [:package:]: https://www.npmjs.com/package/@extra-array/shift
 [:moon:]: https://www.npmjs.com/package/@extra-array/shift.min
 [:vhs:]: https://asciinema.org/a/319424
+[:ledger:]: https://unpkg.com/@extra-array/shift/

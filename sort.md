@@ -1,10 +1,11 @@
-Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [compare], [compare-update], [map], [map-update].
+Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [default], [update].
 
 ```javascript
-array.sort(x, [fn]);
+array.sort(x, [fc], [fm]);
 // x:  an array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -27,11 +28,10 @@ array.sort(x, null, v => Math.abs(v));
 - [Array.prototype.sort: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 
-[compare]: https://github.com/nodef/extra-array/wiki/sort
-[compare-update]: https://github.com/nodef/extra-array/wiki/sort$
-[map]: https://github.com/nodef/extra-array/wiki/sortOn
-[map-update]: https://github.com/nodef/extra-array/wiki/sortOn$
+[sort]: https://github.com/nodef/extra-array/wiki/sort
+[sort$]: https://github.com/nodef/extra-array/wiki/sort$
 [:running:]: https://npm.runkit.com/@extra-array/sort
 [:package:]: https://www.npmjs.com/package/@extra-array/sort
 [:moon:]: https://www.npmjs.com/package/@extra-array/sort.min
 [:vhs:]: https://asciinema.org/a/319428
+[:ledger:]: https://unpkg.com/@extra-array/sort/

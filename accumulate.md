@@ -1,8 +1,8 @@
 Produces accumulating values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-iterable.accumulate(x, fn, [acc]);
-// x:   an iterable
+array.accumulate(x, fn, [acc]);
+// x:   an array
 // fn:  reduce function (acc, v, i, x)
 // acc: initial value
 ```
@@ -22,3 +22,9 @@ array.accumulate(x, (acc, v) => acc+v, 100);
 
 - [Data.List.scanl: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:scanl)
 - [itertools.accumulate: Python](https://docs.python.org/3/library/itertools.html#itertools.accumulate)
+
+[:running:]: https://npm.runkit.com/@extra-array/accumulate
+[:vhs:]: https://asciinema.org/a/331729
+[:package:]: https://www.npmjs.com/package/@extra-array/accumulate
+[:moon:]: https://www.npmjs.com/package/@extra-array/accumulate.min
+[:ledger:]: https://unpkg.com/@extra-array/accumulate/

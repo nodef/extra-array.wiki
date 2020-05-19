@@ -1,8 +1,8 @@
-Rotates values in array. [:running:] [:vhs:] [:package:] [:moon:]
+Rotates values in array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].
 
 ```javascript
-array.rotate$(x, n);
+array.rotate$(x, [n]);
 // x: an array (updated)
 // n: rotate amount (-ve: left, +ve: right)
 // --> x
@@ -38,3 +38,4 @@ array.rotate$(x, -1);
 [:package:]: https://www.npmjs.com/package/@extra-array/rotate-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/rotate-update.min
 [:vhs:]: https://asciinema.org/a/319416
+[:ledger:]: https://unpkg.com/@extra-array/rotate-update/

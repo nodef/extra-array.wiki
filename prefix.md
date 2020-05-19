@@ -1,4 +1,4 @@
-Picks an arbitrary prefix. [:running:] [:vhs:] [:package:] [:moon:]
+Picks an arbitrary prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [prefix], [prefixes], [isPrefix].
 
 ```javascript
@@ -29,3 +29,4 @@ array.prefix(x, -1, 0.5);
 [prefix]: https://github.com/nodef/extra-array/wiki/prefix
 [prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
 [isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
+[:ledger:]: https://unpkg.com/@extra-array/prefix/

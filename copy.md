@@ -1,4 +1,4 @@
-Copies part of array to another. [:running:] [:vhs:] [:package:] [:moon:]
+Copies part of array to another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].<br>
 > Similar: [within], [another].
 
@@ -42,3 +42,4 @@ array.copy(x, y, 1, 1, 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/copy
 [:moon:]: https://www.npmjs.com/package/@extra-array/copy.min
 [:vhs:]: https://asciinema.org/a/319338
+[:ledger:]: https://unpkg.com/@extra-array/copy/

@@ -1,10 +1,11 @@
-Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:]
+Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
-array.min(x, [fn]);
+array.min(x, [fc], [fm]);
 // x:  an array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -31,3 +32,4 @@ array.min(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/min
 [:moon:]: https://www.npmjs.com/package/@extra-array/min.min
 [:vhs:]: https://asciinema.org/a/319397
+[:ledger:]: https://unpkg.com/@extra-array/min/

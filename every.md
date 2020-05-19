@@ -1,9 +1,9 @@
-Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if all values satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 array.every(x, fn, [ths]);
 // x:   an array
-// fn:  test function (v, i, x)
+// fn:  test function (v, i ,x)
 // ths: this argument
 ```
 
@@ -27,3 +27,4 @@ array.every(x, v => v > -10);
 [:vhs:]: https://asciinema.org/a/329090
 [:package:]: https://www.npmjs.com/package/@extra-array/every
 [:moon:]: https://www.npmjs.com/package/@extra-array/every.min
+[:ledger:]: https://unpkg.com/@extra-array/every/

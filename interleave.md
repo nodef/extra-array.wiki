@@ -1,11 +1,8 @@
-Places values of an array between another. [:running:] [:vhs:] [:package:] [:moon:]
+Merges values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.interleave(x, y, [m], [n]);
-// x: an array
-// y: another array
-// m: number of values from x (1)
-// n: number of values from y (1)
+array.interleave(xs);
+// xs: arrays
 ```
 
 ```javascript
@@ -31,3 +28,4 @@ array.interleave([x, y]);
 [:package:]: https://www.npmjs.com/package/@extra-array/interleave
 [:moon:]: https://www.npmjs.com/package/@extra-array/interleave.min
 [:vhs:]: https://asciinema.org/a/319369
+[:ledger:]: https://unpkg.com/@extra-array/interleave/

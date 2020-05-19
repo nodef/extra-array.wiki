@@ -1,8 +1,8 @@
-Segregates array keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:]
+Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
-array.partitionOn(x, [fn], [ths]);
+array.partitionAs(x, [fn], [ths]);
 // x:   an array
 // fn:  map function (v, i, x)
 // ths: this argument
@@ -31,3 +31,7 @@ array.partitionAs(x, v => v % 3);
 [:package:]: https://www.npmjs.com/package/@extra-array/partition-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/partition-on.min
 [:vhs:]: https://asciinema.org/a/319400
+[:running:]: https://npm.runkit.com/@extra-array/partition-as
+[:package:]: https://www.npmjs.com/package/@extra-array/partition-as
+[:moon:]: https://www.npmjs.com/package/@extra-array/partition-as.min
+[:ledger:]: https://unpkg.com/@extra-array/partition-as/

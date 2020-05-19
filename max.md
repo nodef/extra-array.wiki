@@ -1,10 +1,11 @@
-Finds largest value. [:running:] [:vhs:] [:package:] [:moon:]
+Finds largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
-array.max(x, [fn]);
+array.max(x, [fc], [fm]);
 // x:  an array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -31,3 +32,4 @@ array.max(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/max
 [:moon:]: https://www.npmjs.com/package/@extra-array/max.min
 [:vhs:]: https://asciinema.org/a/319393
+[:ledger:]: https://unpkg.com/@extra-array/max/

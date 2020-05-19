@@ -1,4 +1,4 @@
-Gets values except first. [:running:] [:vhs:] [:package:] [:moon:]
+Gets values except first. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
@@ -29,3 +29,4 @@ array.tail([1]);
 [:package:]: https://www.npmjs.com/package/@extra-array/tail
 [:moon:]: https://www.npmjs.com/package/@extra-array/tail.min
 [:vhs:]: https://asciinema.org/a/319440
+[:ledger:]: https://unpkg.com/@extra-array/tail/

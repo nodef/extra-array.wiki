@@ -1,11 +1,10 @@
-Lists all possible suffixes. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all possible suffixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [suffix], [suffixes], [isSuffix].
 
 ```javascript
 array.suffixes(x, [n]);
 // x: an array
 // n: number of values (-1 => any)
-// --> ...suffixes
 ```
 
 ```javascript
@@ -29,3 +28,4 @@ const array = require('extra-array');
 [suffix]: https://github.com/nodef/extra-array/wiki/suffix
 [suffixes]: https://github.com/nodef/extra-array/wiki/suffixes
 [isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
+[:ledger:]: https://unpkg.com/@extra-array/suffixes/

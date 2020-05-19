@@ -1,4 +1,4 @@
-Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:]
+Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [one], [all].
 
 ```javascript
@@ -31,3 +31,4 @@ array.count(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-array/count
 [:moon:]: https://www.npmjs.com/package/@extra-array/count.min
 [:vhs:]: https://asciinema.org/a/319341
+[:ledger:]: https://unpkg.com/@extra-array/count/

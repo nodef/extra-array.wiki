@@ -1,10 +1,11 @@
-Checks if two arrays are equal. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if two arrays are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.isEqual(x, y, [fn]);
+array.isEqual(x, y, [fc], [fm]);
 // x:  an array
 // y:  another array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -33,3 +34,4 @@ array.isEqual(x, [11, 12], null, v => v % 10);
 [:package:]: https://www.npmjs.com/package/@extra-array/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-equal.min
 [:vhs:]: https://asciinema.org/a/319374
+[:ledger:]: https://unpkg.com/@extra-array/is-equal/

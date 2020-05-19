@@ -1,9 +1,9 @@
-Checks is iterable is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks is array is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript
-iterable.isEmpty(x);
-// x: an iterable
+array.isEmpty(x);
+// x: an array
 ```
 
 ```javascript
@@ -23,3 +23,13 @@ array.isEmpty(x);
 - [Data.List.null: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:null)
 - [List.isEmpty: elm](https://package.elm-lang.org/packages/elm/core/latest/List#isEmpty)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+
+[index]: https://github.com/nodef/extra-array/wiki/index
+[indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
+[size]: https://github.com/nodef/extra-array/wiki/size
+[isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty
+[:running:]: https://npm.runkit.com/@extra-array/is-empty
+[:vhs:]: https://asciinema.org/a/331743
+[:package:]: https://www.npmjs.com/package/@extra-array/is-empty
+[:moon:]: https://www.npmjs.com/package/@extra-array/is-empty.min
+[:ledger:]: https://unpkg.com/@extra-array/is-empty/

@@ -1,4 +1,4 @@
-Adds values to the end. [:running:] [:vhs:] [:package:] [:moon:]
+Adds values to the end. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
@@ -38,3 +38,4 @@ array.push$(x, 3, 4);
 [:package:]: https://www.npmjs.com/package/@extra-array/push-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/push-update.min
 [:vhs:]: https://asciinema.org/a/319408
+[:ledger:]: https://unpkg.com/@extra-array/push-update/

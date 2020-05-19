@@ -1,12 +1,13 @@
-Checks if array contains an infix. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if array contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].<br>
 > Similar: [infix], [infixes], [isInfix].
 
 ```javascript
-array.isInfix(x, y, [fn]);
+array.isInfix(x, y, [fc], [fm]);
 // x:  an array
 // y:  infix?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -40,3 +41,4 @@ array.isInfix(x, [-2, -3], null, v => Math.abs(v));
 [infix]: https://github.com/nodef/extra-array/wiki/infix
 [infixes]: https://github.com/nodef/extra-array/wiki/infixes
 [isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[:ledger:]: https://unpkg.com/@extra-array/is-infix/

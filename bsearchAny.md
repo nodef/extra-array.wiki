@@ -1,11 +1,12 @@
-Binary searches value in [sorted] array. [:running:] [:vhs:] [:package:] [:moon:]
+Binary searches value in [sorted] array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [left], [right], [any], [closest].
 
 ```javascript
-array.bsearchAny(x, v, [fn]);
+array.bsearchAny(x, v, [fc], [fm]);
 // x:  an array (sorted)
 // v:  search value
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 // --> index of value | ~(index of closest value)
 ```
 
@@ -42,3 +43,4 @@ array.bsearchAny(['b', 'GB', 'KB', 'MB'], 'kB', (a, b) => {
 [:package:]: https://www.npmjs.com/package/@extra-array/bsearch-any
 [:moon:]: https://www.npmjs.com/package/@extra-array/bsearch-any.min
 [:vhs:]: https://asciinema.org/a/319330
+[:ledger:]: https://unpkg.com/@extra-array/bsearch-any/

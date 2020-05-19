@@ -1,12 +1,13 @@
-Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].<br>
 > Similar: [value], [values], [isValue].
 
 ```javascript
-array.isValue(x, v, [fn]);
+array.isValue(x, v, [fc], [fm]);
 // x:  an array
 // v:  value?
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -36,3 +37,4 @@ array.isValue(x, 3, null, v => Math.abs(v));
 [value]: https://github.com/nodef/extra-array/wiki/value
 [values]: https://github.com/nodef/extra-array/wiki/values
 [isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[:ledger:]: https://unpkg.com/@extra-array/is-value/

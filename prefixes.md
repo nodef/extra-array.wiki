@@ -1,11 +1,10 @@
-Lists all possible prefixes. [:running:] [:vhs:] [:package:] [:moon:]
+Lists all possible prefixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [prefix], [prefixes], [isPrefix].
 
 ```javascript
 array.prefixes(x, [n]);
 // x: an array
 // n: number of values (-1 => any)
-// --> ...prefixes
 ```
 
 ```javascript
@@ -29,3 +28,4 @@ const array = require('extra-array');
 [prefix]: https://github.com/nodef/extra-array/wiki/prefix
 [prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
 [isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
+[:ledger:]: https://unpkg.com/@extra-array/prefixes/

@@ -1,4 +1,4 @@
-Picks an arbitrary subsequence. [:running:] [:vhs:] [:package:] [:moon:]
+Picks an arbitrary subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [subsequence], [subsequences], [isSubsequence].
 
 ```javascript
@@ -36,3 +36,4 @@ array.subsequence(x, 2, 0.3);
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
+[:ledger:]: https://unpkg.com/@extra-array/subsequence/

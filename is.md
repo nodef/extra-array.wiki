@@ -1,4 +1,4 @@
-Checks if value is array. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if value is array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 array.is(v);
@@ -26,3 +26,4 @@ array.is(new Set([1, 2]));
 [:vhs:]: https://asciinema.org/a/319466
 [:package:]: https://www.npmjs.com/package/@extra-array/is
 [:moon:]: https://www.npmjs.com/package/@extra-array/is.min
+[:ledger:]: https://unpkg.com/@extra-array/is/

@@ -1,11 +1,10 @@
-Breaks array considering test as separator. [:running:] [:vhs:] [:package:] [:moon:]
+Breaks array considering test as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 array.split(x, fn, [ths]);
 // x:   an array
 // fn:  test function (v, i, x)
 // ths: this argument
-// --> [...pieces]
 ```
 
 ```javascript
@@ -31,3 +30,4 @@ array.split(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-array/split
 [:moon:]: https://www.npmjs.com/package/@extra-array/split.min
 [:vhs:]: https://asciinema.org/a/319433
+[:ledger:]: https://unpkg.com/@extra-array/split/

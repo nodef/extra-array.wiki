@@ -1,4 +1,4 @@
-Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:]
+Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -32,3 +32,4 @@ x;
 [:package:]: https://www.npmjs.com/package/@extra-array/map-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/map-update.min
 [:vhs:]: https://asciinema.org/a/319391
+[:ledger:]: https://unpkg.com/@extra-array/map-update/

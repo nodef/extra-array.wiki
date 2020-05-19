@@ -1,4 +1,4 @@
-Gets values from the right. [:running:] [:vhs:] [:package:] [:moon:]
+Gets values from the right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].<br>
 > Similar: [left], [middle], [right].
 
@@ -40,3 +40,4 @@ array.right$(x, 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/right-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/right-update.min
 [:vhs:]: https://asciinema.org/a/319414
+[:ledger:]: https://unpkg.com/@extra-array/right-update/

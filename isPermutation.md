@@ -1,12 +1,13 @@
-Checks if array has a permutation. [:running:] [:vhs:] [:package:] [:moon:]
+Checks if array has a permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].<br>
 > Similar: [permutation], [permutations], [isPermutation].
 
 ```javascript
-array.isPermutation(x, y, [fn]);
+array.isPermutation(x, y, [fc], [fm]);
 // x:  an array
 // y:  permutation?
-// fn: compare function (a, b)
+// fc: map function (v, i, x)
+// fm: compare function (a, b)
 ```
 
 ```javascript
@@ -40,3 +41,4 @@ array.isPermutation(x, [3, -1, -2, 4], null, v => Math.abs(v));
 [permutation]: https://github.com/nodef/extra-array/wiki/permutation
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
+[:ledger:]: https://unpkg.com/@extra-array/is-permutation/

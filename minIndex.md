@@ -3,8 +3,8 @@ Finds index of smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 > Similar: [min], [max], [range].
 
 ```javascript
-iterable.minIndex(x, [fc], [fm]);
-// x:  an iterable
+array.minIndex(x, [fc], [fm]);
+// x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
@@ -26,3 +26,13 @@ array.minIndex(x, null, v => Math.abs(v));
 ### references
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
+
+[max]: https://github.com/nodef/extra-array/wiki/max
+[maxIndex]: https://github.com/nodef/extra-array/wiki/maxIndex
+[min]: https://github.com/nodef/extra-array/wiki/min
+[range]: https://github.com/nodef/extra-array/wiki/range
+[:running:]: https://npm.runkit.com/@extra-array/min-index
+[:vhs:]: https://asciinema.org/a/331748
+[:package:]: https://www.npmjs.com/package/@extra-array/min-index
+[:moon:]: https://www.npmjs.com/package/@extra-array/min-index.min
+[:ledger:]: https://unpkg.com/@extra-array/min-index/

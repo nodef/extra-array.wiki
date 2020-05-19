@@ -1,10 +1,10 @@
-Converts iterator to iterable. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Converts iterable to array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [fromRange], [fromApply].
 > Similar: [isIterator], [iterator], [from].
 
 ```javascript
-iterable.from(x);
-// x: an iterator
+array.from(x);
+// x: an iterable
 ```
 
 ```javascript
@@ -18,3 +18,14 @@ array.from(x);
 ### references
 
 - [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
+
+[from]: https://github.com/nodef/extra-array/wiki/from
+[fromRange]: https://github.com/nodef/extra-array/wiki/fromRange
+[fromApply]: https://github.com/nodef/extra-array/wiki/fromApply
+[isIterator]: https://github.com/nodef/extra-array/wiki/isIterator
+[iterator]: https://github.com/nodef/extra-array/wiki/iterator
+[:running:]: https://npm.runkit.com/@extra-array/from
+[:vhs:]: https://asciinema.org/a/331734
+[:package:]: https://www.npmjs.com/package/@extra-array/from
+[:moon:]: https://www.npmjs.com/package/@extra-array/from.min
+[:ledger:]: https://unpkg.com/@extra-array/from/

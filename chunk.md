@@ -1,9 +1,10 @@
-Breaks array into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:]
+Breaks array into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.chunk(x, [n]);
+array.chunk(x, [s], [n]);
 // x: an array
-// n: chunk size (1)
+// s: chunk step (1)
+// n: chunk size (s)
 ```
 
 ```javascript
@@ -37,3 +38,4 @@ array.chunk(x, 3, 4);
 [:package:]: https://www.npmjs.com/package/@extra-array/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-array/chunk.min
 [:vhs:]: https://asciinema.org/a/319333
+[:ledger:]: https://unpkg.com/@extra-array/chunk/

@@ -1,4 +1,4 @@
-Removes or replaces existing values. [:running:] [:vhs:] [:package:] [:moon:]
+Removes or replaces existing values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].
 
 ```javascript
@@ -34,3 +34,4 @@ array.splice(x, 2, 2, 30, 40);
 [:package:]: https://www.npmjs.com/package/@extra-array/splice
 [:moon:]: https://www.npmjs.com/package/@extra-array/splice.min
 [:vhs:]: https://asciinema.org/a/319432
+[:ledger:]: https://unpkg.com/@extra-array/splice/

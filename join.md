@@ -1,8 +1,8 @@
 Joins values together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-iterable.join(x, [sep]);
-// x:   an iterable
+array.join(x, [sep]);
+// x:   an array
 // sep: separator (,)
 ```
 
@@ -20,3 +20,9 @@ array.join(x, ' : ');
 ### references
 
 - [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
+
+[:running:]: https://npm.runkit.com/@extra-array/join
+[:vhs:]: https://asciinema.org/a/331744
+[:package:]: https://www.npmjs.com/package/@extra-array/join
+[:moon:]: https://www.npmjs.com/package/@extra-array/join.min
+[:ledger:]: https://unpkg.com/@extra-array/join/

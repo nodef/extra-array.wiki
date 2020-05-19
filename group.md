@@ -1,10 +1,11 @@
-Breaks array keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:]
+Breaks array keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
-array.group(x, [fn]);
+array.group(x, [fc], [fm]);
 // x:  an array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 
 ```javascript
@@ -33,3 +34,4 @@ array.group(x, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/group
 [:moon:]: https://www.npmjs.com/package/@extra-array/group.min
 [:vhs:]: https://asciinema.org/a/319361
+[:ledger:]: https://unpkg.com/@extra-array/group/

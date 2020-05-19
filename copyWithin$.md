@@ -1,4 +1,4 @@
-Copies part of array within. [:running:] [:vhs:] [:package:] [:moon:]
+Copies part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [default], [update].<br>
 > Similar: [within], [another].
 
@@ -42,3 +42,4 @@ array.copyWithin$(x, 3, 1, 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/copy-within-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/copy-within-update.min
 [:vhs:]: https://asciinema.org/a/319339
+[:ledger:]: https://unpkg.com/@extra-array/copy-within-update/

@@ -1,11 +1,12 @@
-Gives values present in both arrays. [:running:] [:vhs:] [:package:] [:moon:]
+Gives values present in both arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [compare], [map].
 
 ```javascript
-array.intersection(x, y, [fn]);
+array.intersection(x, y, [fc], [fm]);
 // x:  an array
 // y:  another array
-// fn: compare function (a, b)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
 ```
 > :stopwatch: Compare function => O(n²).
 
@@ -36,3 +37,4 @@ array.intersection(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-array/intersection.min
 [:vhs:]: https://asciinema.org/a/319370
+[:ledger:]: https://unpkg.com/@extra-array/intersection/
