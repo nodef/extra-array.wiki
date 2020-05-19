@@ -8,6 +8,7 @@ array.union$(x, y, [fn]);
 // fn: compare function (a, b)
 // --> x
 ```
+> :stopwatch: Compare function => O(n²).
 
 ```javascript
 const array = require('extra-array');

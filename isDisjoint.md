@@ -7,6 +7,7 @@ array.isDisjoint(x, y, [fn]);
 // y:  another array
 // fn: compare function (a, b)
 ```
+> :stopwatch: Compare function => O(n²).
 
 ```javascript
 const array = require('extra-array');
