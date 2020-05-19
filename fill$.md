@@ -14,19 +14,19 @@ array.fill$(x, v, [i], [I]);
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.fill$(x, 2);
-// [2, 2, 2, 2]
+array.fill(x, 2);
+// [ 2, 2, 2, 2 ]
 
 x;
-// [2, 2, 2, 2]
+// [ 2, 2, 2, 2 ]
 
 var x = [1, 2, 3, 4];
-array.fill$(x, 2, 1);
-// [1, 2, 2, 2]
+array.fill(x, 2, 1);
+// [ 1, 2, 2, 2 ]
 
 var x = [1, 2, 3, 4];
-array.fill$(x, 2, 1, 3);
-// [1, 2, 2, 4]
+array.fill(x, 2, 1, 3);
+// [ 1, 2, 2, 4 ]
 ```
 
 ### references

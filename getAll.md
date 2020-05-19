@@ -12,10 +12,10 @@ const array = require('extra-array');
 
 var x = [2, 4, 6, 8];
 array.getAll(x, [1, 2]);
-// [4, 6]
+// [ 4, 6 ]
 
-array.getAll(x, [-1, -2]);
-// [8, 6]
+array.getAll(x, [1, 3]);
+// [ 4, 8 ]
 ```
 
 ### references

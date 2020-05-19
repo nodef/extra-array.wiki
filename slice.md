@@ -13,10 +13,13 @@ const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
 array.slice(x, 2);
-// [3, 4, 5]
+// [ 3, 4, 5 ]
 
 array.slice(x, 2, 4);
-// [3, 4]
+// [ 3, 4 ]
+
+array.slice(x, -3, -1);
+// [ 3, 4 ]
 ```
 
 ### references

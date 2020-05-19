@@ -16,6 +16,9 @@ array.isUnique(x);
 
 array.isUnique(x, (a, b) => Math.abs(a) - Math.abs(b));
 // false
+
+array.isUnique(x, null, v => Math.abs(v));
+// false
 ```
 
 ### references

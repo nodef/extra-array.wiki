@@ -20,6 +20,9 @@ array.isDisjoint(x, [-2, -5]);
 
 array.isDisjoint(x, [-2, -5], (a, b) => Math.abs(a) - Math.abs(b));
 // false
+
+array.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
+// false
 ```
 
 ### references

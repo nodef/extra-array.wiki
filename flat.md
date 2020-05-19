@@ -11,13 +11,13 @@ const array = require('extra-array');
 
 var x = [[1, 2], [3, [4, [5]]]];
 array.flat(x);
-// [1, 2, 3, 4, 5]
+// [ 1, 2, 3, 4, 5 ]
 
 array.flat(x, 1);
-// [1, 2, 3, [4, [5]]]
+// [ 1, 2, 3, [ 4, [ 5 ] ] ]
 
 array.flat(x, 2);
-// [1, 2, 3, 4, [5]]
+// [ 1, 2, 3, 4, [ 5 ] ]
 ```
 
 ### references

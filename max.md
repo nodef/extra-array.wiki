@@ -16,6 +16,9 @@ array.max(x);
 
 array.max(x, (a, b) => Math.abs(a) - Math.abs(b));
 // -4
+
+array.max(x, null, v => Math.abs(v));
+// -4
 ```
 
 ### references

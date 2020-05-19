@@ -14,10 +14,10 @@ const array = require('extra-array');
 
 var x = [1, 2, 3];
 array.middle(x, 1, 1);
-// [2]
+// [ 2 ]
 
 array.middle(x, 1, 2);
-// [2, 3]
+// [ 2, 3 ]
 ```
 
 ### references

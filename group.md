@@ -12,10 +12,13 @@ const array = require('extra-array');
 
 var x = [1, 2, 2, -2, -2, 4];
 array.group(x);
-// [[1], [2, 2], [-2, -2], [4]]
+// [ [ 1 ], [ 2, 2 ], [ -2, -2 ], [ 4 ] ]
 
 array.group(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [[1], [2, 2, -2, -2], [4]]
+// [ [ 1 ], [ 2, 2, -2, -2 ], [ 4 ] ]
+
+array.group(x, null, v => Math.abs(v));
+// [ [ 1 ], [ 2, 2, -2, -2 ], [ 4 ] ]
 ```
 
 ### references

@@ -14,14 +14,14 @@ const array = require('extra-array');
 
 var x = [1, 2, 3];
 array.right$(x, 1);
-// [3]
+// [ 3 ]
 
 x;
-// [3]
+// [ 3 ]
 
 var x = [1, 2, 3];
 array.right$(x, 2);
-// [2, 3]
+// [ 2, 3 ]
 ```
 
 ### references

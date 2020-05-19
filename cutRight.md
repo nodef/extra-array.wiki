@@ -12,10 +12,10 @@ const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
 array.cutRight(x, [1, 3]);
-// [[1, 2], [3, 4], [5]]
+// [ [ 1, 2 ], [ 3, 4 ], [ 5 ] ]
 
 array.cutRight(x, [0, 4]);
-// [[1], [2, 3, 4, 5], []]
+// [ [ 1 ], [ 2, 3, 4, 5 ], [] ]
 ```
 
 ### references

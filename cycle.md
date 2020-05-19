@@ -10,14 +10,14 @@ array.cycle(x, n);
 const array = require('extra-array');
 
 var x = [1, 2, 3];
-array.cycle(x, 2);
-// [1, 2]
+array.cycle(x, 0, 2);
+// [ 1, 2 ]
 
-array.cycle(x, 4);
-// [1, 2, 3, 1]
+array.cycle(x, 0, 4);
+// [ 1, 2, 3, 1 ]
 
-array.cycle(x, 6);
-// [1, 2, 3, 1, 2, 3]
+array.cycle(x, 1, 6);
+// [ 2, 3, 1, 2, 3, 1 ]
 ```
 
 ### references

@@ -16,18 +16,18 @@ const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
 array.copyWithin$(x, 3);
-// [1, 2, 3, 1, 2]
+// [ 1, 2, 3, 1, 2 ]
 
 x;
-// [1, 2, 3, 1, 2]
+// [ 1, 2, 3, 1, 2 ]
 
 var x = [1, 2, 3, 4, 5];
 array.copyWithin$(x, 3, 1);
-// [1, 2, 3, 2, 3]
+// [ 1, 2, 3, 2, 3 ]
 
 var x = [1, 2, 3, 4, 5];
 array.copyWithin$(x, 3, 1, 2);
-// [1, 2, 3, 2, 5]
+// [ 1, 2, 3, 2, 5 ]
 ```
 
 ### references

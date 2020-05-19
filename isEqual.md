@@ -19,6 +19,9 @@ array.isEqual(x, [11, 12]);
 
 array.isEqual(x, [11, 12], (a, b) => (a % 10) - (b % 10));
 // true
+
+array.isEqual(x, [11, 12], null, v => v % 10);
+// true
 ```
 
 ### references

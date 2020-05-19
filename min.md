@@ -16,6 +16,9 @@ array.min(x);
 
 array.min(x, (a, b) => Math.abs(a) - Math.abs(b));
 // 1
+
+array.min(x, null, v => Math.abs(v));
+// 1
 ```
 
 ### references

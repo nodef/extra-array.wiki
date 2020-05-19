@@ -12,13 +12,13 @@ const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
 array.rotate(x, 1);
-// [4, 1, 2, 3]
+// [ 2, 3, 4, 1 ]
 
 array.rotate(x, 2);
-// [3, 4, 1, 2]
+// [ 3, 4, 1, 2 ]
 
 array.rotate(x, -1);
-// [2, 3, 4, 1]
+// [ 4, 1, 2, 3 ]
 ```
 
 ### references

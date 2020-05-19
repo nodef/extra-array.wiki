@@ -14,10 +14,10 @@ const array = require('extra-array');
 
 var x = [1, 2];
 array.push(x, 3);
-// [1, 2, 3]
+// [ 1, 2, 3 ]
 
 array.push(x, 3, 4);
-// [1, 2, 3, 4]
+// [ 1, 2, 3, 4 ]
 ```
 
 ### references

@@ -12,11 +12,16 @@ array.intersection(x, y, [fn]);
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.intersection(x, [2, 3, 5]);
-// [2, 3]
+var y = [2, 3, 5];
+array.intersection(x, y);
+// [ 2, 3 ]
 
-array.intersection(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
-// [2, 3]
+var y = [-2, -3, -5];
+array.intersection(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+// [ 2, 3 ]
+
+array.intersection(x, y, null, v => Math.abs(v));
+// [ 2, 3 ]
 ```
 
 ### references

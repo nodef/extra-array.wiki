@@ -19,6 +19,9 @@ array.searchRight(x, 2);
 var x = [1, 2, 3, -2, 5];
 array.searchRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 // 3               ^
+
+array.searchRight(x, 2, null, v => Math.abs(v));
+// 3               ^
 ```
 
 ### references

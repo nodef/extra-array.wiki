@@ -11,10 +11,10 @@ const array = require('extra-array');
 
 var x = [1, 2];
 array.repeat(x, 2);
-// [1, 2, 1, 2]
+// [ 1, 2, 1, 2 ]
 
 array.repeat(x, 3);
-// [1, 2, 1, 2, 1, 2]
+// [ 1, 2, 1, 2, 1, 2 ]
 ```
 
 ### references

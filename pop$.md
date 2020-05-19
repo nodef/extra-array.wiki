@@ -12,14 +12,15 @@ array.pop$(x);
 const array = require('extra-array');
 
 var x = [1, 2, 3];
-array.pop$(x);
-// 3
+array.pop(x);
+// [ 1, 2 ]
 
 x;
-// [1, 2]
+// [ 1, 2 ]
 
-array.pop$(x);
-// 2
+var x = [1, 2, 3, 4];
+array.pop(x);
+// [ 1, 2, 3 ]
 ```
 
 ### references

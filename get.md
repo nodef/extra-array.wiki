@@ -14,7 +14,7 @@ var x = [2, 4, 6, 8];
 array.get(x, 1);
 // 4
 
-array.get(x, -1);
+array.get(x, 3);
 // 8
 ```
 

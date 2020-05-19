@@ -12,12 +12,16 @@ array.union(x, y, [fn]);
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.union(x, [2, 3, 5]);
-// [1, 2, 3, 4, 5]
+var y = [2, 3, 5];
+array.union(x, y);
+// [ 1, 2, 3, 4, 5 ]
 
-var x = [1, 2, 3, 4];
-array.union(x, [-2, -3, -5], (a, b) => Math.abs(a) - Math.abs(b));
-// [1, 2, 3, 4, -5]
+var y = [-2, -3, -5];
+array.union(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+// [ 1, 2, 3, 4, -5 ]
+
+array.union(x, y, null, v => Math.abs(v));
+// [ 1, 2, 3, 4, -5 ]
 ```
 
 ### references

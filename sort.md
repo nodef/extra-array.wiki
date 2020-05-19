@@ -12,17 +12,13 @@ const array = require('extra-array');
 
 var x = [-2, -3, 1, 4];
 array.sort(x);
-// [ -3, -2, 1, 4 ]
+// [ -3, -2, 1, 4 ] (compares numbers)
 
 array.sort(x, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 1, -2, -3, 4 ]
 
-var x = ['D', 'B', 'a', 'c'];
-array.sort(x);
-// [ 'B', 'D', 'a', 'c' ]
-
-array.sort(x, (a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
-// [ 'a', 'B', 'c', 'D' ]
+array.sort(x, null, v => Math.abs(v));
+// [ 1, -2, -3, 4 ]
 ```
 
 ### references

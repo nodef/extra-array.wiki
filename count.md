@@ -12,6 +12,9 @@ array.count(x, fn, [ths]);
 const array = require('extra-array');
 
 var x = [1, 1, 2, 2, 4];
+array.count(x, v => v % 2 === 1);
+// 2
+
 array.count(x, v => v % 2 === 0);
 // 3
 ```

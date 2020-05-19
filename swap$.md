@@ -14,18 +14,14 @@ const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
 array.swap$(x, 0, 1);
-// [2, 1, 3, 4]
+// [ 2, 1, 3, 4 ]
 
 x;
-// [2, 1, 3, 4]
+// [ 2, 1, 3, 4 ]
 
 var x = [1, 2, 3, 4];
-array.swap$(x, 0, -1);
-// [4, 2, 3, 1]
-
-var x = [1, 2, 3, 4];
-array.swap$(x, 0, 0);
-// [1, 2, 3, 4]
+array.swap$(x, 0, 3);
+// [ 4, 2, 3, 1 ]
 ```
 
 ### references

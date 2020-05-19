@@ -13,10 +13,13 @@ const array = require('extra-array');
 
 var x = [1, 2, -3, -4];
 array.range(x);
-// [-4, 2]
+// [ -4, 2 ]
 
 array.range(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [1, -4]
+// [ 1, -4 ]
+
+array.range(x, null, v => Math.abs(v));
+// [ 1, -4 ]
 ```
 
 ### references

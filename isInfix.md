@@ -21,6 +21,9 @@ array.isInfix(x, [-2, -3]);
 
 array.isInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
+
+array.isInfix(x, [-2, -3], null, v => Math.abs(v));
+// true
 ```
 
 ### references

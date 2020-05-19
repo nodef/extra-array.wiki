@@ -10,7 +10,8 @@ array.reverse(x);
 ```javascript
 const array = require('extra-array');
 
-array.reverse([1, 2, 3, 4]);
+var x = [1, 2, 3, 4];
+array.reverse(x);
 // [4, 3, 2, 1]
 ```
 

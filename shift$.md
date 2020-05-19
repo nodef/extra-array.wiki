@@ -13,13 +13,14 @@ const array = require('extra-array');
 
 var x = [1, 2, 3];
 array.shift$(x);
-// 1
+// [2, 3]
 
 x;
 // [2, 3]
 
+var x = [1, 2, 3, 4];
 array.shift$(x);
-// 2
+// [2, 3, 4]
 ```
 
 ### references

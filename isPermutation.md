@@ -21,6 +21,9 @@ array.isPermutation(x, [3, -1, -2, 4]);
 
 array.isPermutation(x, [3, -1, -2, 4], (a, b) => Math.abs(a) - Math.abs(b));
 // true
+
+array.isPermutation(x, [3, -1, -2, 4], null, v => Math.abs(v));
+// true
 ```
 
 ### references

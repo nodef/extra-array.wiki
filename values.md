@@ -9,10 +9,8 @@ array.values(x);
 ```javascript
 const array = require('extra-array');
 
-[...array.values([1, 2])];
-// [ 1, 2 ]
-
-[...array.values([1, 2, 3])];
+var x = [1, 2, 3];
+[...array.values(x)];
 // [ 1, 2, 3 ]
 ```
 

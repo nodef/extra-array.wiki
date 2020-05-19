@@ -13,10 +13,10 @@ const array = require('extra-array');
 
 var x = [1, 2, 3];
 array.left(x, 1);
-// [1]
+// [ 1 ]
 
 array.left(x, 2);
-// [1, 2]
+// [ 1, 2 ]
 ```
 
 ### references

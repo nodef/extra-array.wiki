@@ -1,5 +1,5 @@
 Combines values from arrays. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [zip], [zipLongest].
+> Similar: [cartesianProduct], [zip].
 
 ```javascript
 array.zip(xs, [fn], [ths]);
@@ -12,12 +12,21 @@ array.zip(xs, [fn], [ths]);
 const array = require('extra-array');
 
 var x = [1, 2, 3];
-var y = [4, 5, 6];
+var y = [4, 5];
 array.zip([x, y]);
-// [ [ 1, 4 ], [ 2, 5 ], [ 3, 6 ] ]
+// [ [ 1, 4 ], [ 2, 5 ] ] (shortest)
 
 array.zip([x, y], ([a, b]) => a + b);
-// [ 5, 7, 9 ]
+// [ 5, 7 ]
+
+array.zip([x, y], null, array.some);
+// [ [ 1, 4 ], [ 2, 5 ] ] (shortest)
+
+array.zip([x, y], null, array.every, 0);
+// [ [ 1, 4 ], [ 2, 5 ], [ 3, 0 ] ] (longest)
+
+array.zip([x, y], null, array.head, 0);
+// [ [ 1, 4 ], [ 2, 5 ], [ 3, 0 ] ] (first)
 ```
 
 ### references
@@ -26,6 +35,7 @@ array.zip([x, y], ([a, b]) => a + b);
 - [List-Extra.zip: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)
 - [_.zipWith: lodash](https://lodash.com/docs/4.17.15#zipWith)
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
+- [itertools.zip_longest: Python](https://docs.python.org/3/library/itertools.html#itertools.zip_longest)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
 
 [:running:]: https://npm.runkit.com/@extra-array/zip

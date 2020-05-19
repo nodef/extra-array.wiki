@@ -13,15 +13,15 @@ array.set$(x, i, v);
 const array = require('extra-array');
 
 var x = [2, 4, 6, 8];
-array.set$(x, 1, -4);
-// [2, -4, 6, 8]
+array.set$(x, 1, 40);
+// [ 2, 40, 6, 8 ]
 
 x;
-// [2, -4, 6, 8]
+// [ 2, 40, 6, 8 ]
 
 var x = [2, 4, 6, 8];
-array.set$(x, -1, -8);
-// [2, 4, 6, -8]
+array.set$(x, 3, 80);
+// [ 2, 4, 6, 80 ]
 ```
 
 ### references

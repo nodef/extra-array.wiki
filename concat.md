@@ -10,15 +10,12 @@ array.concat(...xs);
 const array = require('extra-array');
 
 var x = [1, 2];
-array.concat(x, [3,  4]);
-// [1, 2, 3, 4]
+var y = [3, 4];
+array.concat(x, y);
+// [ 1, 2, 3, 4 ]
 
-var y = [5, 6];
 array.concat(x, y, y);
-// [
-//   1, 2,
-//   5, 6, 5, 6
-// ]
+// [ 1, 2, 3, 4, 3, 4 ]
 ```
 
 ### references

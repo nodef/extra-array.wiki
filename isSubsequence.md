@@ -21,6 +21,9 @@ array.isSubsequence(x, [-2, -4]);
 
 array.isSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // true
+
+array.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
+// true
 ```
 
 ### references

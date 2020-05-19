@@ -1,5 +1,4 @@
 Gives values of array not present in another. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [compare], [map].
 
 ```javascript
 array.difference(x, y, [fn]);
@@ -12,14 +11,19 @@ array.difference(x, y, [fn]);
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.difference(x, [2, 4]);
-// [1, 3, 5]
+var y = [2, 4];
+array.difference(x, y);
+// [ 1, 3, 5 ]
 
-array.difference(x, [-2, -4]);
-// [1, 2, 3, 4, 5]
+var y = [-2, -4];
+array.difference(x, y);
+// [ 1, 2, 3, 4, 5 ]
 
-array.difference(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
-// [1, 3, 5]
+array.difference(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+// [ 1, 3, 5 ]
+
+array.difference(x, y, null, v => Math.abs(v));
+// [ 1, 3, 5 ]
 ```
 
 ### references
@@ -28,8 +32,6 @@ array.difference(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
 - [Set.difference: Python](https://www.programiz.com/python-programming/methods/set/difference)
 
-[compare]: https://github.com/nodef/extra-array/wiki/difference
-[map]: https://github.com/nodef/extra-array/wiki/differenceOn
 [:running:]: https://npm.runkit.com/@extra-array/difference
 [:package:]: https://www.npmjs.com/package/@extra-array/difference
 [:moon:]: https://www.npmjs.com/package/@extra-array/difference.min

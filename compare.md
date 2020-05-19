@@ -12,16 +12,22 @@ array.compare(x, y, [fn]);
 const array = require('extra-array');
 
 var x = [1, 2];
-array.compare(x, [1, 2, 3]);
+var y = [1, 2, 3];
+array.compare(x, y);
 // -1
 
-array.compare(x, [1, 2]);
+var y = [1, 2];
+array.compare(x, y);
 // 0
 
-array.compare(x, [1, -2]);
+var y = [1, -2];
+array.compare(x, y);
 // 1
 
-array.compare(x, [1, -2], (a, b) => Math.abs(a) - Math.abs(b));
+array.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+// 0
+
+array.compare(x, y, null, v => Math.abs(v));
 // 0
 ```
 

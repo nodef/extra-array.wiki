@@ -12,14 +12,14 @@ array.size(x, [i], [I]);
 const array = require('extra-array');
 
 var x = [2, 4, 6, 8];
+array.size(x);
+// 4
+
 array.size(x, 1);
 // 3
 
-array.size(x, 1, -1);
+array.size(x, 1, 3);
 // 2
-
-array.size(x, 1, -10);
-// 0
 ```
 
 ### references

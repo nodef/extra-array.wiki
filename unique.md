@@ -1,22 +1,25 @@
 Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [compare], [map].
 
 ```javascript
 array.unique(x, [fn]);
 // x:  an array
 // fn: compare function (a, b)
 ```
+> :stopwatch: Compare function => O(n²).
 
 ```javascript
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 2, 3];
 array.unique(x);
-// [1, 2, 3, 4]
+// [ 1, 2, 3, 4 ]
 
 var x = [1, 2, 3, 4, -2, -3];
 array.unique(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [1, 2, 3, 4]
+// [ 1, 2, 3, 4 ]
+
+array.unique(x, null, v => Math.abs(v));
+// [ 1, 2, 3, 4 ]
 ```
 
 ### references
