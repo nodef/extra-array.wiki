@@ -1,4 +1,6 @@
 Produces accumulating values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [accumulate], [accumulate$].<br>
+> Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
 array.accumulate(x, fn, [acc]);

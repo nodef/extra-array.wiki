@@ -1,6 +1,6 @@
 Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [map], [map$].<br>
-> Similar: [map], [filter], [reduce].
+> Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
 array.map(x, fn, [ths]);
