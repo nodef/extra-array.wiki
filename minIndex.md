@@ -1,5 +1,5 @@
 Finds index of smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [max], [maxIndex].<br>
+> Alternatives: [min], [minIndex].<br>
 > Similar: [min], [max], [range].
 
 ```javascript
@@ -27,9 +27,6 @@ array.minIndex(x, null, v => Math.abs(v));
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 
-[max]: https://github.com/nodef/extra-array/wiki/max
-[maxIndex]: https://github.com/nodef/extra-array/wiki/maxIndex
-[min]: https://github.com/nodef/extra-array/wiki/min
 [range]: https://github.com/nodef/extra-array/wiki/range
 [:running:]: https://npm.runkit.com/@extra-array/min-index
 [:vhs:]: https://asciinema.org/a/331748

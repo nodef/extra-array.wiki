@@ -1,5 +1,5 @@
 Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [swap], [swap$].
 
 ```javascript
 array.swap$(x, i, j);

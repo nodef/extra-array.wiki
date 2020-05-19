@@ -1,5 +1,6 @@
 Finds largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
+> Alternatives: [max], [maxIndex].<br>
+> Similar: [min], [max], [range].
 
 ```javascript
 array.max(x, [fc], [fm]);
@@ -26,8 +27,6 @@ array.max(x, null, v => Math.abs(v));
 
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 
-[compare]: https://github.com/nodef/extra-array/wiki/max
-[map]: https://github.com/nodef/extra-array/wiki/maxOn
 [:running:]: https://npm.runkit.com/@extra-array/max
 [:package:]: https://www.npmjs.com/package/@extra-array/max
 [:moon:]: https://www.npmjs.com/package/@extra-array/max.min

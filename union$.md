@@ -1,5 +1,6 @@
 Gives values present in any array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [union], [union$].
+> Alternatives: [union], [union$].<br>
+> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
 
 ```javascript
 array.union$(x, y, [fc], [fm]);
@@ -38,8 +39,6 @@ array.union$(x, y, null, v => Math.abs(v));
 - [_.union: lodash](https://lodash.com/docs/4.17.15#union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)
 
-[union]: https://github.com/nodef/extra-array/wiki/union
-[union$]: https://github.com/nodef/extra-array/wiki/union$
 [:running:]: https://npm.runkit.com/@extra-array/union-update
 [:package:]: https://www.npmjs.com/package/@extra-array/union-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/union-update.min

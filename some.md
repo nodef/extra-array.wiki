@@ -28,6 +28,4 @@ array.some(x, v => v < 0);
 [:vhs:]: https://asciinema.org/a/329095
 [:package:]: https://www.npmjs.com/package/@extra-array/some
 [:moon:]: https://www.npmjs.com/package/@extra-array/some.min
-[some]: https://github.com/nodef/extra-array/wiki/some
-[every]: https://github.com/nodef/extra-array/wiki/every
 [:ledger:]: https://unpkg.com/@extra-array/some/

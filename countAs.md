@@ -27,8 +27,6 @@ array.countAs(x, v => v % 2);
 - [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
-[count]: https://github.com/nodef/extra-array/wiki/count
-[countAs]: https://github.com/nodef/extra-array/wiki/countAs
 [:running:]: https://npm.runkit.com/@extra-array/count-as
 [:vhs:]: https://asciinema.org/a/331731
 [:package:]: https://www.npmjs.com/package/@extra-array/count-as

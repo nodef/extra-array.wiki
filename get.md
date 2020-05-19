@@ -1,5 +1,6 @@
 Gets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [one], [all].
+> Alternatives: [get], [getAll].<br>
+> Similar: [get], [set].
 
 ```javascript
 array.get(x, i);
@@ -22,8 +23,6 @@ array.get(x, 3);
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 
-[one]: https://github.com/nodef/extra-array/wiki/get
-[all]: https://github.com/nodef/extra-array/wiki/getAll
 [:running:]: https://npm.runkit.com/@extra-array/get
 [:package:]: https://www.npmjs.com/package/@extra-array/get
 [:moon:]: https://www.npmjs.com/package/@extra-array/get.min

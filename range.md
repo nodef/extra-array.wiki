@@ -1,5 +1,5 @@
 Finds smallest and largest values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
+> Similar: [min], [max], [range].
 
 ```javascript
 array.range(x, [fc], [fm]);
@@ -27,8 +27,6 @@ array.range(x, null, v => Math.abs(v));
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
-[compare]: https://github.com/nodef/extra-array/wiki/range
-[map]: https://github.com/nodef/extra-array/wiki/rangeOn
 [:running:]: https://npm.runkit.com/@extra-array/range
 [:package:]: https://www.npmjs.com/package/@extra-array/range
 [:moon:]: https://www.npmjs.com/package/@extra-array/range.min

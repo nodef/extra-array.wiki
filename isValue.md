@@ -1,5 +1,4 @@
 Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].<br>
 > Similar: [value], [values], [isValue].
 
 ```javascript
@@ -28,8 +27,6 @@ array.isValue(x, 3, null, v => Math.abs(v));
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 
-[compare]: https://github.com/nodef/extra-array/wiki/isValue
-[map]: https://github.com/nodef/extra-array/wiki/isValueOn
 [:running:]: https://npm.runkit.com/@extra-array/is-value
 [:vhs:]: https://asciinema.org/a/320030
 [:package:]: https://www.npmjs.com/package/@extra-array/is-value

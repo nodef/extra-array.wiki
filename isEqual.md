@@ -1,4 +1,5 @@
 Checks if two arrays are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [compare], [isEqual].
 
 ```javascript
 array.isEqual(x, y, [fc], [fm]);

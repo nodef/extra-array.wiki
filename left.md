@@ -1,5 +1,5 @@
 Gets values from the left. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].<br>
+> Alternatives: [left], [left$].<br>
 > Similar: [left], [middle], [right].
 
 ```javascript
@@ -26,11 +26,6 @@ array.left(x, 2);
 - [Left: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/left-function)
 - [Data.List.init: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
 
-[default]: https://github.com/nodef/extra-array/wiki/left
-[update]: https://github.com/nodef/extra-array/wiki/left$
-[left]: https://github.com/nodef/extra-array/wiki/left
-[middle]: https://github.com/nodef/extra-array/wiki/middle
-[right]: https://github.com/nodef/extra-array/wiki/right
 [:running:]: https://npm.runkit.com/@extra-array/left
 [:package:]: https://www.npmjs.com/package/@extra-array/left
 [:moon:]: https://www.npmjs.com/package/@extra-array/left.min

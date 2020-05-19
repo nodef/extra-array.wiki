@@ -39,10 +39,10 @@ array.zip([x, y], null, array.head, 0);
 - [itertools.zip_longest: Python](https://docs.python.org/3/library/itertools.html#itertools.zip_longest)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
 
+[cartesianProduct]: https://github.com/nodef/extra-array/wiki/cartesianProduct
+[zip]: https://github.com/nodef/extra-array/wiki/zip
 [:running:]: https://npm.runkit.com/@extra-array/zip
 [:package:]: https://www.npmjs.com/package/@extra-array/zip
 [:moon:]: https://www.npmjs.com/package/@extra-array/zip.min
 [:vhs:]: https://asciinema.org/a/319471
-[cartesianProduct]: https://github.com/nodef/extra-array/wiki/cartesianProduct
-[zip]: https://github.com/nodef/extra-array/wiki/zip
 [:ledger:]: https://unpkg.com/@extra-array/zip/

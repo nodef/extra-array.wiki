@@ -1,5 +1,6 @@
 Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
+> Alternatives: [partition], [partitionAs].<br>
+> Similar: [group], [partition].
 
 ```javascript
 array.partition(x, fn, [ths]);
@@ -25,8 +26,6 @@ array.partition(x, v => v % 2 == 1);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[compare]: https://github.com/nodef/extra-array/wiki/partition
-[map]: https://github.com/nodef/extra-array/wiki/partitionOn
 [:running:]: https://npm.runkit.com/@extra-array/partition
 [:package:]: https://www.npmjs.com/package/@extra-array/partition
 [:moon:]: https://www.npmjs.com/package/@extra-array/partition.min

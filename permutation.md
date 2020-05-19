@@ -1,5 +1,5 @@
 Picks an arbitrary permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [permutation], [permutation$].<br>
 > Similar: [permutation], [permutations], [isPermutation].
 
 ```javascript
@@ -30,13 +30,8 @@ array.permutation(x, 3, 0.3);
 - [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
-[default]: https://github.com/nodef/extra-array/wiki/permutation
-[update]: https://github.com/nodef/extra-array/wiki/permutation$
 [:running:]: https://npm.runkit.com/@extra-array/permutation
 [:package:]: https://www.npmjs.com/package/@extra-array/permutation
 [:moon:]: https://www.npmjs.com/package/@extra-array/permutation.min
 [:vhs:]: https://asciinema.org/a/319402
-[permutation]: https://github.com/nodef/extra-array/wiki/permutation
-[permutations]: https://github.com/nodef/extra-array/wiki/permutations
-[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
 [:ledger:]: https://unpkg.com/@extra-array/permutation/

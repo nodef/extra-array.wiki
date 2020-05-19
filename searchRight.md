@@ -1,5 +1,5 @@
 Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [right], [all].
+> Alternatives: [search], [searchRight], [searchAll].
 
 ```javascript
 array.searchRight(x, v, [fc], [fm]);
@@ -31,9 +31,6 @@ array.searchRight(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[left]: https://github.com/nodef/extra-array/wiki/search
-[right]: https://github.com/nodef/extra-array/wiki/searchRight
-[all]: https://github.com/nodef/extra-array/wiki/searchAll
 [:running:]: https://npm.runkit.com/@extra-array/search-right
 [:package:]: https://www.npmjs.com/package/@extra-array/search-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/search-right.min

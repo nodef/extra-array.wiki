@@ -1,5 +1,6 @@
 Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [sort], [sort$].<br>
+> Similar: [sort], [merge].
 
 ```javascript
 array.sort$(x, [fc], [fm]);
@@ -33,8 +34,6 @@ array.sort$(x, null, v => Math.abs(v));
 - [Data.Sort.sortBy: Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortBy)
 - [Array.prototype.sort: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
 
-[sort]: https://github.com/nodef/extra-array/wiki/sort
-[sort$]: https://github.com/nodef/extra-array/wiki/sort$
 [:running:]: https://npm.runkit.com/@extra-array/sort-update
 [:package:]: https://www.npmjs.com/package/@extra-array/sort-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/sort-update.min

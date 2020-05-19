@@ -1,5 +1,6 @@
 Finds smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
+> Alternatives: [min], [minIndex].<br>
+> Similar: [min], [max], [range].
 
 ```javascript
 array.min(x, [fc], [fm]);
@@ -26,8 +27,6 @@ array.min(x, null, v => Math.abs(v));
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 
-[compare]: https://github.com/nodef/extra-array/wiki/min
-[map]: https://github.com/nodef/extra-array/wiki/minOn
 [:running:]: https://npm.runkit.com/@extra-array/min
 [:package:]: https://www.npmjs.com/package/@extra-array/min
 [:moon:]: https://www.npmjs.com/package/@extra-array/min.min

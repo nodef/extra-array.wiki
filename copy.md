@@ -1,6 +1,6 @@
 Copies part of array to another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].<br>
-> Similar: [within], [another].
+> Alternatives: [copy], [copy$].<br>
+> Similar: [copy], [copyWithin].
 
 ```javascript
 array.copy(x, y, [j], [i], [I]);
@@ -34,10 +34,6 @@ array.copy(x, y, 1, 1, 2);
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 - [Collections.copy: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
 
-[default]: https://github.com/nodef/extra-array/wiki/copy
-[update]: https://github.com/nodef/extra-array/wiki/copy$
-[within]: https://github.com/nodef/extra-array/wiki/copyWithin
-[another]: https://github.com/nodef/extra-array/wiki/copy
 [:running:]: https://npm.runkit.com/@extra-array/copy
 [:package:]: https://www.npmjs.com/package/@extra-array/copy
 [:moon:]: https://www.npmjs.com/package/@extra-array/copy.min

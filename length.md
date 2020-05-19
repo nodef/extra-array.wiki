@@ -1,5 +1,5 @@
 Gets size of part of array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [index], [indexRange], [size].
+> Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript
 array.length(x, [i], [I]);

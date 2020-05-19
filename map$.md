@@ -1,5 +1,6 @@
 Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [map], [map$].<br>
+> Similar: [map], [filter], [reduce].
 
 ```javascript
 array.map$(x, fn, [ths]);
@@ -26,8 +27,6 @@ x;
 - [Array.prototype.map: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
 - [array_map: PHP](https://www.php.net/manual/en/function.array-map.php)
 
-[default]: https://github.com/nodef/extra-array/wiki/map
-[update]: https://github.com/nodef/extra-array/wiki/map$
 [:running:]: https://npm.runkit.com/@extra-array/map-update
 [:package:]: https://www.npmjs.com/package/@extra-array/map-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/map-update.min

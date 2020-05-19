@@ -1,5 +1,5 @@
 Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [keys], [values], [entries].
+> Similar: [search], [indexOf], [isValue], [includes].
 
 ```javascript
 array.includes(x, v);
@@ -22,9 +22,6 @@ array.includes(x, -3);
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 
-[keys]: https://github.com/nodef/extra-array/wiki/keys
-[values]: https://github.com/nodef/extra-array/wiki/values
-[entries]: https://github.com/nodef/extra-array/wiki/entries
 [:running:]: https://npm.runkit.com/@extra-array/includes
 [:vhs:]: https://asciinema.org/a/331739
 [:package:]: https://www.npmjs.com/package/@extra-array/includes

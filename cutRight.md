@@ -1,5 +1,6 @@
 Breaks array after given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [right].
+> Alternatives: [cut], [cutRight].<br>
+> Similar: [cut], [split].
 
 ```javascript
 array.cutRight(x, is);
@@ -23,8 +24,6 @@ array.cutRight(x, [0, 4]);
 - [Data.List.splitAt: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
 - [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
 
-[left]: https://github.com/nodef/extra-array/wiki/cut
-[right]: https://github.com/nodef/extra-array/wiki/cutRight
 [:running:]: https://npm.runkit.com/@extra-array/cut-right
 [:package:]: https://www.npmjs.com/package/@extra-array/cut-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/cut-right.min

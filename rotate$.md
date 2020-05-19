@@ -1,5 +1,5 @@
 Rotates values in array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [rotate], [rotate$].
 
 ```javascript
 array.rotate$(x, [n]);
@@ -32,8 +32,6 @@ array.rotate$(x, -1);
 - [Collections.rotate: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#rotate(java.util.List,%20int))
 - [arr-rotate: @kevva](https://www.npmjs.com/package/arr-rotate)
 
-[default]: https://github.com/nodef/extra-array/wiki/rotate
-[update]: https://github.com/nodef/extra-array/wiki/rotate$
 [:running:]: https://npm.runkit.com/@extra-array/rotate-update
 [:package:]: https://www.npmjs.com/package/@extra-array/rotate-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/rotate-update.min

@@ -1,5 +1,5 @@
 Gets size of part of array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [index], [indexRange], [size].
+> Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript
 array.size(x, [i], [I]);
@@ -27,9 +27,6 @@ array.size(x, 1, 3);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[index]: https://github.com/nodef/extra-array/wiki/index
-[indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
-[size]: https://github.com/nodef/extra-array/wiki/size
 [:running:]: https://npm.runkit.com/@extra-array/length
 [:package:]: https://www.npmjs.com/package/@extra-array/length
 [:moon:]: https://www.npmjs.com/package/@extra-array/length.min

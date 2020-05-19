@@ -1,5 +1,5 @@
 Places values of an array between another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [interleave], [intermix], [intersperse], [interpolate].
+> Similar: [interleave], [intermix], [interpolate], [intersperse].
 
 ```javascript
 array.intermix(x, y, [s], [t], [m], [n]);
@@ -34,10 +34,6 @@ array.intermix(x, y, 1, 2);
 - [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
 
-[interleave]: https://github.com/nodef/extra-array/wiki/interleave
-[intermix]: https://github.com/nodef/extra-array/wiki/intermix
-[intersperse]: https://github.com/nodef/extra-array/wiki/intersperse
-[interpolate]: https://github.com/nodef/extra-array/wiki/interpolate
 [:running:]: https://npm.runkit.com/@extra-array/intermix
 [:vhs:]: https://asciinema.org/a/331741
 [:package:]: https://www.npmjs.com/package/@extra-array/intermix

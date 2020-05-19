@@ -1,5 +1,5 @@
 Gives values present in both arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
+> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
 
 ```javascript
 array.intersection(x, y, [fc], [fm]);
@@ -31,8 +31,6 @@ array.intersection(x, y, null, v => Math.abs(v));
 - [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
 - [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)
 
-[compare]: https://github.com/nodef/extra-array/wiki/intersection
-[map]: https://github.com/nodef/extra-array/wiki/intersectionOn
 [:running:]: https://npm.runkit.com/@extra-array/intersection
 [:package:]: https://www.npmjs.com/package/@extra-array/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-array/intersection.min

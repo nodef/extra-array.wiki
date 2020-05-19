@@ -1,5 +1,6 @@
 Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [filter], [filter$].<br>
+> Similar: [map], [filter], [reduce].
 
 ```javascript
 array.filter(x, fn, [ths]);
@@ -25,8 +26,6 @@ array.filter(x, v => v % 2 === 0);
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 - [array_filter: PHP](https://www.php.net/manual/en/function.array-filter.php)
 
-[default]: https://github.com/nodef/extra-array/wiki/filter
-[update]: https://github.com/nodef/extra-array/wiki/filter$
 [:running:]: https://npm.runkit.com/@extra-array/filter
 [:package:]: https://www.npmjs.com/package/@extra-array/filter
 [:moon:]: https://www.npmjs.com/package/@extra-array/filter.min

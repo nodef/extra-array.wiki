@@ -1,6 +1,6 @@
 Copies part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].<br>
-> Similar: [within], [another].
+> Alternatives: [copyWithin], [copyWithin$].<br>
+> Similar: [copy], [copyWithin].
 
 ```javascript
 array.copyWithin(x, [j], [i], [I]);
@@ -29,10 +29,6 @@ array.copyWithin(x, 3, 1, 2);
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[default]: https://github.com/nodef/extra-array/wiki/copyWithin
-[update]: https://github.com/nodef/extra-array/wiki/copyWithin$
-[within]: https://github.com/nodef/extra-array/wiki/copyWithin
-[another]: https://github.com/nodef/extra-array/wiki/copy
 [:running:]: https://npm.runkit.com/@extra-array/copy-within
 [:package:]: https://www.npmjs.com/package/@extra-array/copy-within
 [:moon:]: https://www.npmjs.com/package/@extra-array/copy-within.min

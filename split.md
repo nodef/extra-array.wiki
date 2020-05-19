@@ -1,4 +1,5 @@
 Breaks array considering test as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [cut], [split].
 
 ```javascript
 array.split(x, fn, [ths]);

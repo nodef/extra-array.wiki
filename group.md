@@ -1,5 +1,5 @@
 Breaks array keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [compare], [map].
+> Similar: [group], [partition].
 
 ```javascript
 array.group(x, [fc], [fm]);
@@ -28,8 +28,6 @@ array.group(x, null, v => Math.abs(v));
 - [List-Extra.group: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#group)
 - [List-Extra.groupWhile: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupWhile)
 
-[compare]: https://github.com/nodef/extra-array/wiki/group
-[map]: https://github.com/nodef/extra-array/wiki/groupOn
 [:running:]: https://npm.runkit.com/@extra-array/group
 [:package:]: https://www.npmjs.com/package/@extra-array/group
 [:moon:]: https://www.npmjs.com/package/@extra-array/group.min

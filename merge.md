@@ -1,5 +1,5 @@
 Merges values from sorted iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [product], [zip].
+> Similar: [sort], [merge].
 
 ```javascript
 array.merge(xs, [fc], [fm]);
@@ -40,8 +40,7 @@ array.merge([x, y], null, v => Math.abs(v));
 - [itertools.merge: Rust](https://docs.rs/itertools/0.9.0/itertools/fn.merge.html)
 - [merge-sorted: @mvayngrib](https://www.npmjs.com/package/merge-sorted)
 - [merge-k-sorted-arrays: @jedwards1211](https://www.npmjs.com/package/merge-k-sorted-arrays)
-[product]: https://github.com/nodef/extra-array/wiki/product
-[zip]: https://github.com/nodef/extra-array/wiki/zip
+
 [:running:]: https://npm.runkit.com/@extra-array/merge
 [:vhs:]: https://asciinema.org/a/331747
 [:package:]: https://www.npmjs.com/package/@extra-array/merge

@@ -1,5 +1,6 @@
 Sets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [set], [set$].<br>
+> Similar: [get], [set].
 
 ```javascript
 array.set$(x, i, v);
@@ -29,8 +30,6 @@ array.set$(x, 3, 80);
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
-[default]: https://github.com/nodef/extra-array/wiki/set
-[update]: https://github.com/nodef/extra-array/wiki/set$
 [:running:]: https://npm.runkit.com/@extra-array/set-update
 [:package:]: https://www.npmjs.com/package/@extra-array/set-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/set-update.min

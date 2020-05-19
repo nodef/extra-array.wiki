@@ -1,5 +1,5 @@
 Gets a part of array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [slice], [slice$].
 
 ```javascript
 array.slice(x, [i], [I]);
@@ -26,8 +26,6 @@ array.slice(x, -3, -1);
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
-[default]: https://github.com/nodef/extra-array/wiki/slice
-[update]: https://github.com/nodef/extra-array/wiki/slice$
 [:running:]: https://npm.runkit.com/@extra-array/slice
 [:package:]: https://www.npmjs.com/package/@extra-array/slice
 [:moon:]: https://www.npmjs.com/package/@extra-array/slice.min

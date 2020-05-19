@@ -1,5 +1,6 @@
 Finds rightmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [right], [all].
+> Alternatives: [find], [findRight].<br>
+> Similar: [find], [findIndex].
 
 ```javascript
 array.findRight(x, fn, [ths]);
@@ -24,9 +25,6 @@ array.findRight(x, v => v % 2 == 1);
 - [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 
-[left]: https://github.com/nodef/extra-array/wiki/find
-[right]: https://github.com/nodef/extra-array/wiki/findRight
-[all]: https://github.com/nodef/extra-array/wiki/filter
 [:running:]: https://npm.runkit.com/@extra-array/find-right
 [:package:]: https://www.npmjs.com/package/@extra-array/find-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/find-right.min

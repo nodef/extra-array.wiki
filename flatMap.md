@@ -1,4 +1,5 @@
 Flattens nested array, based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [flat], [flatMap].
 
 ```javascript
 array.flatMap(x, [fn], [ths]);

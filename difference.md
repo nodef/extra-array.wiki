@@ -1,4 +1,5 @@
 Gives values of array not present in another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
 
 ```javascript
 array.difference(x, y, [fc], [fm]);

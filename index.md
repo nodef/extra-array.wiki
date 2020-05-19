@@ -1,5 +1,5 @@
 Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [index], [indexRange], [size].
+> Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript
 array.index(x, [i]);
@@ -25,9 +25,6 @@ array.index(x, -10);
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
-[index]: https://github.com/nodef/extra-array/wiki/index
-[indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
-[size]: https://github.com/nodef/extra-array/wiki/size
 [:running:]: https://npm.runkit.com/@extra-array/index
 [:package:]: https://www.npmjs.com/package/@extra-array/index
 [:moon:]: https://www.npmjs.com/package/@extra-array/index.min

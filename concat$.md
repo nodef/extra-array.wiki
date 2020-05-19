@@ -1,5 +1,5 @@
 Appends arrays to the end. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [concat], [concat$].
 
 ```javascript
 array.concat$(x, ...ys);
@@ -28,8 +28,6 @@ array.concat$(x, y, y);
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 
-[default]: https://github.com/nodef/extra-array/wiki/concat
-[update]: https://github.com/nodef/extra-array/wiki/concat$
 [:running:]: https://npm.runkit.com/@extra-array/concat-update
 [:package:]: https://www.npmjs.com/package/@extra-array/concat-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/concat-update.min

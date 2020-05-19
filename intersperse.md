@@ -1,5 +1,5 @@
 Places a separator between every value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [interleave], [intersperse].
+> Similar: [interleave], [intermix], [interpolate], [intersperse].
 
 ```javascript
 array.intersperse(x, v);
@@ -28,6 +28,4 @@ array.intersperse(x, 10);
 [:vhs:]: https://asciinema.org/a/329093
 [:package:]: https://www.npmjs.com/package/@extra-array/intersperse
 [:moon:]: https://www.npmjs.com/package/@extra-array/intersperse.min
-[interleave]: https://github.com/nodef/extra-array/wiki/interleave
-[intersperse]: https://github.com/nodef/extra-array/wiki/intersperse
 [:ledger:]: https://unpkg.com/@extra-array/intersperse/

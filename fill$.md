@@ -1,5 +1,5 @@
 Fills with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].
+> Alternatives: [fill], [fill$].
 
 ```javascript
 array.fill$(x, v, [i], [I]);
@@ -33,8 +33,6 @@ array.fill(x, 2, 1, 3);
 
 - [Array.prototype.fill: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
 
-[default]: https://github.com/nodef/extra-array/wiki/fill
-[update]: https://github.com/nodef/extra-array/wiki/fill$
 [:running:]: https://npm.runkit.com/@extra-array/fill-update
 [:package:]: https://www.npmjs.com/package/@extra-array/fill-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/fill-update.min

@@ -1,5 +1,5 @@
 Gets values from middle. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].<br>
+> Alternatives: [middle], [middle$].<br>
 > Similar: [left], [middle], [right].
 
 ```javascript
@@ -31,11 +31,6 @@ array.middle(x, 1, 2);
 - [Strings.Mid: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.mid?view=netframework-4.8)
 - [Mid: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/mid-function)
 
-[default]: https://github.com/nodef/extra-array/wiki/middle
-[update]: https://github.com/nodef/extra-array/wiki/middle$
-[left]: https://github.com/nodef/extra-array/wiki/left
-[middle]: https://github.com/nodef/extra-array/wiki/middle
-[right]: https://github.com/nodef/extra-array/wiki/right
 [:running:]: https://npm.runkit.com/@extra-array/middle-update
 [:package:]: https://www.npmjs.com/package/@extra-array/middle-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/middle-update.min

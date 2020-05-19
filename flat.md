@@ -1,4 +1,5 @@
 Flattens nested array to given depth. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [flat], [flatMap].
 
 ```javascript
 array.flat(x, [dep]);

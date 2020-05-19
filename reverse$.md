@@ -1,5 +1,5 @@
 Reverses the values. [:running:] [:vhs:] [:package:] [:moon:]
-> Alternatives: [default], [update].
+> Alternatives: [reverse], [reverse$].
 
 ```javascript
 array.reverse(x);
@@ -24,8 +24,6 @@ x;
 - [Collections.reverse: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#reverse(java.util.List))
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 
-[default]: https://github.com/nodef/extra-array/wiki/reverse
-[update]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse
 [:running:]: https://npm.runkit.com/@extra-array/reverse
 [:package:]: https://www.npmjs.com/package/@extra-array/reverse
 [:moon:]: https://www.npmjs.com/package/@extra-array/reverse.min

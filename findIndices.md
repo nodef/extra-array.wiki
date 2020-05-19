@@ -1,5 +1,6 @@
 Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [left], [all].
+> Alternatives: [findIndex], [findIndices].<br>
+> Similar: [find], [findIndex].
 
 ```javascript
 array.findIndices(x, fn, [ths]);
@@ -24,8 +25,6 @@ array.findIndices(x, v => v % 2 == 1);
 - [Data.List.findIndices: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:findIndices)
 - [List-Extra.findIndices: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#findIndices)
 
-[left]: https://github.com/nodef/extra-array/wiki/findIndex
-[all]: https://github.com/nodef/extra-array/wiki/findIndices
 [:running:]: https://npm.runkit.com/@extra-array/find-indices
 [:package:]: https://www.npmjs.com/package/@extra-array/find-indices
 [:moon:]: https://www.npmjs.com/package/@extra-array/find-indices.min

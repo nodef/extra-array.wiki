@@ -1,5 +1,5 @@
 Gets values from the right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [default], [update].<br>
+> Alternatives: [right], [right$].<br>
 > Similar: [left], [middle], [right].
 
 ```javascript
@@ -31,11 +31,6 @@ array.right$(x, 2);
 - [Right: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/right-function)
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
 
-[default]: https://github.com/nodef/extra-array/wiki/right
-[update]: https://github.com/nodef/extra-array/wiki/right$
-[left]: https://github.com/nodef/extra-array/wiki/left
-[middle]: https://github.com/nodef/extra-array/wiki/middle
-[right]: https://github.com/nodef/extra-array/wiki/right
 [:running:]: https://npm.runkit.com/@extra-array/right-update
 [:package:]: https://www.npmjs.com/package/@extra-array/right-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/right-update.min
