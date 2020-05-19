@@ -5,7 +5,6 @@ Removes last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 ```javascript
 array.pop$(x);
 // x: an array (updated)
-// --> value
 ```
 
 ```javascript

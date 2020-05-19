@@ -40,3 +40,7 @@ array.bsearchAny(x, 3, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-array/bsearch-any.min
 [:vhs:]: https://asciinema.org/a/319330
 [:ledger:]: https://unpkg.com/@extra-array/bsearch-any/
+[bsearch]: https://github.com/nodef/extra-array/wiki/bsearch
+[bsearchRight]: https://github.com/nodef/extra-array/wiki/bsearchRight
+[bsearchAny]: https://github.com/nodef/extra-array/wiki/bsearchAny
+[bsearchClosest]: https://github.com/nodef/extra-array/wiki/bsearchClosest

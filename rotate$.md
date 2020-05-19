@@ -4,7 +4,7 @@ Rotates values in array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 ```javascript
 array.rotate$(x, [n]);
 // x: an array (updated)
-// n: rotate amount (-ve: left, +ve: right)
+// n: rotate amount (+ve: left, -ve: right)
 // --> x
 ```
 
