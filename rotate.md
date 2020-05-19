@@ -29,7 +29,7 @@ array.rotate(x, -1);
 [:running:]: https://npm.runkit.com/@extra-array/rotate
 [:package:]: https://www.npmjs.com/package/@extra-array/rotate
 [:moon:]: https://www.npmjs.com/package/@extra-array/rotate.min
-[:vhs:]: https://asciinema.org/a/319417
 [:ledger:]: https://unpkg.com/@extra-array/rotate/
 [rotate]: https://github.com/nodef/extra-array/wiki/rotate
 [rotate$]: https://github.com/nodef/extra-array/wiki/rotate$
+[:vhs:]: https://asciinema.org/a/332121

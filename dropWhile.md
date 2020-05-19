@@ -29,7 +29,7 @@ array.dropWhile(x, v => v < 4);
 [dropWhile]: https://github.com/nodef/extra-array/wiki/dropWhile
 [take]: https://github.com/nodef/extra-array/wiki/take
 [:running:]: https://npm.runkit.com/@extra-array/drop-while
-[:vhs:]: https://asciinema.org/a/331733
 [:package:]: https://www.npmjs.com/package/@extra-array/drop-while
 [:moon:]: https://www.npmjs.com/package/@extra-array/drop-while.min
 [:ledger:]: https://unpkg.com/@extra-array/drop-while/
+[:vhs:]: https://asciinema.org/a/332040

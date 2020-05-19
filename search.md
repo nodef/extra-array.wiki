@@ -35,8 +35,8 @@ array.search(x, 2, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/search
 [:package:]: https://www.npmjs.com/package/@extra-array/search
 [:moon:]: https://www.npmjs.com/package/@extra-array/search.min
-[:vhs:]: https://asciinema.org/a/319418
 [:ledger:]: https://unpkg.com/@extra-array/search/
 [search]: https://github.com/nodef/extra-array/wiki/search
 [searchRight]: https://github.com/nodef/extra-array/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-array/wiki/searchAll
+[:vhs:]: https://asciinema.org/a/332122

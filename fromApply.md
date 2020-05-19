@@ -26,7 +26,7 @@ array.fromApply(v => v*2, 2, 4);
 [fromRange]: https://github.com/nodef/extra-array/wiki/fromRange
 [fromApply]: https://github.com/nodef/extra-array/wiki/fromApply
 [:running:]: https://npm.runkit.com/@extra-array/from-apply
-[:vhs:]: https://asciinema.org/a/331735
 [:package:]: https://www.npmjs.com/package/@extra-array/from-apply
 [:moon:]: https://www.npmjs.com/package/@extra-array/from-apply.min
 [:ledger:]: https://unpkg.com/@extra-array/from-apply/
+[:vhs:]: https://asciinema.org/a/332055

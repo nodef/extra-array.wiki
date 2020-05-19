@@ -25,7 +25,6 @@ array.intersperse(x, 10);
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
 
 [:running:]: https://npm.runkit.com/@extra-array/intersperse
-[:vhs:]: https://asciinema.org/a/329093
 [:package:]: https://www.npmjs.com/package/@extra-array/intersperse
 [:moon:]: https://www.npmjs.com/package/@extra-array/intersperse.min
 [:ledger:]: https://unpkg.com/@extra-array/intersperse/
@@ -33,3 +32,4 @@ array.intersperse(x, 10);
 [intermix]: https://github.com/nodef/extra-array/wiki/intermix
 [interpolate]: https://github.com/nodef/extra-array/wiki/interpolate
 [intersperse]: https://github.com/nodef/extra-array/wiki/intersperse
+[:vhs:]: https://asciinema.org/a/332073

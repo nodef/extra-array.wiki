@@ -34,7 +34,7 @@ array.isEqual(x, [11, 12], null, v => v % 10);
 [:running:]: https://npm.runkit.com/@extra-array/is-equal
 [:package:]: https://www.npmjs.com/package/@extra-array/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-equal.min
-[:vhs:]: https://asciinema.org/a/319374
 [:ledger:]: https://unpkg.com/@extra-array/is-equal/
 [compare]: https://github.com/nodef/extra-array/wiki/compare
 [isEqual]: https://github.com/nodef/extra-array/wiki/isEqual
+[:vhs:]: https://asciinema.org/a/332078

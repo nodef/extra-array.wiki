@@ -38,7 +38,6 @@ array.difference(x, y, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/difference
 [:package:]: https://www.npmjs.com/package/@extra-array/difference
 [:moon:]: https://www.npmjs.com/package/@extra-array/difference.min
-[:vhs:]: https://asciinema.org/a/319347
 [:ledger:]: https://unpkg.com/@extra-array/difference/
 [union]: https://github.com/nodef/extra-array/wiki/union
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection
@@ -46,3 +45,4 @@ array.difference(x, y, null, v => Math.abs(v));
 [unique]: https://github.com/nodef/extra-array/wiki/unique
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/332038

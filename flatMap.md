@@ -28,9 +28,9 @@ array.flatMap(x, v => array.flat(v));
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)
 
 [:running:]: https://npm.runkit.com/@extra-array/flat-map
-[:vhs:]: https://asciinema.org/a/329091
 [:package:]: https://www.npmjs.com/package/@extra-array/flat-map
 [:moon:]: https://www.npmjs.com/package/@extra-array/flat-map.min
 [:ledger:]: https://unpkg.com/@extra-array/flat-map/
 [flat]: https://github.com/nodef/extra-array/wiki/flat
 [flatMap]: https://github.com/nodef/extra-array/wiki/flatMap
+[:vhs:]: https://asciinema.org/a/332052

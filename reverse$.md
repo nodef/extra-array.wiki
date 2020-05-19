@@ -27,4 +27,3 @@ x;
 [:running:]: https://npm.runkit.com/@extra-array/reverse
 [:package:]: https://www.npmjs.com/package/@extra-array/reverse
 [:moon:]: https://www.npmjs.com/package/@extra-array/reverse.min
-[:vhs:]: https://asciinema.org/a/319413

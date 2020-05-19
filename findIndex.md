@@ -29,8 +29,8 @@ array.findIndex(x, v => v % 2 == 1);
 [:running:]: https://npm.runkit.com/@extra-array/find-index
 [:package:]: https://www.npmjs.com/package/@extra-array/find-index
 [:moon:]: https://www.npmjs.com/package/@extra-array/find-index.min
-[:vhs:]: https://asciinema.org/a/319354
 [:ledger:]: https://unpkg.com/@extra-array/find-index/
 [findIndex]: https://github.com/nodef/extra-array/wiki/findIndex
 [findIndices]: https://github.com/nodef/extra-array/wiki/findIndices
 [find]: https://github.com/nodef/extra-array/wiki/find
+[:vhs:]: https://asciinema.org/a/332048

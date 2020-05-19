@@ -37,5 +37,5 @@ array.chunk(x, 4, 3);
 [:running:]: https://npm.runkit.com/@extra-array/chunk
 [:package:]: https://www.npmjs.com/package/@extra-array/chunk
 [:moon:]: https://www.npmjs.com/package/@extra-array/chunk.min
-[:vhs:]: https://asciinema.org/a/319333
 [:ledger:]: https://unpkg.com/@extra-array/chunk/
+[:vhs:]: https://asciinema.org/a/332025

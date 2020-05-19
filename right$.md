@@ -34,9 +34,9 @@ array.right$(x, 2);
 [:running:]: https://npm.runkit.com/@extra-array/right-update
 [:package:]: https://www.npmjs.com/package/@extra-array/right-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/right-update.min
-[:vhs:]: https://asciinema.org/a/319414
 [:ledger:]: https://unpkg.com/@extra-array/right-update/
 [right]: https://github.com/nodef/extra-array/wiki/right
 [right$]: https://github.com/nodef/extra-array/wiki/right$
 [left]: https://github.com/nodef/extra-array/wiki/left
 [middle]: https://github.com/nodef/extra-array/wiki/middle
+[:vhs:]: https://asciinema.org/a/332118

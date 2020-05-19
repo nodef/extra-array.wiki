@@ -36,7 +36,7 @@ array.splice$(x, 2, 2, 30, 40);
 [:running:]: https://npm.runkit.com/@extra-array/splice-update
 [:package:]: https://www.npmjs.com/package/@extra-array/splice-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/splice-update.min
-[:vhs:]: https://asciinema.org/a/319431
 [:ledger:]: https://unpkg.com/@extra-array/splice-update/
 [splice]: https://github.com/nodef/extra-array/wiki/splice
 [splice$]: https://github.com/nodef/extra-array/wiki/splice$
+[:vhs:]: https://asciinema.org/a/332135

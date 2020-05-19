@@ -25,8 +25,8 @@ array.infix(x, 1, 0.5);
 [:running:]: https://npm.runkit.com/@extra-array/infix
 [:package:]: https://www.npmjs.com/package/@extra-array/infix
 [:moon:]: https://www.npmjs.com/package/@extra-array/infix.min
-[:vhs:]: https://asciinema.org/a/319366
 [infix]: https://github.com/nodef/extra-array/wiki/infix
 [infixes]: https://github.com/nodef/extra-array/wiki/infixes
 [isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
 [:ledger:]: https://unpkg.com/@extra-array/infix/
+[:vhs:]: https://asciinema.org/a/332066

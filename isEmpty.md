@@ -29,7 +29,7 @@ array.isEmpty(x);
 [size]: https://github.com/nodef/extra-array/wiki/size
 [isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty
 [:running:]: https://npm.runkit.com/@extra-array/is-empty
-[:vhs:]: https://asciinema.org/a/331743
 [:package:]: https://www.npmjs.com/package/@extra-array/is-empty
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-empty.min
 [:ledger:]: https://unpkg.com/@extra-array/is-empty/
+[:vhs:]: https://asciinema.org/a/332077

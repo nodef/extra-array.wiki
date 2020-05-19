@@ -29,8 +29,8 @@ const array = require('extra-array');
 [:running:]: https://npm.runkit.com/@extra-array/subsequences
 [:package:]: https://www.npmjs.com/package/@extra-array/subsequences
 [:moon:]: https://www.npmjs.com/package/@extra-array/subsequences.min
-[:vhs:]: https://asciinema.org/a/319435
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
 [:ledger:]: https://unpkg.com/@extra-array/subsequences/
+[:vhs:]: https://asciinema.org/a/332139

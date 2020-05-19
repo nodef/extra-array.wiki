@@ -29,7 +29,7 @@ array.slice(x, -3, -1);
 [:running:]: https://npm.runkit.com/@extra-array/slice
 [:package:]: https://www.npmjs.com/package/@extra-array/slice
 [:moon:]: https://www.npmjs.com/package/@extra-array/slice.min
-[:vhs:]: https://asciinema.org/a/319426
 [:ledger:]: https://unpkg.com/@extra-array/slice/
 [slice]: https://github.com/nodef/extra-array/wiki/slice
 [slice$]: https://github.com/nodef/extra-array/wiki/slice$
+[:vhs:]: https://asciinema.org/a/332131

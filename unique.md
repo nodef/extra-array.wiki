@@ -34,7 +34,6 @@ array.unique(x, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/unique
 [:package:]: https://www.npmjs.com/package/@extra-array/unique
 [:moon:]: https://www.npmjs.com/package/@extra-array/unique.min
-[:vhs:]: https://asciinema.org/a/319445
 [:ledger:]: https://unpkg.com/@extra-array/unique/
 [union]: https://github.com/nodef/extra-array/wiki/union
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection
@@ -42,3 +41,4 @@ array.unique(x, null, v => Math.abs(v));
 [unique]: https://github.com/nodef/extra-array/wiki/unique
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/332149

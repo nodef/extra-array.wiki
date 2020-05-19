@@ -24,8 +24,8 @@ const array = require('extra-array');
 [:running:]: https://npm.runkit.com/@extra-array/suffixes
 [:package:]: https://www.npmjs.com/package/@extra-array/suffixes
 [:moon:]: https://www.npmjs.com/package/@extra-array/suffixes.min
-[:vhs:]: https://asciinema.org/a/319437
 [suffix]: https://github.com/nodef/extra-array/wiki/suffix
 [suffixes]: https://github.com/nodef/extra-array/wiki/suffixes
 [isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
 [:ledger:]: https://unpkg.com/@extra-array/suffixes/
+[:vhs:]: https://asciinema.org/a/332141

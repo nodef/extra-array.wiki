@@ -28,7 +28,7 @@ array.count(x, v => v % 2 === 0);
 [:running:]: https://npm.runkit.com/@extra-array/count
 [:package:]: https://www.npmjs.com/package/@extra-array/count
 [:moon:]: https://www.npmjs.com/package/@extra-array/count.min
-[:vhs:]: https://asciinema.org/a/319341
 [:ledger:]: https://unpkg.com/@extra-array/count/
 [count]: https://github.com/nodef/extra-array/wiki/count
 [countAs]: https://github.com/nodef/extra-array/wiki/countAs
+[:vhs:]: https://asciinema.org/a/332033

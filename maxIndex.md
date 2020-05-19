@@ -32,7 +32,7 @@ array.maxIndex(x, null, v => Math.abs(v));
 [min]: https://github.com/nodef/extra-array/wiki/min
 [range]: https://github.com/nodef/extra-array/wiki/range
 [:running:]: https://npm.runkit.com/@extra-array/max-index
-[:vhs:]: https://asciinema.org/a/331746
 [:package:]: https://www.npmjs.com/package/@extra-array/max-index
 [:moon:]: https://www.npmjs.com/package/@extra-array/max-index.min
 [:ledger:]: https://unpkg.com/@extra-array/max-index/
+[:vhs:]: https://asciinema.org/a/332096

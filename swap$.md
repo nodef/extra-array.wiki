@@ -35,7 +35,7 @@ array.swap$(x, 0, 3);
 [:running:]: https://npm.runkit.com/@extra-array/swap-update
 [:package:]: https://www.npmjs.com/package/@extra-array/swap-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/swap-update.min
-[:vhs:]: https://asciinema.org/a/319438
 [:ledger:]: https://unpkg.com/@extra-array/swap-update/
 [swap]: https://github.com/nodef/extra-array/wiki/swap
 [swap$]: https://github.com/nodef/extra-array/wiki/swap$
+[:vhs:]: https://asciinema.org/a/332142

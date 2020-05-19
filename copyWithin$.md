@@ -37,8 +37,8 @@ array.copyWithin$(x, 3, 1, 2);
 [:running:]: https://npm.runkit.com/@extra-array/copy-within-update
 [:package:]: https://www.npmjs.com/package/@extra-array/copy-within-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/copy-within-update.min
-[:vhs:]: https://asciinema.org/a/319339
 [:ledger:]: https://unpkg.com/@extra-array/copy-within-update/
 [copyWithin]: https://github.com/nodef/extra-array/wiki/copyWithin
 [copyWithin$]: https://github.com/nodef/extra-array/wiki/copyWithin$
 [copy]: https://github.com/nodef/extra-array/wiki/copy
+[:vhs:]: https://asciinema.org/a/332031

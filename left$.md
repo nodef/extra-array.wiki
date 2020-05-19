@@ -34,9 +34,9 @@ array.left$(x, 2);
 [:running:]: https://npm.runkit.com/@extra-array/left-update
 [:package:]: https://www.npmjs.com/package/@extra-array/left-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/left-update.min
-[:vhs:]: https://asciinema.org/a/319388
 [:ledger:]: https://unpkg.com/@extra-array/left-update/
 [left]: https://github.com/nodef/extra-array/wiki/left
 [left$]: https://github.com/nodef/extra-array/wiki/left$
 [middle]: https://github.com/nodef/extra-array/wiki/middle
 [right]: https://github.com/nodef/extra-array/wiki/right
+[:vhs:]: https://asciinema.org/a/332090

@@ -38,9 +38,9 @@ array.bsearchClosest(x, 3, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/bsearch-closest
 [:package:]: https://www.npmjs.com/package/@extra-array/bsearch-closest
 [:moon:]: https://www.npmjs.com/package/@extra-array/bsearch-closest.min
-[:vhs:]: https://asciinema.org/a/319331
 [:ledger:]: https://unpkg.com/@extra-array/bsearch-closest/
 [bsearch]: https://github.com/nodef/extra-array/wiki/bsearch
 [bsearchRight]: https://github.com/nodef/extra-array/wiki/bsearchRight
 [bsearchAny]: https://github.com/nodef/extra-array/wiki/bsearchAny
 [bsearchClosest]: https://github.com/nodef/extra-array/wiki/bsearchClosest
+[:vhs:]: https://asciinema.org/a/332022

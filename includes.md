@@ -23,7 +23,6 @@ array.includes(x, -3);
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 
 [:running:]: https://npm.runkit.com/@extra-array/includes
-[:vhs:]: https://asciinema.org/a/331739
 [:package:]: https://www.npmjs.com/package/@extra-array/includes
 [:moon:]: https://www.npmjs.com/package/@extra-array/includes.min
 [:ledger:]: https://unpkg.com/@extra-array/includes/
@@ -31,3 +30,4 @@ array.includes(x, -3);
 [indexOf]: https://github.com/nodef/extra-array/wiki/indexOf
 [isValue]: https://github.com/nodef/extra-array/wiki/isValue
 [includes]: https://github.com/nodef/extra-array/wiki/includes
+[:vhs:]: https://asciinema.org/a/332062

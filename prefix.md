@@ -25,8 +25,8 @@ array.prefix(x, -1, 0.5);
 [:running:]: https://npm.runkit.com/@extra-array/prefix
 [:package:]: https://www.npmjs.com/package/@extra-array/prefix
 [:moon:]: https://www.npmjs.com/package/@extra-array/prefix.min
-[:vhs:]: https://asciinema.org/a/319406
 [prefix]: https://github.com/nodef/extra-array/wiki/prefix
 [prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
 [isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
 [:ledger:]: https://unpkg.com/@extra-array/prefix/
+[:vhs:]: https://asciinema.org/a/332109

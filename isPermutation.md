@@ -34,8 +34,8 @@ array.isPermutation(x, [3, -1, -2, 4], null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/is-permutation
 [:package:]: https://www.npmjs.com/package/@extra-array/is-permutation
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-permutation.min
-[:vhs:]: https://asciinema.org/a/319377
 [permutation]: https://github.com/nodef/extra-array/wiki/permutation
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
 [:ledger:]: https://unpkg.com/@extra-array/is-permutation/
+[:vhs:]: https://asciinema.org/a/332080

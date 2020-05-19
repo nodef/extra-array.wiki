@@ -27,10 +27,10 @@ array.shift(x);
 [:running:]: https://npm.runkit.com/@extra-array/shift
 [:package:]: https://www.npmjs.com/package/@extra-array/shift
 [:moon:]: https://www.npmjs.com/package/@extra-array/shift.min
-[:vhs:]: https://asciinema.org/a/319424
 [:ledger:]: https://unpkg.com/@extra-array/shift/
 [shift]: https://github.com/nodef/extra-array/wiki/shift
 [shift$]: https://github.com/nodef/extra-array/wiki/shift$
 [push]: https://github.com/nodef/extra-array/wiki/push
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
+[:vhs:]: https://asciinema.org/a/332128

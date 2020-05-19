@@ -26,8 +26,8 @@ array.get(x, 3);
 [:running:]: https://npm.runkit.com/@extra-array/get
 [:package:]: https://www.npmjs.com/package/@extra-array/get
 [:moon:]: https://www.npmjs.com/package/@extra-array/get.min
-[:vhs:]: https://asciinema.org/a/319358
 [:ledger:]: https://unpkg.com/@extra-array/get/
 [get]: https://github.com/nodef/extra-array/wiki/get
 [getAll]: https://github.com/nodef/extra-array/wiki/getAll
 [set]: https://github.com/nodef/extra-array/wiki/set
+[:vhs:]: https://asciinema.org/a/332058

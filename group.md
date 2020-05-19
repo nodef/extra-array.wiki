@@ -31,7 +31,7 @@ array.group(x, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/group
 [:package:]: https://www.npmjs.com/package/@extra-array/group
 [:moon:]: https://www.npmjs.com/package/@extra-array/group.min
-[:vhs:]: https://asciinema.org/a/319361
 [:ledger:]: https://unpkg.com/@extra-array/group/
 [group]: https://github.com/nodef/extra-array/wiki/group
 [partition]: https://github.com/nodef/extra-array/wiki/partition
+[:vhs:]: https://asciinema.org/a/332060

@@ -32,5 +32,5 @@ array.isUnique(x, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/is-unique
 [:package:]: https://www.npmjs.com/package/@extra-array/is-unique
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-unique.min
-[:vhs:]: https://asciinema.org/a/319385
 [:ledger:]: https://unpkg.com/@extra-array/is-unique/
+[:vhs:]: https://asciinema.org/a/332084

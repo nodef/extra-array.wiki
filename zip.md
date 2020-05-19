@@ -44,5 +44,5 @@ array.zip([x, y], null, array.head, 0);
 [:running:]: https://npm.runkit.com/@extra-array/zip
 [:package:]: https://www.npmjs.com/package/@extra-array/zip
 [:moon:]: https://www.npmjs.com/package/@extra-array/zip.min
-[:vhs:]: https://asciinema.org/a/319471
 [:ledger:]: https://unpkg.com/@extra-array/zip/
+[:vhs:]: https://asciinema.org/a/332154

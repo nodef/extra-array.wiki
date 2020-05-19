@@ -24,7 +24,7 @@ array.forEach(x, v => console.log(v));
 - [array_walk: PHP](https://www.php.net/manual/en/function.array-walk.php)
 
 [:running:]: https://npm.runkit.com/@extra-array/for-each
-[:vhs:]: https://asciinema.org/a/329092
 [:package:]: https://www.npmjs.com/package/@extra-array/for-each
 [:moon:]: https://www.npmjs.com/package/@extra-array/for-each.min
 [:ledger:]: https://unpkg.com/@extra-array/for-each/
+[:vhs:]: https://asciinema.org/a/332053

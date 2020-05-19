@@ -31,7 +31,6 @@ array.accumulate$(x, (acc, v) => acc+v, 100);
 - [itertools.accumulate: Python](https://docs.python.org/3/library/itertools.html#itertools.accumulate)
 
 [:running:]: https://npm.runkit.com/@extra-array/accumulate
-[:vhs:]: https://asciinema.org/a/331729
 [:package:]: https://www.npmjs.com/package/@extra-array/accumulate
 [:moon:]: https://www.npmjs.com/package/@extra-array/accumulate.min
 [:ledger:]: https://unpkg.com/@extra-array/accumulate/
@@ -44,3 +43,4 @@ array.accumulate$(x, (acc, v) => acc+v, 100);
 [:package:]: https://www.npmjs.com/package/@extra-array/accumulate-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/accumulate-update.min
 [:ledger:]: https://unpkg.com/@extra-array/accumulate-update/
+[:vhs:]: https://asciinema.org/a/332018

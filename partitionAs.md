@@ -29,7 +29,6 @@ array.partitionAs(x, v => v % 3);
 [:running:]: https://npm.runkit.com/@extra-array/partition-on
 [:package:]: https://www.npmjs.com/package/@extra-array/partition-on
 [:moon:]: https://www.npmjs.com/package/@extra-array/partition-on.min
-[:vhs:]: https://asciinema.org/a/319400
 [:running:]: https://npm.runkit.com/@extra-array/partition-as
 [:package:]: https://www.npmjs.com/package/@extra-array/partition-as
 [:moon:]: https://www.npmjs.com/package/@extra-array/partition-as.min
@@ -37,3 +36,4 @@ array.partitionAs(x, v => v % 3);
 [partition]: https://github.com/nodef/extra-array/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-array/wiki/partitionAs
 [group]: https://github.com/nodef/extra-array/wiki/group
+[:vhs:]: https://asciinema.org/a/332103

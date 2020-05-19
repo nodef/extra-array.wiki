@@ -27,8 +27,8 @@ array.cutRight(x, [0, 4]);
 [:running:]: https://npm.runkit.com/@extra-array/cut-right
 [:package:]: https://www.npmjs.com/package/@extra-array/cut-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/cut-right.min
-[:vhs:]: https://asciinema.org/a/319344
 [:ledger:]: https://unpkg.com/@extra-array/cut-right/
 [cut]: https://github.com/nodef/extra-array/wiki/cut
 [cutRight]: https://github.com/nodef/extra-array/wiki/cutRight
 [split]: https://github.com/nodef/extra-array/wiki/split
+[:vhs:]: https://asciinema.org/a/332036

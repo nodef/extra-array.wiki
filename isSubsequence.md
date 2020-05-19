@@ -34,8 +34,8 @@ array.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/is-subsequence
 [:package:]: https://www.npmjs.com/package/@extra-array/is-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-subsequence.min
-[:vhs:]: https://asciinema.org/a/319381
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
 [:ledger:]: https://unpkg.com/@extra-array/is-subsequence/
+[:vhs:]: https://asciinema.org/a/332082

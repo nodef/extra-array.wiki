@@ -28,10 +28,10 @@ array.isValue(x, 3, null, v => Math.abs(v));
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 
 [:running:]: https://npm.runkit.com/@extra-array/is-value
-[:vhs:]: https://asciinema.org/a/320030
 [:package:]: https://www.npmjs.com/package/@extra-array/is-value
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-value.min
 [value]: https://github.com/nodef/extra-array/wiki/value
 [values]: https://github.com/nodef/extra-array/wiki/values
 [isValue]: https://github.com/nodef/extra-array/wiki/isValue
 [:ledger:]: https://unpkg.com/@extra-array/is-value/
+[:vhs:]: https://asciinema.org/a/332085

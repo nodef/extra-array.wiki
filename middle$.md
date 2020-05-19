@@ -34,9 +34,9 @@ array.middle$(x, 1, 2);
 [:running:]: https://npm.runkit.com/@extra-array/middle-update
 [:package:]: https://www.npmjs.com/package/@extra-array/middle-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/middle-update.min
-[:vhs:]: https://asciinema.org/a/319395
 [:ledger:]: https://unpkg.com/@extra-array/middle-update/
 [middle]: https://github.com/nodef/extra-array/wiki/middle
 [middle$]: https://github.com/nodef/extra-array/wiki/middle$
 [left]: https://github.com/nodef/extra-array/wiki/left
 [right]: https://github.com/nodef/extra-array/wiki/right
+[:vhs:]: https://asciinema.org/a/332098

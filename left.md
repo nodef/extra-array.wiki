@@ -29,9 +29,9 @@ array.left(x, 2);
 [:running:]: https://npm.runkit.com/@extra-array/left
 [:package:]: https://www.npmjs.com/package/@extra-array/left
 [:moon:]: https://www.npmjs.com/package/@extra-array/left.min
-[:vhs:]: https://asciinema.org/a/319389
 [:ledger:]: https://unpkg.com/@extra-array/left/
 [left]: https://github.com/nodef/extra-array/wiki/left
 [left$]: https://github.com/nodef/extra-array/wiki/left$
 [middle]: https://github.com/nodef/extra-array/wiki/middle
 [right]: https://github.com/nodef/extra-array/wiki/right
+[:vhs:]: https://asciinema.org/a/332091

@@ -32,8 +32,8 @@ array.subsequence(x, 2, 0.3);
 [:running:]: https://npm.runkit.com/@extra-array/subsequence
 [:package:]: https://www.npmjs.com/package/@extra-array/subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-array/subsequence.min
-[:vhs:]: https://asciinema.org/a/319434
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
 [:ledger:]: https://unpkg.com/@extra-array/subsequence/
+[:vhs:]: https://asciinema.org/a/332138

@@ -25,9 +25,9 @@ array.some(x, v => v < 0);
 - [any: Python](https://docs.python.org/3/library/functions.html#any)
 
 [:running:]: https://npm.runkit.com/@extra-array/some
-[:vhs:]: https://asciinema.org/a/329095
 [:package:]: https://www.npmjs.com/package/@extra-array/some
 [:moon:]: https://www.npmjs.com/package/@extra-array/some.min
 [:ledger:]: https://unpkg.com/@extra-array/some/
 [some]: https://github.com/nodef/extra-array/wiki/some
 [every]: https://github.com/nodef/extra-array/wiki/every
+[:vhs:]: https://asciinema.org/a/332132

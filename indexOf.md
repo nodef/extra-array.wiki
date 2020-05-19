@@ -27,7 +27,6 @@ array.indexOf(x, 2, 2);
 - [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
 
 [:running:]: https://npm.runkit.com/@extra-array/index-of
-[:vhs:]: https://asciinema.org/a/331740
 [:package:]: https://www.npmjs.com/package/@extra-array/index-of
 [:moon:]: https://www.npmjs.com/package/@extra-array/index-of.min
 [:ledger:]: https://unpkg.com/@extra-array/index-of/
@@ -36,3 +35,4 @@ array.indexOf(x, 2, 2);
 [search]: https://github.com/nodef/extra-array/wiki/search
 [isValue]: https://github.com/nodef/extra-array/wiki/isValue
 [includes]: https://github.com/nodef/extra-array/wiki/includes
+[:vhs:]: https://asciinema.org/a/332064

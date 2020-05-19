@@ -29,10 +29,10 @@ array.pop$(x);
 [:running:]: https://npm.runkit.com/@extra-array/pop-update
 [:package:]: https://www.npmjs.com/package/@extra-array/pop-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/pop-update.min
-[:vhs:]: https://asciinema.org/a/319404
 [:ledger:]: https://unpkg.com/@extra-array/pop-update/
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [pop$]: https://github.com/nodef/extra-array/wiki/pop$
 [push]: https://github.com/nodef/extra-array/wiki/push
 [shift]: https://github.com/nodef/extra-array/wiki/shift
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
+[:vhs:]: https://asciinema.org/a/332107

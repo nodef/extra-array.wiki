@@ -26,7 +26,6 @@ array.reduceRight(x, (acc, v) => acc+v, 100);
 - [Array.prototype.reduce: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
 - [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
 
-[:vhs:]: https://asciinema.org/a/331205
 [:running:]: https://npm.runkit.com/@extra-array/reduce-right
 [:package:]: https://www.npmjs.com/package/@extra-array/reduce-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/reduce-right.min
@@ -36,3 +35,4 @@ array.reduceRight(x, (acc, v) => acc+v, 100);
 [map]: https://github.com/nodef/extra-array/wiki/map
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
+[:vhs:]: https://asciinema.org/a/332115

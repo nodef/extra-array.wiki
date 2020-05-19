@@ -29,10 +29,10 @@ array.filter(x, v => v % 2 === 0);
 [:running:]: https://npm.runkit.com/@extra-array/filter
 [:package:]: https://www.npmjs.com/package/@extra-array/filter
 [:moon:]: https://www.npmjs.com/package/@extra-array/filter.min
-[:vhs:]: https://asciinema.org/a/319352
 [:ledger:]: https://unpkg.com/@extra-array/filter/
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [filter$]: https://github.com/nodef/extra-array/wiki/filter$
 [map]: https://github.com/nodef/extra-array/wiki/map
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
+[:vhs:]: https://asciinema.org/a/332046

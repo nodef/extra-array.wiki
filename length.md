@@ -33,6 +33,6 @@ array.length(x, 1, 3);
 [:running:]: https://npm.runkit.com/@extra-array/length
 [:package:]: https://www.npmjs.com/package/@extra-array/length
 [:moon:]: https://www.npmjs.com/package/@extra-array/length.min
-[:vhs:]: https://asciinema.org/a/319390
 [:ledger:]: https://unpkg.com/@extra-array/length/
 [isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty
+[:vhs:]: https://asciinema.org/a/332092

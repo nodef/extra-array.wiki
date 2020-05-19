@@ -36,7 +36,7 @@ array.fill$(x, 2, 1, 3);
 [:running:]: https://npm.runkit.com/@extra-array/fill-update
 [:package:]: https://www.npmjs.com/package/@extra-array/fill-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/fill-update.min
-[:vhs:]: https://asciinema.org/a/319349
 [:ledger:]: https://unpkg.com/@extra-array/fill-update/
 [fill]: https://github.com/nodef/extra-array/wiki/fill
 [fill$]: https://github.com/nodef/extra-array/wiki/fill$
+[:vhs:]: https://asciinema.org/a/332043

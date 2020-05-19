@@ -26,10 +26,10 @@ array.map(x, v => v * 2);
 [:running:]: https://npm.runkit.com/@extra-array/map
 [:package:]: https://www.npmjs.com/package/@extra-array/map
 [:moon:]: https://www.npmjs.com/package/@extra-array/map.min
-[:vhs:]: https://asciinema.org/a/319392
 [:ledger:]: https://unpkg.com/@extra-array/map/
 [map]: https://github.com/nodef/extra-array/wiki/map
 [map$]: https://github.com/nodef/extra-array/wiki/map$
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
+[:vhs:]: https://asciinema.org/a/332094

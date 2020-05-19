@@ -28,7 +28,7 @@ array.drop(x, 3);
 [dropWhile]: https://github.com/nodef/extra-array/wiki/dropWhile
 [take]: https://github.com/nodef/extra-array/wiki/take
 [:running:]: https://npm.runkit.com/@extra-array/drop
-[:vhs:]: https://asciinema.org/a/331732
 [:package:]: https://www.npmjs.com/package/@extra-array/drop
 [:moon:]: https://www.npmjs.com/package/@extra-array/drop.min
 [:ledger:]: https://unpkg.com/@extra-array/drop/
+[:vhs:]: https://asciinema.org/a/332039

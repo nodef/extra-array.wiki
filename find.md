@@ -28,8 +28,8 @@ array.find(x, v => v % 2 == 1);
 [:running:]: https://npm.runkit.com/@extra-array/find
 [:package:]: https://www.npmjs.com/package/@extra-array/find
 [:moon:]: https://www.npmjs.com/package/@extra-array/find.min
-[:vhs:]: https://asciinema.org/a/319353
 [:ledger:]: https://unpkg.com/@extra-array/find/
 [find]: https://github.com/nodef/extra-array/wiki/find
 [findRight]: https://github.com/nodef/extra-array/wiki/findRight
 [findIndex]: https://github.com/nodef/extra-array/wiki/findIndex
+[:vhs:]: https://asciinema.org/a/332047

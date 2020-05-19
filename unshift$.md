@@ -34,10 +34,10 @@ array.unshift$(x, 1, 2);
 [:running:]: https://npm.runkit.com/@extra-array/unshift-update
 [:package:]: https://www.npmjs.com/package/@extra-array/unshift-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/unshift-update.min
-[:vhs:]: https://asciinema.org/a/319447
 [:ledger:]: https://unpkg.com/@extra-array/unshift-update/
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
 [unshift$]: https://github.com/nodef/extra-array/wiki/unshift$
 [push]: https://github.com/nodef/extra-array/wiki/push
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [shift]: https://github.com/nodef/extra-array/wiki/shift
+[:vhs:]: https://asciinema.org/a/332150

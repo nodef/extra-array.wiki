@@ -28,9 +28,9 @@ array.interleave([x, y]);
 [:running:]: https://npm.runkit.com/@extra-array/interleave
 [:package:]: https://www.npmjs.com/package/@extra-array/interleave
 [:moon:]: https://www.npmjs.com/package/@extra-array/interleave.min
-[:vhs:]: https://asciinema.org/a/319369
 [:ledger:]: https://unpkg.com/@extra-array/interleave/
 [interleave]: https://github.com/nodef/extra-array/wiki/interleave
 [intermix]: https://github.com/nodef/extra-array/wiki/intermix
 [interpolate]: https://github.com/nodef/extra-array/wiki/interpolate
 [intersperse]: https://github.com/nodef/extra-array/wiki/intersperse
+[:vhs:]: https://asciinema.org/a/332069

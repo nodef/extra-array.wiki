@@ -29,9 +29,9 @@ array.middle(x, 1, 2);
 [:running:]: https://npm.runkit.com/@extra-array/middle
 [:package:]: https://www.npmjs.com/package/@extra-array/middle
 [:moon:]: https://www.npmjs.com/package/@extra-array/middle.min
-[:vhs:]: https://asciinema.org/a/319396
 [:ledger:]: https://unpkg.com/@extra-array/middle/
 [middle]: https://github.com/nodef/extra-array/wiki/middle
 [middle$]: https://github.com/nodef/extra-array/wiki/middle$
 [left]: https://github.com/nodef/extra-array/wiki/left
 [right]: https://github.com/nodef/extra-array/wiki/right
+[:vhs:]: https://asciinema.org/a/332099

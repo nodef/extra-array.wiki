@@ -30,8 +30,8 @@ array.range(x, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/range
 [:package:]: https://www.npmjs.com/package/@extra-array/range
 [:moon:]: https://www.npmjs.com/package/@extra-array/range.min
-[:vhs:]: https://asciinema.org/a/319410
 [:ledger:]: https://unpkg.com/@extra-array/range/
 [min]: https://github.com/nodef/extra-array/wiki/min
 [max]: https://github.com/nodef/extra-array/wiki/max
 [range]: https://github.com/nodef/extra-array/wiki/range
+[:vhs:]: https://asciinema.org/a/332113

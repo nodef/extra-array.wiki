@@ -31,7 +31,7 @@ array.concat$(x, y, y);
 [:running:]: https://npm.runkit.com/@extra-array/concat-update
 [:package:]: https://www.npmjs.com/package/@extra-array/concat-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/concat-update.min
-[:vhs:]: https://asciinema.org/a/319335
 [:ledger:]: https://unpkg.com/@extra-array/concat-update/
 [concat]: https://github.com/nodef/extra-array/wiki/concat
 [concat$]: https://github.com/nodef/extra-array/wiki/concat$
+[:vhs:]: https://asciinema.org/a/332027

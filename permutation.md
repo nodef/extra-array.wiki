@@ -33,9 +33,9 @@ array.permutation(x, 3, 0.3);
 [:running:]: https://npm.runkit.com/@extra-array/permutation
 [:package:]: https://www.npmjs.com/package/@extra-array/permutation
 [:moon:]: https://www.npmjs.com/package/@extra-array/permutation.min
-[:vhs:]: https://asciinema.org/a/319402
 [:ledger:]: https://unpkg.com/@extra-array/permutation/
 [permutation]: https://github.com/nodef/extra-array/wiki/permutation
 [permutation$]: https://github.com/nodef/extra-array/wiki/permutation$
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
+[:vhs:]: https://asciinema.org/a/332105

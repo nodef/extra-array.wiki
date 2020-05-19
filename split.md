@@ -30,7 +30,7 @@ array.split(x, v => v % 2 === 0);
 [:running:]: https://npm.runkit.com/@extra-array/split
 [:package:]: https://www.npmjs.com/package/@extra-array/split
 [:moon:]: https://www.npmjs.com/package/@extra-array/split.min
-[:vhs:]: https://asciinema.org/a/319433
 [:ledger:]: https://unpkg.com/@extra-array/split/
 [cut]: https://github.com/nodef/extra-array/wiki/cut
 [split]: https://github.com/nodef/extra-array/wiki/split
+[:vhs:]: https://asciinema.org/a/332137

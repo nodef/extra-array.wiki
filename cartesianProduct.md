@@ -41,7 +41,7 @@ array.cartesianProduct([x, y], ([a, b]) => a + b);
 [cartesianProduct]: https://github.com/nodef/extra-array/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-array/wiki/zip
 [:running:]: https://npm.runkit.com/@extra-array/cartesian-product
-[:vhs:]: https://asciinema.org/a/331730
 [:package:]: https://www.npmjs.com/package/@extra-array/cartesian-product
 [:moon:]: https://www.npmjs.com/package/@extra-array/cartesian-product.min
 [:ledger:]: https://unpkg.com/@extra-array/cartesian-product/
+[:vhs:]: https://asciinema.org/a/332024

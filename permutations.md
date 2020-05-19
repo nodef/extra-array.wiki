@@ -31,8 +31,8 @@ const array = require('extra-array');
 [:running:]: https://npm.runkit.com/@extra-array/permutations
 [:package:]: https://www.npmjs.com/package/@extra-array/permutations
 [:moon:]: https://www.npmjs.com/package/@extra-array/permutations.min
-[:vhs:]: https://asciinema.org/a/319403
 [permutation]: https://github.com/nodef/extra-array/wiki/permutation
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
 [:ledger:]: https://unpkg.com/@extra-array/permutations/
+[:vhs:]: https://asciinema.org/a/332106

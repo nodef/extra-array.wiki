@@ -34,7 +34,6 @@ array.intersection(x, y, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/intersection
 [:package:]: https://www.npmjs.com/package/@extra-array/intersection
 [:moon:]: https://www.npmjs.com/package/@extra-array/intersection.min
-[:vhs:]: https://asciinema.org/a/319370
 [:ledger:]: https://unpkg.com/@extra-array/intersection/
 [union]: https://github.com/nodef/extra-array/wiki/union
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection
@@ -42,3 +41,4 @@ array.intersection(x, y, null, v => Math.abs(v));
 [unique]: https://github.com/nodef/extra-array/wiki/unique
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/332072

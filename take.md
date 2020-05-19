@@ -28,7 +28,7 @@ array.take(x, 3);
 [takeWhile]: https://github.com/nodef/extra-array/wiki/takeWhile
 [drop]: https://github.com/nodef/extra-array/wiki/drop
 [:running:]: https://npm.runkit.com/@extra-array/take
-[:vhs:]: https://asciinema.org/a/331749
 [:package:]: https://www.npmjs.com/package/@extra-array/take
 [:moon:]: https://www.npmjs.com/package/@extra-array/take.min
 [:ledger:]: https://unpkg.com/@extra-array/take/
+[:vhs:]: https://asciinema.org/a/332145

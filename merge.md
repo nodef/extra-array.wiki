@@ -42,9 +42,9 @@ array.merge([x, y], null, v => Math.abs(v));
 - [merge-k-sorted-arrays: @jedwards1211](https://www.npmjs.com/package/merge-k-sorted-arrays)
 
 [:running:]: https://npm.runkit.com/@extra-array/merge
-[:vhs:]: https://asciinema.org/a/331747
 [:package:]: https://www.npmjs.com/package/@extra-array/merge
 [:moon:]: https://www.npmjs.com/package/@extra-array/merge.min
 [:ledger:]: https://unpkg.com/@extra-array/merge/
 [sort]: https://github.com/nodef/extra-array/wiki/sort
 [merge]: https://github.com/nodef/extra-array/wiki/merge
+[:vhs:]: https://asciinema.org/a/332097

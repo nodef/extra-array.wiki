@@ -28,9 +28,9 @@ array.countAs(x, v => v % 2);
 - [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
 
 [:running:]: https://npm.runkit.com/@extra-array/count-as
-[:vhs:]: https://asciinema.org/a/331731
 [:package:]: https://www.npmjs.com/package/@extra-array/count-as
 [:moon:]: https://www.npmjs.com/package/@extra-array/count-as.min
 [:ledger:]: https://unpkg.com/@extra-array/count-as/
 [count]: https://github.com/nodef/extra-array/wiki/count
 [countAs]: https://github.com/nodef/extra-array/wiki/countAs
+[:vhs:]: https://asciinema.org/a/332034

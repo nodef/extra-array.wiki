@@ -27,5 +27,5 @@ array.init([1]);
 [:running:]: https://npm.runkit.com/@extra-array/init
 [:package:]: https://www.npmjs.com/package/@extra-array/init
 [:moon:]: https://www.npmjs.com/package/@extra-array/init.min
-[:vhs:]: https://asciinema.org/a/319368
 [:ledger:]: https://unpkg.com/@extra-array/init/
+[:vhs:]: https://asciinema.org/a/332068

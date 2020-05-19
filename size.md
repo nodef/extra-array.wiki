@@ -33,9 +33,9 @@ array.size(x, 1, 3);
 [:running:]: https://npm.runkit.com/@extra-array/size
 [:package:]: https://www.npmjs.com/package/@extra-array/size
 [:moon:]: https://www.npmjs.com/package/@extra-array/size.min
-[:vhs:]: https://asciinema.org/a/319896
 [:ledger:]: https://unpkg.com/@extra-array/size/
 [index]: https://github.com/nodef/extra-array/wiki/index
 [indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
 [size]: https://github.com/nodef/extra-array/wiki/size
 [isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty
+[:vhs:]: https://asciinema.org/a/332129

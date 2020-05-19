@@ -24,5 +24,5 @@ var x = ['A', 'B', 'C'];
 [:running:]: https://npm.runkit.com/@extra-array/entries
 [:package:]: https://www.npmjs.com/package/@extra-array/entries
 [:moon:]: https://www.npmjs.com/package/@extra-array/entries.min
-[:vhs:]: https://asciinema.org/a/320033
 [:ledger:]: https://unpkg.com/@extra-array/entries/
+[:vhs:]: https://asciinema.org/a/332041

@@ -34,8 +34,8 @@ array.isInfix(x, [-2, -3], null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/is-infix
 [:package:]: https://www.npmjs.com/package/@extra-array/is-infix
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-infix.min
-[:vhs:]: https://asciinema.org/a/319375
 [infix]: https://github.com/nodef/extra-array/wiki/infix
 [infixes]: https://github.com/nodef/extra-array/wiki/infixes
 [isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
 [:ledger:]: https://unpkg.com/@extra-array/is-infix/
+[:vhs:]: https://asciinema.org/a/332079

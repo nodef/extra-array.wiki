@@ -30,7 +30,7 @@ array.cycle(x, 1, 6);
 [:running:]: https://npm.runkit.com/@extra-array/cycle
 [:package:]: https://www.npmjs.com/package/@extra-array/cycle
 [:moon:]: https://www.npmjs.com/package/@extra-array/cycle.min
-[:vhs:]: https://asciinema.org/a/319345
 [:ledger:]: https://unpkg.com/@extra-array/cycle/
 [repeat]: https://github.com/nodef/extra-array/wiki/repeat
 [cycle]: https://github.com/nodef/extra-array/wiki/cycle
+[:vhs:]: https://asciinema.org/a/332037

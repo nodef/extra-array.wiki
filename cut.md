@@ -27,8 +27,8 @@ array.cut(x, [0, 4]);
 [:running:]: https://npm.runkit.com/@extra-array/cut
 [:package:]: https://www.npmjs.com/package/@extra-array/cut
 [:moon:]: https://www.npmjs.com/package/@extra-array/cut.min
-[:vhs:]: https://asciinema.org/a/319343
 [:ledger:]: https://unpkg.com/@extra-array/cut/
 [cut]: https://github.com/nodef/extra-array/wiki/cut
 [cutRight]: https://github.com/nodef/extra-array/wiki/cutRight
 [split]: https://github.com/nodef/extra-array/wiki/split
+[:vhs:]: https://asciinema.org/a/332035

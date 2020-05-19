@@ -25,9 +25,9 @@ array.every(x, v => v > -10);
 - [all: Python](https://docs.python.org/3/library/functions.html#all)
 
 [:running:]: https://npm.runkit.com/@extra-array/every
-[:vhs:]: https://asciinema.org/a/329090
 [:package:]: https://www.npmjs.com/package/@extra-array/every
 [:moon:]: https://www.npmjs.com/package/@extra-array/every.min
 [:ledger:]: https://unpkg.com/@extra-array/every/
 [some]: https://github.com/nodef/extra-array/wiki/some
 [every]: https://github.com/nodef/extra-array/wiki/every
+[:vhs:]: https://asciinema.org/a/332042

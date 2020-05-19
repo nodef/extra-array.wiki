@@ -35,7 +35,7 @@ array.rotate$(x, -1);
 [:running:]: https://npm.runkit.com/@extra-array/rotate-update
 [:package:]: https://www.npmjs.com/package/@extra-array/rotate-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/rotate-update.min
-[:vhs:]: https://asciinema.org/a/319416
 [:ledger:]: https://unpkg.com/@extra-array/rotate-update/
 [rotate]: https://github.com/nodef/extra-array/wiki/rotate
 [rotate$]: https://github.com/nodef/extra-array/wiki/rotate$
+[:vhs:]: https://asciinema.org/a/332120

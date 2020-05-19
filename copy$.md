@@ -44,8 +44,8 @@ array.copy$(x, y, 1, 1, 2);
 [:running:]: https://npm.runkit.com/@extra-array/copy-update
 [:package:]: https://www.npmjs.com/package/@extra-array/copy-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/copy-update.min
-[:vhs:]: https://asciinema.org/a/319337
 [:ledger:]: https://unpkg.com/@extra-array/copy-update/
 [copy]: https://github.com/nodef/extra-array/wiki/copy
 [copy$]: https://github.com/nodef/extra-array/wiki/copy$
 [copyWithin]: https://github.com/nodef/extra-array/wiki/copyWithin
+[:vhs:]: https://asciinema.org/a/332029

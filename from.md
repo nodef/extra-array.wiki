@@ -24,7 +24,7 @@ array.from(x);
 [isIterator]: https://github.com/nodef/extra-array/wiki/isIterator
 [iterator]: https://github.com/nodef/extra-array/wiki/iterator
 [:running:]: https://npm.runkit.com/@extra-array/from
-[:vhs:]: https://asciinema.org/a/331734
 [:package:]: https://www.npmjs.com/package/@extra-array/from
 [:moon:]: https://www.npmjs.com/package/@extra-array/from.min
 [:ledger:]: https://unpkg.com/@extra-array/from/
+[:vhs:]: https://asciinema.org/a/332054

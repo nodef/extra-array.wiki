@@ -35,7 +35,6 @@ array.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/is-disjoint
 [:package:]: https://www.npmjs.com/package/@extra-array/is-disjoint
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-disjoint.min
-[:vhs:]: https://asciinema.org/a/319372
 [:ledger:]: https://unpkg.com/@extra-array/is-disjoint/
 [union]: https://github.com/nodef/extra-array/wiki/union
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection
@@ -43,3 +42,4 @@ array.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 [unique]: https://github.com/nodef/extra-array/wiki/unique
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/332075

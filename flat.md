@@ -29,7 +29,7 @@ array.flat(x, 2);
 [:running:]: https://npm.runkit.com/@extra-array/flat
 [:package:]: https://www.npmjs.com/package/@extra-array/flat
 [:moon:]: https://www.npmjs.com/package/@extra-array/flat.min
-[:vhs:]: https://asciinema.org/a/319357
 [:ledger:]: https://unpkg.com/@extra-array/flat/
 [flat]: https://github.com/nodef/extra-array/wiki/flat
 [flatMap]: https://github.com/nodef/extra-array/wiki/flatMap
+[:vhs:]: https://asciinema.org/a/332051

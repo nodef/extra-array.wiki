@@ -29,10 +29,10 @@ array.lastIndexOf(x, 2, 2);
 [indexOf]: https://github.com/nodef/extra-array/wiki/indexOf
 [lastIndexOf]: https://github.com/nodef/extra-array/wiki/lastIndexOf
 [:running:]: https://npm.runkit.com/@extra-array/last-index-of
-[:vhs:]: https://asciinema.org/a/331745
 [:package:]: https://www.npmjs.com/package/@extra-array/last-index-of
 [:moon:]: https://www.npmjs.com/package/@extra-array/last-index-of.min
 [:ledger:]: https://unpkg.com/@extra-array/last-index-of/
 [search]: https://github.com/nodef/extra-array/wiki/search
 [isValue]: https://github.com/nodef/extra-array/wiki/isValue
 [includes]: https://github.com/nodef/extra-array/wiki/includes
+[:vhs:]: https://asciinema.org/a/332089

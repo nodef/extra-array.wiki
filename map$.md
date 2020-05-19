@@ -30,10 +30,10 @@ x;
 [:running:]: https://npm.runkit.com/@extra-array/map-update
 [:package:]: https://www.npmjs.com/package/@extra-array/map-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/map-update.min
-[:vhs:]: https://asciinema.org/a/319391
 [:ledger:]: https://unpkg.com/@extra-array/map-update/
 [map]: https://github.com/nodef/extra-array/wiki/map
 [map$]: https://github.com/nodef/extra-array/wiki/map$
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
+[:vhs:]: https://asciinema.org/a/332093

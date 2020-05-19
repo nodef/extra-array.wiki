@@ -36,7 +36,6 @@ array.union(x, y, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/union
 [:package:]: https://www.npmjs.com/package/@extra-array/union
 [:moon:]: https://www.npmjs.com/package/@extra-array/union.min
-[:vhs:]: https://asciinema.org/a/319442
 [:ledger:]: https://unpkg.com/@extra-array/union/
 [union]: https://github.com/nodef/extra-array/wiki/union
 [union$]: https://github.com/nodef/extra-array/wiki/union$
@@ -45,3 +44,4 @@ array.union(x, y, null, v => Math.abs(v));
 [unique]: https://github.com/nodef/extra-array/wiki/unique
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
+[:vhs:]: https://asciinema.org/a/332148

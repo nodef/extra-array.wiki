@@ -28,8 +28,8 @@ array.set(x, 3, 80);
 [:running:]: https://npm.runkit.com/@extra-array/set
 [:package:]: https://www.npmjs.com/package/@extra-array/set
 [:moon:]: https://www.npmjs.com/package/@extra-array/set.min
-[:vhs:]: https://asciinema.org/a/319422
 [:ledger:]: https://unpkg.com/@extra-array/set/
 [set]: https://github.com/nodef/extra-array/wiki/set
 [set$]: https://github.com/nodef/extra-array/wiki/set$
 [get]: https://github.com/nodef/extra-array/wiki/get
+[:vhs:]: https://asciinema.org/a/332126

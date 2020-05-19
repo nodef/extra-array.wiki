@@ -28,5 +28,5 @@ array.tail([1]);
 [:running:]: https://npm.runkit.com/@extra-array/tail
 [:package:]: https://www.npmjs.com/package/@extra-array/tail
 [:moon:]: https://www.npmjs.com/package/@extra-array/tail.min
-[:vhs:]: https://asciinema.org/a/319440
 [:ledger:]: https://unpkg.com/@extra-array/tail/
+[:vhs:]: https://asciinema.org/a/332144

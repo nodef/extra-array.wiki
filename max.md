@@ -30,9 +30,9 @@ array.max(x, null, v => Math.abs(v));
 [:running:]: https://npm.runkit.com/@extra-array/max
 [:package:]: https://www.npmjs.com/package/@extra-array/max
 [:moon:]: https://www.npmjs.com/package/@extra-array/max.min
-[:vhs:]: https://asciinema.org/a/319393
 [:ledger:]: https://unpkg.com/@extra-array/max/
 [max]: https://github.com/nodef/extra-array/wiki/max
 [maxIndex]: https://github.com/nodef/extra-array/wiki/maxIndex
 [min]: https://github.com/nodef/extra-array/wiki/min
 [range]: https://github.com/nodef/extra-array/wiki/range
+[:vhs:]: https://asciinema.org/a/332095
