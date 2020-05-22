@@ -11,17 +11,22 @@ array.permutations(x, [n]);
 const array = require('extra-array');
 
 [...array.permutations([1, 2])];
-// [ [ 1, 2 ], [ 2, 1 ] ]
+// [ [], [ 1 ], [ 2 ], [ 1, 2 ], [ 2, 1 ] ]
 
 [...array.permutations([1, 2, 3])];
 // [
-//   [ 1, 2, 3 ],
-//   [ 2, 1, 3 ],
-//   [ 1, 3, 2 ],
-//   [ 3, 1, 2 ],
-//   [ 2, 3, 1 ],
-//   [ 3, 2, 1 ]
+//   [],          [ 1 ],
+//   [ 2 ],       [ 3 ],
+//   [ 1, 2 ],    [ 1, 3 ],
+//   [ 2, 1 ],    [ 2, 3 ],
+//   [ 3, 1 ],    [ 3, 2 ],
+//   [ 1, 2, 3 ], [ 1, 3, 2 ],
+//   [ 2, 1, 3 ], [ 2, 3, 1 ],
+//   [ 3, 1, 2 ], [ 3, 2, 1 ]
 // ]
+
+[...array.permutations([1, 2, 3], 2)];
+// [ [ 1, 2 ], [ 1, 3 ], [ 2, 1 ], [ 2, 3 ], [ 3, 1 ], [ 3, 2 ] ]
 ```
 
 ### references
@@ -35,4 +40,4 @@ const array = require('extra-array');
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
 [:ledger:]: https://unpkg.com/@extra-array/permutations/
-[:vhs:]: https://asciinema.org/a/332106
+[:vhs:]: https://asciinema.org/a/332961
