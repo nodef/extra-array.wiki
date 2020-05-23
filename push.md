@@ -6,7 +6,6 @@ Adds values to the end. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 array.push(x, ...vs);
 // x:  an array
 // vs: values to add
-// --> array
 ```
 
 ```javascript

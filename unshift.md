@@ -6,7 +6,6 @@ Adds values to the start. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 array.unshift(x, ...vs);
 // x:  an array
 // vs: values to add
-// --> array
 ```
 
 ```javascript
