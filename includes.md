@@ -21,6 +21,7 @@ array.includes(x, -3);
 ### references
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
+- [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
 [:running:]: https://npm.runkit.com/@extra-array/includes
 [:package:]: https://www.npmjs.com/package/@extra-array/includes

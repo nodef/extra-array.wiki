@@ -30,6 +30,7 @@ array.filter$(x, v => v % 2 === 0);
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 - [array_filter: PHP](https://www.php.net/manual/en/function.array-filter.php)
+- [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
 [:running:]: https://npm.runkit.com/@extra-array/filter-update
 [:package:]: https://www.npmjs.com/package/@extra-array/filter-update
