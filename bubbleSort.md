@@ -1,9 +1,34 @@
-https://en.wikipedia.org/wiki/Bubble_sort
-https://www.npmjs.com/package/sort-algorithms-js
+Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [sort], [sort$].<br>
+> Similar: [sort], [merge].
 
+```javascript
+array.sort$(x, [fc], [fm]);
+// x:  an array (updated)
+// fc: compare function (a, b)
+// fm: map function (v, i, x)
+// --> x
+```
+
+```javascript
+const array = require('extra-array');
+
+var x = [-2, -3, 1, 4];
+array.bubbleSort(x);
+// [ -3, -2, 1, 4 ] (compares numbers)
+
+array.bubbleSort(x, (a, b) => Math.abs(a) - Math.abs(b));
+// [ 1, -2, -3, 4 ]
+
+array.bubbleSort(x, null, v => Math.abs(v));
+// [ 1, -2, -3, 4 ]
+```
 
 ### references
 
+- [Data.Sort.sortBy: Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortBy)
+- [Array.prototype.sort: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
+- [Bubble Sort: Wikipedia](https://en.wikipedia.org/wiki/Bubble_sort)
 - [bubble-sort: @tristanls](https://www.npmjs.com/package/bubble-sort)
 - [algo-sort-bubble: @bredele](https://www.npmjs.com/package/algo-sort-bubble)
 - [bubblesort: @addyosmani](https://www.npmjs.com/package/bubblesort)
@@ -25,14 +50,5 @@ https://www.npmjs.com/package/sort-algorithms-js
 - [js-sorting: @jasonheecs](https://www.npmjs.com/package/@jasonheecs/js-sorting)
 - [js-sorting-algo: @kumar-gaurav-mishra](https://www.npmjs.com/package/js-sorting-algo)
 - [@ds-javascript/sort: @opensourcedj217](https://www.npmjs.com/package/@ds-javascript/sort)
-- [best-sort: @agniswarm](https://www.npmjs.com/package/best-sort)
-
-
 - [sorting-algorithms-rajan: @rajanmidun](https://www.npmjs.com/package/sorting-algorithms-rajan)
-// bubble, selection
-- [node-sort: @kevintcoughlin](https://www.npmjs.com/package/node-sort)
-// merge, quick, selection
-
-selectionSort, insertionSort, bubbleSort, mergeSort,
-quickSort, shellSort, radixSort, timSort, heapSort
-
+- [best-sort: @agniswarm](https://www.npmjs.com/package/best-sort)
