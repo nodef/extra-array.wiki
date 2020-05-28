@@ -3,11 +3,10 @@ Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [sort], [merge].
 
 ```javascript
-array.sort$(x, [fc], [fm]);
-// x:  an array (updated)
+array.bubbleSort(x, [fc], [fm]);
+// x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
-// --> x
 ```
 
 ```javascript
@@ -52,3 +51,12 @@ array.bubbleSort(x, null, v => Math.abs(v));
 - [@ds-javascript/sort: @opensourcedj217](https://www.npmjs.com/package/@ds-javascript/sort)
 - [sorting-algorithms-rajan: @rajanmidun](https://www.npmjs.com/package/sorting-algorithms-rajan)
 - [best-sort: @agniswarm](https://www.npmjs.com/package/best-sort)
+
+[sort]: https://github.com/nodef/extra-array/wiki/sort
+[sort$]: https://github.com/nodef/extra-array/wiki/sort$
+[merge]: https://github.com/nodef/extra-array/wiki/merge
+[:running:]: https://npm.runkit.com/@extra-array/bubble-sort
+[:package:]: https://www.npmjs.com/package/@extra-array/bubble-sort
+[:moon:]: https://www.npmjs.com/package/@extra-array/bubble-sort.min
+[:ledger:]: https://unpkg.com/@extra-array/bubble-sort/
+[:vhs:]: https://asciinema.org/a/334739

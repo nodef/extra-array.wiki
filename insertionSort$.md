@@ -3,7 +3,7 @@ Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [sort], [merge].
 
 ```javascript
-array.sort$(x, [fc], [fm]);
+array.insertionSort$(x, [fc], [fm]);
 // x:  an array (updated)
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
@@ -56,3 +56,12 @@ array.insertionSort$(x, null, v => Math.abs(v));
 - [js-sorting-algo: @kumar-gaurav-mishra](https://www.npmjs.com/package/js-sorting-algo)
 - [@ds-javascript/sort: @opensourcedj217](https://www.npmjs.com/package/@ds-javascript/sort)
 - [best-sort: @agniswarm](https://www.npmjs.com/package/best-sort)
+
+[sort]: https://github.com/nodef/extra-array/wiki/sort
+[sort$]: https://github.com/nodef/extra-array/wiki/sort$
+[merge]: https://github.com/nodef/extra-array/wiki/merge
+[:running:]: https://npm.runkit.com/@extra-array/insertion-sort-update
+[:vhs:]: https://asciinema.org/a/334733
+[:package:]: https://www.npmjs.com/package/@extra-array/insertion-sort-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/insertion-sort-update.min
+[:ledger:]: https://unpkg.com/@extra-array/insertion-sort-update/
