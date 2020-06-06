@@ -24,6 +24,7 @@ array.findIndices(x, v => v % 2 == 1);
 
 - [Data.List.findIndices: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:findIndices)
 - [List-Extra.findIndices: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#findIndices)
+- [find-array: @hdkhoa162](https://www.npmjs.com/package/find-array)
 
 [:running:]: https://npm.runkit.com/@extra-array/find-indices
 [:package:]: https://www.npmjs.com/package/@extra-array/find-indices
