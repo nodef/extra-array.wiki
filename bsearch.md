@@ -30,6 +30,9 @@ array.bsearch(x, 3, null, v => Math.abs(v));
 
 ### references
 
+- [_.sortedIndex: lodash](https://lodash.com/docs/4.17.15#sortedIndex)
+- [_.sortedIndexBy: lodash](https://lodash.com/docs/4.17.15#sortedIndexBy)
+- [_.sortedIndexOf: lodash](https://lodash.com/docs/4.17.15#sortedIndexOf)
 - [array-binsearch: @krisselden](https://www.npmjs.com/package/array-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 - [binary-search: @darkskyapp](https://www.npmjs.com/package/binary-search)
