@@ -28,6 +28,7 @@ array.isEqual(x, [11, 12], null, v => v % 10);
 
 ### references
 
+- [Array.isEqual: sugarjs](https://sugarjs.com/docs/#/Array/isEqual)
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 

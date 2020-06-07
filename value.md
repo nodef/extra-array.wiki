@@ -18,6 +18,10 @@ array.value(x, 0.5);
 // 2
 ```
 
+### references
+
+- [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
+
 [:running:]: https://npm.runkit.com/@extra-array/value
 [:package:]: https://www.npmjs.com/package/@extra-array/value
 [:moon:]: https://www.npmjs.com/package/@extra-array/value.min

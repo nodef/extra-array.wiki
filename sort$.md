@@ -33,6 +33,7 @@ array.sort$(x, null, v => Math.abs(v));
 
 - [Data.Sort.sortBy: Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortBy)
 - [Array.prototype.sort: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
+- [Array.sortBy: sugarjs](https://sugarjs.com/docs/#/Array/sortBy)
 
 [:running:]: https://npm.runkit.com/@extra-array/sort-update
 [:package:]: https://www.npmjs.com/package/@extra-array/sort-update
