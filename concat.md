@@ -21,6 +21,7 @@ array.concat(x, y, y);
 ### references
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
+- [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
 
 [:running:]: https://npm.runkit.com/@extra-array/concat
 [:package:]: https://www.npmjs.com/package/@extra-array/concat

@@ -17,6 +17,7 @@ array.from(x);
 ### references
 
 - [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
+- [Array.from: sugarjs](https://sugarjs.com/docs/#/ES6/Array/from)
 
 [from]: https://github.com/nodef/extra-array/wiki/from
 [fromRange]: https://github.com/nodef/extra-array/wiki/fromRange

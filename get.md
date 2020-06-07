@@ -22,6 +22,7 @@ array.get(x, 3);
 ### references
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
+- [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
 [:running:]: https://npm.runkit.com/@extra-array/get
 [:package:]: https://www.npmjs.com/package/@extra-array/get
