@@ -27,6 +27,7 @@ array.concat$(x, y, y);
 ### references
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
+- [_.concat: lodash](https://lodash.com/docs/4.17.15#concat)
 - [Array.append: sugarjs](https://sugarjs.com/docs/#/Array/append)
 
 [:running:]: https://npm.runkit.com/@extra-array/concat-update
