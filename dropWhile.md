@@ -24,6 +24,7 @@ array.dropWhile(x, v => v < 4);
 
 - [Data.List.dropWhile: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:dropWhile)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [_.dropWhile: lodash](https://lodash.com/docs/4.17.15#dropWhile)
 
 [drop]: https://github.com/nodef/extra-array/wiki/drop
 [dropWhile]: https://github.com/nodef/extra-array/wiki/dropWhile

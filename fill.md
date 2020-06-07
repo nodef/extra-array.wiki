@@ -26,6 +26,7 @@ array.fill(x, 2, 1, 3);
 ### references
 
 - [Array.prototype.fill: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
+- [_.fill: lodash](https://lodash.com/docs/4.17.15#fill)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
 [:running:]: https://npm.runkit.com/@extra-array/fill
