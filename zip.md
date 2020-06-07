@@ -38,6 +38,7 @@ array.zip([x, y], null, array.head, 0);
 - [zip: Python](https://www.programiz.com/python-programming/methods/built-in/zip)
 - [itertools.zip_longest: Python](https://docs.python.org/3/library/itertools.html#itertools.zip_longest)
 - [zip: Ruby](https://apidock.com/ruby/Array/zip)
+- [Array.zip: sugarjs](https://sugarjs.com/docs/#/Array/zip)
 
 [cartesianProduct]: https://github.com/nodef/extra-array/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-array/wiki/zip
