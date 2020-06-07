@@ -30,8 +30,10 @@ array.union(x, y, null, v => Math.abs(v));
 ### references
 
 - [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
-- [_.union: lodash](https://lodash.com/docs/4.17.15#union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)
+- [_.union: lodash](https://lodash.com/docs/4.17.15#union)
+- [_.unionBy: lodash](https://lodash.com/docs/4.17.15#unionBy)
+- [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
 [:running:]: https://npm.runkit.com/@extra-array/union

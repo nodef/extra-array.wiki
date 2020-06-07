@@ -30,6 +30,8 @@ array.unique(x, null, v => Math.abs(v));
 - [List-Extra.unique: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#unique)
 - [List-Extra.uniqueBy: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#uniqueBy)
 - [_.uniq: lodash](https://lodash.com/docs/4.17.15#uniq)
+- [_.uniqBy: lodash](https://lodash.com/docs/4.17.15#uniqBy)
+- [_.uniqWith: lodash](https://lodash.com/docs/4.17.15#uniqWith)
 - [Array.unique: sugarjs](https://sugarjs.com/docs/#/Array/unique)
 
 [:running:]: https://npm.runkit.com/@extra-array/unique

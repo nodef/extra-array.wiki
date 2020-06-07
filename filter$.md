@@ -31,6 +31,7 @@ array.filter$(x, v => v % 2 === 0);
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 - [array_filter: PHP](https://www.php.net/manual/en/function.array-filter.php)
 - [_.remove: lodash](https://lodash.com/docs/4.17.15#remove)
+- [_.without: lodash](https://lodash.com/docs/4.17.15#without)
 - [_.compact: lodash](https://lodash.com/docs/4.17.15#compact)
 - [_.pull: lodash](https://lodash.com/docs/4.17.15#pull)
 - [_.pullAll: lodash](https://lodash.com/docs/4.17.15#pullAll)
