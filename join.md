@@ -20,6 +20,7 @@ array.join(x, ' : ');
 ### references
 
 - [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
+- [_.join: lodash](https://lodash.com/docs/4.17.15#join)
 
 [:running:]: https://npm.runkit.com/@extra-array/join
 [:package:]: https://www.npmjs.com/package/@extra-array/join

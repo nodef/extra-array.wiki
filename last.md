@@ -19,6 +19,7 @@ array.last([]);
 ### references
 
 - [Data.List.last: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:last)
+- [_.last: lodash](https://lodash.com/docs/4.17.15#last)
 - [Array.last: sugarjs](https://sugarjs.com/docs/#/Array/last)
 
 [head]: https://github.com/nodef/extra-array/wiki/head

@@ -22,6 +22,7 @@ x;
 
 - [Array.prototype.reverse: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
 - [Collections.reverse: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#reverse(java.util.List))
+- [_.reverse: lodash](https://lodash.com/docs/4.17.15#reverse)
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 
 [reverse]: https://github.com/nodef/extra-array/wiki/reverse

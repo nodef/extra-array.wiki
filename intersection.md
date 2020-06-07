@@ -30,6 +30,9 @@ array.intersection(x, y, null, v => Math.abs(v));
 
 - [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
 - [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)
+- [_.intersection: lodash](https://lodash.com/docs/4.17.15#intersection)
+- [_.intersectionBy: lodash](https://lodash.com/docs/4.17.15#intersectionBy)
+- [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
 [:running:]: https://npm.runkit.com/@extra-array/intersection

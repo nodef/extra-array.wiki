@@ -31,6 +31,7 @@ array.slice$(x, -3, -1);
 ### references
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [_.slice: lodash](https://lodash.com/docs/4.17.15#slice)
 
 [:running:]: https://npm.runkit.com/@extra-array/slice-update
 [:package:]: https://www.npmjs.com/package/@extra-array/slice-update

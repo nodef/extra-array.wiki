@@ -24,6 +24,7 @@ array.findRight(x, v => v % 2 == 1);
 
 - [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
+- [_.findLastIndex: lodash](https://lodash.com/docs/4.17.15#findLastIndex)
 
 [:running:]: https://npm.runkit.com/@extra-array/find-right
 [:package:]: https://www.npmjs.com/package/@extra-array/find-right

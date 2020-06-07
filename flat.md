@@ -25,6 +25,8 @@ array.flat(x, 2);
 
 - [Array.prototype.flat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)
+- [_.flattenDeep: lodash](https://lodash.com/docs/4.17.15#flattenDeep)
+- [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
 - [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
 
 [:running:]: https://npm.runkit.com/@extra-array/flat
