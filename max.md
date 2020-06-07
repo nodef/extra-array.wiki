@@ -26,6 +26,7 @@ array.max(x, null, v => Math.abs(v));
 ### references
 
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
+- [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
 
 [:running:]: https://npm.runkit.com/@extra-array/max
 [:package:]: https://www.npmjs.com/package/@extra-array/max

@@ -32,6 +32,7 @@ array.splice$(x, 2, 2, 30, 40);
 
 - [Array.prototype.splice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 - [Array.removeAt: sugarjs](https://sugarjs.com/docs/#/Array/removeAt)
+- [Array.insert: sugarjs](https://sugarjs.com/docs/#/Array/insert)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
 [:running:]: https://npm.runkit.com/@extra-array/splice-update

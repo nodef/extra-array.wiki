@@ -25,6 +25,7 @@ array.partitionAs(x, v => v % 3);
 ### references
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
+- [Array.groupBy: sugarjs](https://sugarjs.com/docs/#/Array/groupBy)
 
 [:running:]: https://npm.runkit.com/@extra-array/partition-on
 [:package:]: https://www.npmjs.com/package/@extra-array/partition-on

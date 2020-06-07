@@ -23,6 +23,7 @@ array.every(x, v => v > -10);
 
 - [Array.prototype.every: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
 - [all: Python](https://docs.python.org/3/library/functions.html#all)
+- [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
 
 [:running:]: https://npm.runkit.com/@extra-array/every
 [:package:]: https://www.npmjs.com/package/@extra-array/every

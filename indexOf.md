@@ -25,6 +25,7 @@ array.indexOf(x, 2, 2);
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
+- [Array.indexOf: sugarjs](https://sugarjs.com/docs/#/ES5/Array/indexOf)
 
 [:running:]: https://npm.runkit.com/@extra-array/index-of
 [:package:]: https://www.npmjs.com/package/@extra-array/index-of

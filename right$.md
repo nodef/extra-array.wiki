@@ -30,6 +30,7 @@ array.right$(x, 2);
 - [Strings.Right: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.right?view=netframework-4.8)
 - [Right: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/right-function)
 - [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
+- [Array.from: sugarjs](https://sugarjs.com/docs/#/Array/from)
 
 [:running:]: https://npm.runkit.com/@extra-array/right-update
 [:package:]: https://www.npmjs.com/package/@extra-array/right-update

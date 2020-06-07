@@ -25,6 +25,7 @@ array.lastIndexOf(x, 2, 2);
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
+- [Array.lastIndexOf: sugarjs](https://sugarjs.com/docs/#/ES5/Array/lastIndexOf)
 
 [indexOf]: https://github.com/nodef/extra-array/wiki/indexOf
 [lastIndexOf]: https://github.com/nodef/extra-array/wiki/lastIndexOf

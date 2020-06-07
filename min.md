@@ -26,6 +26,7 @@ array.min(x, null, v => Math.abs(v));
 ### references
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
+- [Array.min: sugarjs](https://sugarjs.com/docs/#/Array/min)
 
 [:running:]: https://npm.runkit.com/@extra-array/min
 [:package:]: https://www.npmjs.com/package/@extra-array/min

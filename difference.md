@@ -34,6 +34,7 @@ array.difference(x, y, null, v => Math.abs(v));
 - [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
 - [Set.difference: Python](https://www.programiz.com/python-programming/methods/set/difference)
+- [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
 
 [:running:]: https://npm.runkit.com/@extra-array/difference
 [:package:]: https://www.npmjs.com/package/@extra-array/difference

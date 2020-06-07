@@ -30,6 +30,7 @@ array.left$(x, 2);
 - [Strings.Left: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.left?view=netframework-4.8)
 - [Left: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/left-function)
 - [Data.List.init: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
+- [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
 [:running:]: https://npm.runkit.com/@extra-array/left-update
 [:package:]: https://www.npmjs.com/package/@extra-array/left-update
