@@ -3,10 +3,9 @@ Finds rightmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [find], [findIndex].
 
 ```javascript
-array.findRight(x, fn, [ths]);
-// x:   an array
-// fn:  test function (v, i, x)
-// ths: this argument
+array.findRight(x, fn);
+// x:  an array
+// fn: test function (v, i, x)
 ```
 
 ```javascript

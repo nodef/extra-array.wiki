@@ -2,10 +2,9 @@ Breaks array considering test as separator. [:running:] [:vhs:] [:package:] [:mo
 > Similar: [cut], [split].
 
 ```javascript
-array.split(x, fn, [ths]);
-// x:   an array
-// fn:  test function (v, i, x)
-// ths: this argument
+array.split(x, fn);
+// x:  an array
+// fn: test function (v, i, x)
 ```
 
 ```javascript

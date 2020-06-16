@@ -3,10 +3,9 @@ Extracts values till a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [take], [drop].
 
 ```javascript
-array.takeWhile(x, fn, [ths]);
-// x:   an array
-// fn:  test function (v, i, x)
-// ths: this argument
+array.takeWhile(x, fn);
+// x:  an array
+// fn: test function (v, i, x)
 ```
 
 ```javascript

@@ -3,10 +3,9 @@ Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [find], [findIndex].
 
 ```javascript
-array.find(x, fn, [ths]);
-// x:   an array
-// fn:  test function (v, i, x)
-// ths: this argument
+array.find(x, fn);
+// x:  an array
+// fn: test function (v, i, x)
 ```
 
 ```javascript

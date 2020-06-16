@@ -3,10 +3,9 @@ Finds index of leftmost value passing a test. [:running:] [:vhs:] [:package:] [:
 > Similar: [find], [findIndex].
 
 ```javascript
-array.findIndex(x, fn, [ths]);
-// x:   an array
-// fn:  test function (v, i, x)
-// ths: this argument
+array.findIndex(x, fn);
+// x:  an array
+// fn: test function (v, i, x)
 // --> index of value, -1 if not found
 ```
 

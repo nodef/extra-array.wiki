@@ -3,10 +3,9 @@ Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Similar: [find], [findIndex].
 
 ```javascript
-array.findIndices(x, fn, [ths]);
-// x:   an array
-// fn:  test function (v, i, x)
-// ths: this argument
+array.findIndices(x, fn);
+// x:  an array
+// fn: test function (v, i, x)
 ```
 
 ```javascript

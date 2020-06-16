@@ -3,10 +3,9 @@ Drops values till a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Similar: [take], [drop].
 
 ```javascript
-array.dropWhile(x, fn, [ths]);
-// x:   an array
-// fn:  test function (v, i, x)
-// ths: this argument
+array.dropWhile(x, fn);
+// x:  an array
+// fn: test function (v, i, x)
 ```
 
 ```javascript
