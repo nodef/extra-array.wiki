@@ -1,5 +1,4 @@
 Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [sort], [sort$].<br>
 > Similar: [sort], [merge].
 
 ```javascript

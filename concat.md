@@ -1,5 +1,6 @@
 Appends values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [concat], [concat$].
+> Alternatives: [concat], [concat$].<br>
+> Similar: [concat], [join].
 
 ```javascript
 array.concat(...xs);

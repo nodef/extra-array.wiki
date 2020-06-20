@@ -1,5 +1,5 @@
 Discards values from left, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [drop], [dropWhile].<br>
+> Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
 
 ```javascript

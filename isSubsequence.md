@@ -1,5 +1,6 @@
 Checks if array has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [subsequence], [subsequences], [isSubsequence].
+> Similar: [subsequence], [subsequences], [isSubsequence], [searchSubsequence].<br>
+> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence], [isPermutation].
 
 ```javascript
 array.isSubsequence(x, y, [fc], [fm]);

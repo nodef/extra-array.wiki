@@ -1,6 +1,6 @@
 Breaks array when test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [cut], [cutRight].<br>
-> Similar: [cut], [split].
+> Similar: [cut], [split], [group].
 
 ```javascript
 array.cut(x, ft);

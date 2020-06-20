@@ -1,4 +1,5 @@
 Removes value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [remove], [remove$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript

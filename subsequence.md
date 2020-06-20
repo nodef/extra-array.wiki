@@ -1,5 +1,5 @@
 Picks an arbitrary subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [subsequence], [subsequences], [isSubsequence].
+> Similar: [subsequence], [subsequences], [isSubsequence], [searchSubsequence].
 
 ```javascript
 array.subsequence(x, [n], [r]);

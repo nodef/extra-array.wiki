@@ -1,5 +1,5 @@
 Breaks array keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [group], [partition].
+> Similar: [cut], [split], [group].
 
 ```javascript
 array.group(x, [fc], [fm]);

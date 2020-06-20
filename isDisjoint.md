@@ -1,5 +1,5 @@
 Checks if arrays have no value in common. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
+> Similar: isUnique, [isDisjoint], [intersection].
 
 ```javascript
 array.isDisjoint(x, y, [fc], [fm]);

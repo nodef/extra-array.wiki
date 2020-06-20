@@ -1,5 +1,6 @@
 Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [count], [countAs].
+> Alternatives: [count], [countAs].<br>
+> Similar: [count], [partition].
 
 ```javascript
 array.count(x, ft);

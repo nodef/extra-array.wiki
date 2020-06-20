@@ -1,6 +1,6 @@
 Finds all values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [filter], [filter$].<br>
-> Similar: [map], [filter], [reduce], [accumulate].
+> Alternatives: [find], [findRight], [findAll].<br>
+> Similar: [search], [scan], [find].
 
 ```javascript
 array.findAll(x, ft);

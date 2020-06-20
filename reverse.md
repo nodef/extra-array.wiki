@@ -1,5 +1,6 @@
 Reverses the array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [reverse], [reverse$].
+> Alternatives: [reverse], [reverse$].<br>
+> Similar: [repeat], [cycle], [rotate], [reverse].
 
 ```javascript
 array.reverse(x);

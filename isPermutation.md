@@ -1,5 +1,6 @@
 Checks if array has a permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [permutation], [permutations], [isPermutation].
+> Similar: [permutation], [permutations], [isPermutation].<br>
+> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence], [isPermutation].
 
 ```javascript
 array.isPermutation(x, y, [fc], [fm]);

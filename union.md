@@ -1,6 +1,6 @@
 Gives values present in any array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [union], [union$].<br>
-> Similar: [union], [intersection], [difference], [unique], [isUnique], [isDisjoint].
+> Similar: [union], [intersection], [difference], [symmetricDifference].
 
 ```javascript
 array.union(x, y, [fc], [fm]);

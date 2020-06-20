@@ -1,5 +1,6 @@
 Finds index of first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [search], [searchRight], [searchAll].
+> Alternatives: [search], [searchRight], [searchAll].<br>
+> Similar: [search], [scan], [find].
 
 ```javascript
 array.search(x, ft);

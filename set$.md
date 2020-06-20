@@ -1,6 +1,6 @@
 Sets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [set], [set$].<br>
-> Similar: [get], [set].
+> Similar: [get], [set], [remove].
 
 ```javascript
 array.set$(x, i, v);

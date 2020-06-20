@@ -1,5 +1,5 @@
 Gives values that cycle through array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [repeat], [cycle].
+> Similar: [repeat], [cycle], [rotate], [reverse].
 
 ```javascript
 array.cycle(x, [i], [n]);

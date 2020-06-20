@@ -1,6 +1,6 @@
 Finds last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [find], [findRight].<br>
-> Similar: [find], [findIndex].
+> Alternatives: [find], [findRight], [findAll].<br>
+> Similar: [search], [scan], [find].
 
 ```javascript
 array.findRight(x, ft);

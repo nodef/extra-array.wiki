@@ -1,6 +1,6 @@
 Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [filter], [filter$].<br>
-> Similar: [map], [filter], [reduce], [accumulate].
+> Alternatives: [filter], [filter$], [filterAt].<br>
+> Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
 array.filter$(x, ft);

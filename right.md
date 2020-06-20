@@ -1,5 +1,4 @@
 Gets values from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [right], [right$].<br>
 > Similar: [left], [middle], [right].
 
 ```javascript

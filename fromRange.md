@@ -1,5 +1,5 @@
 Generates array from given number range. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [from], [fromRange], [fromApply].
+> Alternatives: [from], [from$], [fromRange], [fromApply].
 
 ```javascript
 array.fromRange(v, [V], [s]);

@@ -1,5 +1,5 @@
 Lists all possible infixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [infix], [infixes], [isInfix].
+> Similar: [infix], [infixes], [isInfix], [searchInfix].
 
 ```javascript
 array.infixes(x, [n]);

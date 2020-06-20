@@ -1,5 +1,6 @@
 Checks if array contains an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [infix], [infixes], [isInfix].
+> Similar: [infix], [infixes], [isInfix], [searchInfix].<br>
+> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence], [isPermutation].
 
 ```javascript
 array.isInfix(x, y, [fc], [fm]);

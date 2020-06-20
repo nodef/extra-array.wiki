@@ -1,5 +1,5 @@
 Converts iterable to array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [from], [fromRange], [fromApply].
+> Alternatives: [from], [from$], [fromRange], [fromApply].
 
 ```javascript
 array.from(x);

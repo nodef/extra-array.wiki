@@ -1,7 +1,6 @@
 Discards values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Alternatives: [reject], [reject$], [rejectAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
-> Alternatives: [get], [getAll].<br>
-> Similar: [get], [set].
 
 ```javascript
 array.rejectAt(x, is);

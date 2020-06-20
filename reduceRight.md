@@ -1,6 +1,6 @@
 Reduces values from right, to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [reduce], [reduceRight].<br>
-> Similar: [map], [filter], [reduce], [accumulate].
+> Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
 array.reduceRight(x, fr, [acc]);

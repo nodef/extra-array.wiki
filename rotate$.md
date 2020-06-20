@@ -1,5 +1,6 @@
 Rotates values in array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [rotate], [rotate$].
+> Alternatives: [rotate], [rotate$].<br>
+> Similar: [repeat], [cycle], [rotate], [reverse].
 
 ```javascript
 array.rotate$(x, [n]);

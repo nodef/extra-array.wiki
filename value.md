@@ -1,5 +1,5 @@
 Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue].
+> Similar: [value], [values], [isValue], [searchValue].
 
 ```javascript
 array.value(x, [r]);
