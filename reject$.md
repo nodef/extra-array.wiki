@@ -1,10 +1,11 @@
-Discards the values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
-iterable.reject(x, ft);
-// x:  an iterable
+array.reject$(x, ft);
+// x:  an array (updated)
 // ft: test function (v, i, x)
+// --> x
 ```
 
 ```javascript
@@ -34,3 +35,7 @@ var x = [1, 2, 3, 4, 5];
 [:ledger:]: https://unpkg.com/@extra-iterable/reject/
 [reject]: https://github.com/nodef/extra-iterable/wiki/reject
 [:vhs:]: https://asciinema.org/a/339802
+[:running:]: https://npm.runkit.com/@extra-array/reject-update
+[:package:]: https://www.npmjs.com/package/@extra-array/reject-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/reject-update.min
+[:ledger:]: https://unpkg.com/@extra-array/reject-update/

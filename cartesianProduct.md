@@ -2,9 +2,9 @@ Lists cartesian product of arrays. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Similar: [cartesianProduct], [zip].
 
 ```javascript
-array.cartesianProduct(xs, [fn]);
+array.cartesianProduct(xs, [fm]);
 // xs: arrays
-// fn: map function (vs, i, xs)
+// fm: map function (vs, i)
 ```
 
 ```javascript

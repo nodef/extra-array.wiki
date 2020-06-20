@@ -1,9 +1,9 @@
 Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
-array.forEach(x, fn);
+array.forEach(x, fc);
 // x:  an array
-// fn: called function (v, i, x)
+// fc: called function (v, i, x)
 ```
 
 ```javascript

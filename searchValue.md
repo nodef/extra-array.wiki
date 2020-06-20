@@ -3,7 +3,7 @@ Finds first index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.searchValue(x, v, [fc], [fm]);
+array.searchValue(x, v, [fc], [fm]);
 // x:  an iterable
 // v:  search value
 // fc: compare function (a, b)
@@ -46,3 +46,7 @@ iterable.searchValue(x, 2, null, v => Math.abs(v));
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339820
+[:running:]: https://npm.runkit.com/@extra-array/search-value
+[:package:]: https://www.npmjs.com/package/@extra-array/search-value
+[:moon:]: https://www.npmjs.com/package/@extra-array/search-value.min
+[:ledger:]: https://unpkg.com/@extra-array/search-value/

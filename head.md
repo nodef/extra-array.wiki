@@ -2,8 +2,9 @@ Gets first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
-array.head(x);
-// x: an array
+array.head(x, [vd]);
+// x:  an array
+// vd: default value
 ```
 
 ```javascript

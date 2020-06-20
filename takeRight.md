@@ -3,8 +3,8 @@ Keeps last n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [take], [drop].
 
 ```javascript
-iterable.takeRight(x, [n]);
-// x: an iterable
+array.takeRight(x, [n]);
+// x: an array
 // n: number of values (1)
 ```
 
@@ -34,3 +34,7 @@ var x = [1, 2, 3, 4, 5];
 [takeRight]: https://github.com/nodef/extra-iterable/wiki/takeRight
 [takeWhileRight]: https://github.com/nodef/extra-iterable/wiki/takeWhileRight
 [:vhs:]: https://asciinema.org/a/339836
+[:running:]: https://npm.runkit.com/@extra-array/take-right
+[:package:]: https://www.npmjs.com/package/@extra-array/take-right
+[:moon:]: https://www.npmjs.com/package/@extra-array/take-right.min
+[:ledger:]: https://unpkg.com/@extra-array/take-right/

@@ -2,8 +2,9 @@ Gets last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [head], [tail], [init], [last].
 
 ```javascript
-array.last(x);
-// x: an array
+array.last(x, [vd]);
+// x:  an array
+// vd: default value
 ```
 
 ```javascript

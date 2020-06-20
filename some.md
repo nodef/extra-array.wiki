@@ -2,9 +2,9 @@ Checks if any value satisfies a test. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [some], [every].
 
 ```javascript
-array.some(x, fn);
+array.some(x, [ft]);
 // x:  an array
-// fn: test function (v, i ,x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

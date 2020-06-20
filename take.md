@@ -1,4 +1,4 @@
-Extracts given number of values from array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [takeWhile].<br>
 > Similar: [take], [drop].
 

@@ -1,13 +1,10 @@
-Searches a value throughout. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchRight], [searchAll].
 
 ```javascript
-array.searchAll(x, v, [fc], [fm]);
+array.searchAll(x, ft);
 // x:  an array
-// v:  search value
-// fc: compare function (a, b)
-// fm: map function (v, i, x)
-// --> indices of value
+// ft: test function (v, i, x)
 ```
 
 ```javascript

@@ -3,8 +3,8 @@ Discards last n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [take], [drop].
 
 ```javascript
-iterable.dropRight(x, [n]);
-// x: an iterable
+array.dropRight(x, [n]);
+// x: an array
 // n: number of values (1)
 ```
 
@@ -34,3 +34,7 @@ var x = [1, 2, 3, 4, 5];
 [dropRight]: https://github.com/nodef/extra-iterable/wiki/dropRight
 [dropWhileRight]: https://github.com/nodef/extra-iterable/wiki/dropWhileRight
 [:vhs:]: https://asciinema.org/a/339737
+[:running:]: https://npm.runkit.com/@extra-array/drop-right
+[:package:]: https://www.npmjs.com/package/@extra-array/drop-right
+[:moon:]: https://www.npmjs.com/package/@extra-array/drop-right.min
+[:ledger:]: https://unpkg.com/@extra-array/drop-right/

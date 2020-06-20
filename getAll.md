@@ -5,7 +5,7 @@ Gets values at indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 ```javascript
 array.getAll(x, is);
 // x:  an array
-// is: indices (-ve: from right)
+// is: indices
 ```
 
 ```javascript

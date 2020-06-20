@@ -3,8 +3,8 @@ Scans from left, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.scanWhile(x, ft);
-// x:  an iterable
+array.scanWhile(x, ft);
+// x:  an array
 // ft: test function (v, i, x)
 // --> index where test fails
 ```
@@ -43,3 +43,7 @@ iterable.scanWhile(x, v => v % 6 !== 0);
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339811
+[:running:]: https://npm.runkit.com/@extra-array/scan-while
+[:package:]: https://www.npmjs.com/package/@extra-array/scan-while
+[:moon:]: https://www.npmjs.com/package/@extra-array/scan-while.min
+[:ledger:]: https://unpkg.com/@extra-array/scan-while/

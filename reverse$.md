@@ -1,4 +1,4 @@
-Reverses the values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Reverses the array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [reverse], [reverse$].
 
 ```javascript

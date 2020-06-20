@@ -1,11 +1,12 @@
-Keeps the values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps values at given indices only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [filter], [filterAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
 ```javascript
-iterable.filterAt(x, is);
-// x:  an iterable
-// is: indices
+array.filterAt(x, is);
+// x:  an array (updated)
+// is: indices (sorted)
+// --> x
 ```
 
 ```javascript
@@ -37,3 +38,7 @@ var x = [2, 4, 6, 8];
 [reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate
 [:vhs:]: https://asciinema.org/a/339744
+[:running:]: https://npm.runkit.com/@extra-array/filter-at
+[:package:]: https://www.npmjs.com/package/@extra-array/filter-at
+[:moon:]: https://www.npmjs.com/package/@extra-array/filter-at.min
+[:ledger:]: https://unpkg.com/@extra-array/filter-at/

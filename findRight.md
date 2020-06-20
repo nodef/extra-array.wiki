@@ -1,11 +1,11 @@
-Finds rightmost value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [find], [findRight].<br>
 > Similar: [find], [findIndex].
 
 ```javascript
-array.findRight(x, fn);
+array.findRight(x, ft);
 // x:  an array
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

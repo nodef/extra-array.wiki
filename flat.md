@@ -2,9 +2,11 @@ Flattens nested array to given depth. [:running:] [:vhs:] [:package:] [:moon:] [
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-array.flat(x, [dep]);
-// x:   a nested array
-// dep: maximum depth (-1)
+array.flat(x, [n], [fm], [ft]);
+// x:  a nested array
+// n:  maximum depth (-1 => all)
+// fm: map function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

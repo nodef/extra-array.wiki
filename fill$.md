@@ -6,7 +6,7 @@ array.fill$(x, v, [i], [I]);
 // x: an array (updated)
 // v: value
 // i: start index (0)
-// I: end index (end)
+// I: end index (X)
 // --> x
 ```
 

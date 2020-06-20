@@ -1,11 +1,11 @@
-Breaks array at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks array when test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [cut], [cutRight].<br>
 > Similar: [cut], [split].
 
 ```javascript
-array.cut(x, is);
+array.cut(x, ft);
 // x:  an array
-// is: split indices (sorted)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

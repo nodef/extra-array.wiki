@@ -3,7 +3,7 @@ Breaks iterable considering indices as separator. [:running:] [:vhs:] [:package:
 > Similar: [cut], [split], [group].
 
 ```javascript
-iterable.splitAt(x, is);
+array.splitAt(x, is);
 // x:  an iterable
 // is: indices (sorted)
 ```
@@ -36,3 +36,7 @@ var x = [2, 4, 5, 6, 8];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/split-at.min
 [:ledger:]: https://unpkg.com/@extra-iterable/split-at/
 [:vhs:]: https://asciinema.org/a/339831
+[:running:]: https://npm.runkit.com/@extra-array/split-at
+[:package:]: https://www.npmjs.com/package/@extra-array/split-at
+[:moon:]: https://www.npmjs.com/package/@extra-array/split-at.min
+[:ledger:]: https://unpkg.com/@extra-array/split-at/

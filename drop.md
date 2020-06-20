@@ -1,11 +1,11 @@
-Drops given number of values from array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [dropWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
 array.drop(x, [n]);
 // x: an array
-// n: number of values
+// n: number of values (1)
 ```
 
 ```javascript

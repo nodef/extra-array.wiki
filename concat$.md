@@ -1,4 +1,4 @@
-Appends arrays to the end. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Appends values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [concat], [concat$].
 
 ```javascript

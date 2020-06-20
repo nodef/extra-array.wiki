@@ -1,4 +1,4 @@
-Gets size of part of array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [index], [indexRange], [size], [isEmpty].
 
 ```javascript

@@ -3,8 +3,8 @@ Discards values from right, while a test passes. [:running:] [:vhs:] [:package:]
 > Similar: [take], [drop].
 
 ```javascript
-iterable.dropWhileRight(x, ft);
-// x:  an iterable
+array.dropWhileRight(x, ft);
+// x:  an array
 // ft: test function (v, i, x)
 ```
 
@@ -34,3 +34,7 @@ var x = [1, 2, 3, 4, 5];
 [dropRight]: https://github.com/nodef/extra-iterable/wiki/dropRight
 [dropWhileRight]: https://github.com/nodef/extra-iterable/wiki/dropWhileRight
 [:vhs:]: https://asciinema.org/a/339739
+[:running:]: https://npm.runkit.com/@extra-array/drop-while-right
+[:package:]: https://www.npmjs.com/package/@extra-array/drop-while-right
+[:moon:]: https://www.npmjs.com/package/@extra-array/drop-while-right.min
+[:ledger:]: https://unpkg.com/@extra-array/drop-while-right/

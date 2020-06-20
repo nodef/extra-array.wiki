@@ -1,4 +1,4 @@
-Finds largest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [max], [maxIndex].<br>
 > Similar: [min], [max], [range].
 
@@ -7,6 +7,7 @@ array.max(x, [fc], [fm]);
 // x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
+// --> [index, value]
 ```
 
 ```javascript

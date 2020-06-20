@@ -2,9 +2,10 @@ Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [search], [indexOf], [isValue], [includes].
 
 ```javascript
-array.includes(x, v);
+array.includes(x, v, [i]);
 // x: an array
 // v: search value
+// i: start index (0)
 ```
 
 ```javascript

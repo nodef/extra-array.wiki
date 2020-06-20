@@ -3,8 +3,8 @@ Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.searchValueRight(x, v, [fc], [fm]);
-// x:  an iterable
+array.searchValueRight(x, v, [fc], [fm]);
+// x:  an array
 // v:  search value
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
@@ -45,3 +45,7 @@ iterable.searchValueRight(x, 2, null, v => Math.abs(v));
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339822
+[:running:]: https://npm.runkit.com/@extra-array/search-value-right
+[:package:]: https://www.npmjs.com/package/@extra-array/search-value-right
+[:moon:]: https://www.npmjs.com/package/@extra-array/search-value-right.min
+[:ledger:]: https://unpkg.com/@extra-array/search-value-right/

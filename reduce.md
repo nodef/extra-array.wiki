@@ -3,9 +3,9 @@ Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
-array.reduce(x, fn, [acc]);
+array.reduce(x, fr, [acc]);
 // x:   an array
-// fn:  reduce function (acc, v, i, x)
+// fr:  reduce function (acc, v, i, x)
 // acc: initial value
 ```
 

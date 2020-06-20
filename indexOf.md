@@ -6,7 +6,7 @@ Finds first index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 array.indexOf(x, v, [i]);
 // x: an array
 // v: search value
-// i: start index
+// i: start index (0)
 ```
 
 ```javascript

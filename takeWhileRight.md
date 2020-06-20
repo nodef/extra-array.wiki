@@ -3,8 +3,8 @@ Keeps values from right, while a test passes. [:running:] [:vhs:] [:package:] [:
 > Similar: [take], [drop].
 
 ```javascript
-iterable.takeWhileRight(x, ft);
-// x:  an iterable
+array.takeWhileRight(x, ft);
+// x:  an array
 // ft: test function (v, i, x)
 ```
 
@@ -34,3 +34,7 @@ array.takeWhileRight(x, v => v >= 4);
 [takeRight]: https://github.com/nodef/extra-iterable/wiki/takeRight
 [takeWhileRight]: https://github.com/nodef/extra-iterable/wiki/takeWhileRight
 [:vhs:]: https://asciinema.org/a/339838
+[:running:]: https://npm.runkit.com/@extra-array/take-while-right
+[:package:]: https://www.npmjs.com/package/@extra-array/take-while-right
+[:moon:]: https://www.npmjs.com/package/@extra-array/take-while-right.min
+[:ledger:]: https://unpkg.com/@extra-array/take-while-right/

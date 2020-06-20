@@ -1,11 +1,11 @@
-Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds all values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [filter], [filter$].<br>
 > Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
-array.filter(x, fn);
+array.findAll(x, ft);
 // x:  an array
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript
@@ -46,3 +46,7 @@ array.filter(x, v => v % 2 === 0);
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
 [:vhs:]: https://asciinema.org/a/332046
+[:running:]: https://npm.runkit.com/@extra-array/find-all
+[:package:]: https://www.npmjs.com/package/@extra-array/find-all
+[:moon:]: https://www.npmjs.com/package/@extra-array/find-all.min
+[:ledger:]: https://unpkg.com/@extra-array/find-all/

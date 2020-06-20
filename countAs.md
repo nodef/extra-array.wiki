@@ -2,9 +2,9 @@ Counts occurrences of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Alternatives: [count], [countAs].
 
 ```javascript
-array.countAs(x, [fn]);
+array.countAs(x, [fm]);
 // x:  an array
-// fn: map function (v, i, x)
+// fm: map function (v, i, x)
 // --> Map {value => count}
 ```
 

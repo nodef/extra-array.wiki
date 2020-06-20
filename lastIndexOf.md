@@ -6,7 +6,7 @@ Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 array.lastIndexOf(x, v, [i]);
 // x: an array
 // v: search value
-// i: start index
+// i: start index (X-1)
 ```
 
 ```javascript

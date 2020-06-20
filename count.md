@@ -2,9 +2,9 @@ Counts values which satisfy a test. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Alternatives: [count], [countAs].
 
 ```javascript
-array.count(x, fn);
+array.count(x, ft);
 // x:  an array
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

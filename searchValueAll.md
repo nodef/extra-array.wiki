@@ -1,14 +1,13 @@
-Finds indices of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds indices of value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchValue], [searchValueRight], [searchValueAll].
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.searchValueAll(x, v, [fc], [fm]);
-// x:  an iterable
+array.searchValueAll(x, v, [fc], [fm]);
+// x:  an array
 // v:  search value
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
-// --> indices of value
 ```
 
 ```javascript
@@ -45,3 +44,7 @@ var x = [1, 2, 3, -2, 5];
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339821
+[:running:]: https://npm.runkit.com/@extra-array/search-value-all
+[:package:]: https://www.npmjs.com/package/@extra-array/search-value-all
+[:moon:]: https://www.npmjs.com/package/@extra-array/search-value-all.min
+[:ledger:]: https://unpkg.com/@extra-array/search-value-all/

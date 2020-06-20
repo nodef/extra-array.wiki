@@ -3,8 +3,8 @@ Scans from left, until a test passes. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.scanUntil(x, ft);
-// x:  an iterable
+array.scanUntil(x, ft);
+// x:  an array
 // ft: test function (v, i, x)
 // --> index where test passes
 ```
@@ -43,3 +43,7 @@ iterable.scanUntil(x, v => v % 6 === 0);
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339809
+[:running:]: https://npm.runkit.com/@extra-array/scan-until
+[:package:]: https://www.npmjs.com/package/@extra-array/scan-until
+[:moon:]: https://www.npmjs.com/package/@extra-array/scan-until.min
+[:ledger:]: https://unpkg.com/@extra-array/scan-until/

@@ -2,8 +2,8 @@ Converts iterable to array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [from], [fromRange], [fromApply].
 
 ```javascript
-array.from(x);
-// x: an iterable
+array.from$(x);
+// x: an iterable (updatable if array)
 ```
 
 ```javascript
@@ -29,3 +29,7 @@ array.from(x);
 [:moon:]: https://www.npmjs.com/package/@extra-array/from.min
 [:ledger:]: https://unpkg.com/@extra-array/from/
 [:vhs:]: https://asciinema.org/a/332054
+[:running:]: https://npm.runkit.com/@extra-array/from-update
+[:package:]: https://www.npmjs.com/package/@extra-array/from-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/from-update.min
+[:ledger:]: https://unpkg.com/@extra-array/from-update/

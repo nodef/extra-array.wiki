@@ -3,9 +3,9 @@ Produces accumulating values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
-array.accumulate(x, fn, [acc]);
+array.accumulate(x, fr, [acc]);
 // x:   an array
-// fn:  reduce function (acc, v, i, x)
+// fr:  reduce function (acc, v, i, x)
 // acc: initial value
 ```
 

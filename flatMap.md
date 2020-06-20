@@ -2,9 +2,10 @@ Flattens nested array, based on map function. [:running:] [:vhs:] [:package:] [:
 > Alternatives: [flat], [flatMap].
 
 ```javascript
-array.flatMap(x, [fn]);
+array.flatMap(x, [fm], [ft]);
 // x:  an array
-// fn: map function (v, i, x)
+// fm: map function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

@@ -5,7 +5,7 @@ Gets a part of array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 array.slice(x, [i], [I]);
 // x: an array
 // i: start index (0)
-// I: end index (end)
+// I: end index (X)
 ```
 
 ```javascript

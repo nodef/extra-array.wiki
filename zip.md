@@ -4,7 +4,7 @@ Combines values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 ```javascript
 array.zip(xs, [fm], [ft], [vd]);
 // xs: arrays
-// fm: map function (vs, i, xs)
+// fm: map function (vs, i)
 // ft: till function (dones) (some)
 // vd: default value
 ```

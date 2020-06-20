@@ -3,9 +3,9 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
-array.map$(x, fn);
+array.map$(x, fm);
 // x:  an array (updated)
-// fn: map function (v, i, x)
+// fm: map function (v, i, x)
 // --> x
 ```
 

@@ -1,11 +1,11 @@
-Reduces values to a single value, from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Reduces values from right, to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [reduce], [reduceRight].<br>
 > Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
-array.reduceRight(x, fn, [acc]);
+array.reduceRight(x, fr, [acc]);
 // x:   an array
-// fn:  reduce function (acc, v, i, x)
+// fr:  reduce function (acc, v, i, x)
 // acc: initial value
 ```
 

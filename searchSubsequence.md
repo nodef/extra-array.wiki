@@ -1,14 +1,13 @@
-Searches from left, for a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if array has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [isPrefix], [isInfix], [isSuffix], [isSubsequence].
 > Similar: [search], [scan], [find].
 
 ```javascript
-iterable.searchSubsequence(x, y, [fc], [fm]);
-// x:  an iterable
-// y:  search subsequence
+array.searchSubsequence(x, y, [fc], [fm]);
+// x:  an array
+// y:  subsequence?
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
-// --> start index of subsequence, -1 if not found
 ```
 
 ```javascript
@@ -45,3 +44,7 @@ iterable.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [scan]: https://github.com/nodef/extra-iterable/wiki/scan
 [find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339819
+[:running:]: https://npm.runkit.com/@extra-array/search-subsequence
+[:package:]: https://www.npmjs.com/package/@extra-array/search-subsequence
+[:moon:]: https://www.npmjs.com/package/@extra-array/search-subsequence.min
+[:ledger:]: https://unpkg.com/@extra-array/search-subsequence/

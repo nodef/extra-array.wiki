@@ -1,10 +1,10 @@
-Breaks iterable at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks array at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [cut], [cutRight], [cutAt], [cutAtRight].<br>
 > Similar: [cut], [split], [group].
 
 ```javascript
-iterable.cutAt(x, is);
-// x:  an iterable
+array.cutAt(x, is);
+// x:  an array
 // is: split indices (sorted)
 ```
 
@@ -35,3 +35,7 @@ var x = [1, 2, 3, 4, 5];
 [:moon:]: https://www.npmjs.com/package/@extra-iterable/cut-at.min
 [:ledger:]: https://unpkg.com/@extra-iterable/cut-at/
 [:vhs:]: https://asciinema.org/a/339731
+[:running:]: https://npm.runkit.com/@extra-array/cut-at
+[:package:]: https://www.npmjs.com/package/@extra-array/cut-at
+[:moon:]: https://www.npmjs.com/package/@extra-array/cut-at.min
+[:ledger:]: https://unpkg.com/@extra-array/cut-at/

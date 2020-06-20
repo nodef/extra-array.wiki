@@ -1,12 +1,10 @@
-Searches a value from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds index of last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [search], [searchRight], [searchAll].
 
 ```javascript
-array.searchRight(x, v, [fc], [fm]);
+array.searchRight(x, ft);
 // x:  an array
-// v:  search value
-// fc: compare function (a, b)
-// fm: map function (v, i, x)
+// ft: test function (v, i, x)
 // --> index of value, -1 if not found
 ```
 

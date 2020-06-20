@@ -1,10 +1,10 @@
-Gives values not present in both iterables. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values not present in both arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [union], [intersection], [difference], [symmetricDifference].
 
 ```javascript
-iterable.symmetricDifference(x, y, [fc], [fm]);
-// x:  an iterable
-// y:  another iterable
+array.symmetricDifference(x, y, [fc], [fm]);
+// x:  an array
+// y:  another array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
@@ -50,3 +50,7 @@ var y = [-3, -4, -5];
 [:ledger:]: https://unpkg.com/@extra-iterable/symmetric-difference/
 [symmetricDifference]: https://github.com/nodef/extra-iterable/wiki/symmetricDifference
 [:vhs:]: https://asciinema.org/a/339833
+[:running:]: https://npm.runkit.com/@extra-array/symmetric-difference
+[:package:]: https://www.npmjs.com/package/@extra-array/symmetric-difference
+[:moon:]: https://www.npmjs.com/package/@extra-array/symmetric-difference.min
+[:ledger:]: https://unpkg.com/@extra-array/symmetric-difference/

@@ -2,8 +2,8 @@ Removes value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [get], [set], [remove].
 
 ```javascript
-iterable.remove(x, i);
-// x: an iterable
+array.remove(x, i);
+// x: an array
 // i: index
 ```
 
@@ -28,3 +28,7 @@ var x = [1, 2, 3, 4, 5];
 [set]: https://github.com/nodef/extra-iterable/wiki/set
 [remove]: https://github.com/nodef/extra-iterable/wiki/remove
 [:vhs:]: https://asciinema.org/a/339804
+[:running:]: https://npm.runkit.com/@extra-array/remove
+[:package:]: https://www.npmjs.com/package/@extra-array/remove
+[:moon:]: https://www.npmjs.com/package/@extra-array/remove.min
+[:ledger:]: https://unpkg.com/@extra-array/remove/

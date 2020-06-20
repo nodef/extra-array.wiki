@@ -1,11 +1,11 @@
-Extracts values till a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps values from left, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [take], [takeWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
-array.takeWhile(x, fn);
+array.takeWhile(x, ft);
 // x:  an array
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

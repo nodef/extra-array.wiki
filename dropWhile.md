@@ -1,11 +1,11 @@
-Drops values till a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards values from left, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [drop], [dropWhile].<br>
 > Similar: [take], [drop].
 
 ```javascript
-array.dropWhile(x, fn);
+array.dropWhile(x, ft);
 // x:  an array
-// fn: test function (v, i, x)
+// ft: test function (v, i, x)
 ```
 
 ```javascript

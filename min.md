@@ -7,6 +7,7 @@ array.min(x, [fc], [fm]);
 // x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
+// --> [index, value]
 ```
 
 ```javascript
