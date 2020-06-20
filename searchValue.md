@@ -33,18 +33,6 @@ array.searchValue(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[search]: https://github.com/nodef/extra-iterable/wiki/search
-[searchRight]: https://github.com/nodef/extra-iterable/wiki/searchRight
-[searchAll]: https://github.com/nodef/extra-iterable/wiki/searchAll
-[:running:]: https://npm.runkit.com/@extra-iterable/search-value
-[:package:]: https://www.npmjs.com/package/@extra-iterable/search-value
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-value.min
-[:ledger:]: https://unpkg.com/@extra-iterable/search-value/
-[searchValue]: https://github.com/nodef/extra-iterable/wiki/searchValue
-[searchValueRight]: https://github.com/nodef/extra-iterable/wiki/searchValueRight
-[searchValueAll]: https://github.com/nodef/extra-iterable/wiki/searchValueAll
-[scan]: https://github.com/nodef/extra-iterable/wiki/scan
-[find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339820
 [:running:]: https://npm.runkit.com/@extra-array/search-value
 [:package:]: https://www.npmjs.com/package/@extra-array/search-value

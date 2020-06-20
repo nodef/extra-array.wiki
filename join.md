@@ -7,7 +7,7 @@ array.join(x, [sep]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2];
 array.join(x);

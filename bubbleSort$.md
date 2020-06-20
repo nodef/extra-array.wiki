@@ -1,5 +1,4 @@
 Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [sort], [sort$].<br>
 > Similar: [sort], [merge].
 
 ```javascript
@@ -59,7 +58,6 @@ array.bubbleSort$(x, null, v => Math.abs(v));
 - [best-sort: @agniswarm](https://www.npmjs.com/package/best-sort)
 
 [sort]: https://github.com/nodef/extra-array/wiki/sort
-[sort$]: https://github.com/nodef/extra-array/wiki/sort$
 [merge]: https://github.com/nodef/extra-array/wiki/merge
 [:running:]: https://npm.runkit.com/@extra-array/bubble-sort-update
 [:vhs:]: https://asciinema.org/a/334731

@@ -24,15 +24,6 @@ array.reject(x, v => v % 2 === 0);
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 - [iterable_filter: PHP](https://www.php.net/manual/en/function.iterable-filter.php)
 
-[map]: https://github.com/nodef/extra-iterable/wiki/map
-[filter]: https://github.com/nodef/extra-iterable/wiki/filter
-[reduce]: https://github.com/nodef/extra-iterable/wiki/reduce
-[accumulate]: https://github.com/nodef/extra-iterable/wiki/accumulate
-[:running:]: https://npm.runkit.com/@extra-iterable/reject
-[:package:]: https://www.npmjs.com/package/@extra-iterable/reject
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/reject.min
-[:ledger:]: https://unpkg.com/@extra-iterable/reject/
-[reject]: https://github.com/nodef/extra-iterable/wiki/reject
 [:vhs:]: https://asciinema.org/a/339802
 [:running:]: https://npm.runkit.com/@extra-array/reject
 [:package:]: https://www.npmjs.com/package/@extra-array/reject

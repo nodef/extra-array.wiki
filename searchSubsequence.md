@@ -32,17 +32,6 @@ array.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[isPrefix]: https://github.com/nodef/extra-iterable/wiki/isPrefix
-[isInfix]: https://github.com/nodef/extra-iterable/wiki/isInfix
-[isSuffix]: https://github.com/nodef/extra-iterable/wiki/isSuffix
-[isSubsequence]: https://github.com/nodef/extra-iterable/wiki/isSubsequence
-[:running:]: https://npm.runkit.com/@extra-iterable/search-subsequence
-[:package:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/search-subsequence.min
-[:ledger:]: https://unpkg.com/@extra-iterable/search-subsequence/
-[search]: https://github.com/nodef/extra-iterable/wiki/search
-[scan]: https://github.com/nodef/extra-iterable/wiki/scan
-[find]: https://github.com/nodef/extra-iterable/wiki/find
 [:vhs:]: https://asciinema.org/a/339819
 [:running:]: https://npm.runkit.com/@extra-array/search-subsequence
 [:package:]: https://www.npmjs.com/package/@extra-array/search-subsequence

@@ -1,5 +1,4 @@
 Produces accumulating values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Alternatives: [accumulate], [accumulate$].<br>
 > Similar: [map], [filter], [reduce], [accumulate].
 
 ```javascript
@@ -30,7 +29,6 @@ array.accumulate(x, (acc, v) => acc+v, 100);
 [:moon:]: https://www.npmjs.com/package/@extra-array/accumulate.min
 [:ledger:]: https://unpkg.com/@extra-array/accumulate/
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
-[accumulate$]: https://github.com/nodef/extra-array/wiki/accumulate$
 [map]: https://github.com/nodef/extra-array/wiki/map
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce

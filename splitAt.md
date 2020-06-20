@@ -27,14 +27,6 @@ array.splitAt(x, [0, 1, 3, 4]);
 - [String.Split: C#](https://docs.microsoft.com/en-us/dotnet/api/system.string.split?view=netcore-3.1)
 - [explode: PHP](https://www.php.net/manual/en/function.explode.php)
 
-[cut]: https://github.com/nodef/extra-iterable/wiki/cut
-[split]: https://github.com/nodef/extra-iterable/wiki/split
-[splitAt]: https://github.com/nodef/extra-iterable/wiki/splitAt
-[group]: https://github.com/nodef/extra-iterable/wiki/group
-[:running:]: https://npm.runkit.com/@extra-iterable/split-at
-[:package:]: https://www.npmjs.com/package/@extra-iterable/split-at
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/split-at.min
-[:ledger:]: https://unpkg.com/@extra-iterable/split-at/
 [:vhs:]: https://asciinema.org/a/339831
 [:running:]: https://npm.runkit.com/@extra-array/split-at
 [:package:]: https://www.npmjs.com/package/@extra-array/split-at

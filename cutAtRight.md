@@ -24,18 +24,6 @@ array.cutAtRight(x, [0, 4]);
 - [Data.List.splitAt: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
 - [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
 
-[left]: https://github.com/nodef/extra-iterable/wiki/cut
-[right]: https://github.com/nodef/extra-iterable/wiki/cutRight
-[cut]: https://github.com/nodef/extra-iterable/wiki/cut
-[cutRight]: https://github.com/nodef/extra-iterable/wiki/cutRight
-[split]: https://github.com/nodef/extra-iterable/wiki/split
-[:running:]: https://npm.runkit.com/@extra-iterable/cut-at-right
-[:package:]: https://www.npmjs.com/package/@extra-iterable/cut-at-right
-[:moon:]: https://www.npmjs.com/package/@extra-iterable/cut-at-right.min
-[:ledger:]: https://unpkg.com/@extra-iterable/cut-at-right/
-[cutAt]: https://github.com/nodef/extra-iterable/wiki/cutAt
-[cutAtRight]: https://github.com/nodef/extra-iterable/wiki/cutAtRight
-[group]: https://github.com/nodef/extra-iterable/wiki/group
 [:vhs:]: https://asciinema.org/a/339732
 [:running:]: https://npm.runkit.com/@extra-array/cut-at-right
 [:package:]: https://www.npmjs.com/package/@extra-array/cut-at-right
