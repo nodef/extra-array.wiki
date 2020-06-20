@@ -34,3 +34,5 @@ array.split(x, v => v % 2 === 0);
 [cut]: https://github.com/nodef/extra-array/wiki/cut
 [split]: https://github.com/nodef/extra-array/wiki/split
 [:vhs:]: https://asciinema.org/a/332137
+[splitAt]: https://github.com/nodef/extra-array/wiki/splitAt
+[group]: https://github.com/nodef/extra-array/wiki/group

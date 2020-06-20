@@ -28,3 +28,5 @@ array.join(x, ' : ');
 [:moon:]: https://www.npmjs.com/package/@extra-array/join.min
 [:ledger:]: https://unpkg.com/@extra-array/join/
 [:vhs:]: https://asciinema.org/a/332086
+[concat]: https://github.com/nodef/extra-array/wiki/concat
+[join]: https://github.com/nodef/extra-array/wiki/join

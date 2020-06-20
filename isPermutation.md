@@ -40,3 +40,8 @@ array.isPermutation(x, [3, -1, -2, 4], null, v => Math.abs(v));
 [isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
 [:ledger:]: https://unpkg.com/@extra-array/is-permutation/
 [:vhs:]: https://asciinema.org/a/332080
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
+[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
+[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence

@@ -34,3 +34,4 @@ array.map(x, v => v * 2);
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
 [:vhs:]: https://asciinema.org/a/332094
+[reject]: https://github.com/nodef/extra-array/wiki/reject

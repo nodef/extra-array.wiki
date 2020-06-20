@@ -33,3 +33,4 @@ array.from$(x);
 [:package:]: https://www.npmjs.com/package/@extra-array/from-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/from-update.min
 [:ledger:]: https://unpkg.com/@extra-array/from-update/
+[from$]: https://github.com/nodef/extra-array/wiki/from$

@@ -36,3 +36,4 @@ x;
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
 [:vhs:]: https://asciinema.org/a/332093
+[reject]: https://github.com/nodef/extra-array/wiki/reject

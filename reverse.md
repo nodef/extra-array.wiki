@@ -29,3 +29,6 @@ array.reverse(x);
 [reverse]: https://github.com/nodef/extra-array/wiki/reverse
 [reverse$]: https://github.com/nodef/extra-array/wiki/reverse$
 [:vhs:]: https://asciinema.org/a/332117
+[repeat]: https://github.com/nodef/extra-array/wiki/repeat
+[cycle]: https://github.com/nodef/extra-array/wiki/cycle
+[rotate]: https://github.com/nodef/extra-array/wiki/rotate

@@ -33,3 +33,5 @@ array.dropWhile(x, v => v < 4);
 [:moon:]: https://www.npmjs.com/package/@extra-array/drop-while.min
 [:ledger:]: https://unpkg.com/@extra-array/drop-while/
 [:vhs:]: https://asciinema.org/a/332040
+[dropRight]: https://github.com/nodef/extra-array/wiki/dropRight
+[dropWhileRight]: https://github.com/nodef/extra-array/wiki/dropWhileRight

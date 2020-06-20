@@ -30,3 +30,7 @@ x;
 [:package:]: https://www.npmjs.com/package/@extra-array/remove-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/remove-update.min
 [:ledger:]: https://unpkg.com/@extra-array/remove-update/
+[remove]: https://github.com/nodef/extra-array/wiki/remove
+[remove$]: https://github.com/nodef/extra-array/wiki/remove$
+[get]: https://github.com/nodef/extra-array/wiki/get
+[set]: https://github.com/nodef/extra-array/wiki/set

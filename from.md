@@ -29,3 +29,4 @@ array.from(x);
 [:moon:]: https://www.npmjs.com/package/@extra-array/from.min
 [:ledger:]: https://unpkg.com/@extra-array/from/
 [:vhs:]: https://asciinema.org/a/332054
+[from$]: https://github.com/nodef/extra-array/wiki/from$

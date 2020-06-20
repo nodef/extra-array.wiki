@@ -43,3 +43,7 @@ array.symmetricDifference(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/symmetric-difference
 [:moon:]: https://www.npmjs.com/package/@extra-array/symmetric-difference.min
 [:ledger:]: https://unpkg.com/@extra-array/symmetric-difference/
+[union]: https://github.com/nodef/extra-array/wiki/union
+[intersection]: https://github.com/nodef/extra-array/wiki/intersection
+[difference]: https://github.com/nodef/extra-array/wiki/difference
+[symmetricDifference]: https://github.com/nodef/extra-array/wiki/symmetricDifference

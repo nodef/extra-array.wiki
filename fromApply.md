@@ -30,3 +30,4 @@ array.fromApply(v => v*2, 2, 4);
 [:moon:]: https://www.npmjs.com/package/@extra-array/from-apply.min
 [:ledger:]: https://unpkg.com/@extra-array/from-apply/
 [:vhs:]: https://asciinema.org/a/332055
+[from$]: https://github.com/nodef/extra-array/wiki/from$

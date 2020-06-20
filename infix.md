@@ -30,3 +30,4 @@ array.infix(x, 1, 0.5);
 [isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
 [:ledger:]: https://unpkg.com/@extra-array/infix/
 [:vhs:]: https://asciinema.org/a/332066
+[searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix

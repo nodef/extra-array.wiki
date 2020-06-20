@@ -38,3 +38,9 @@ array.searchValue(x, 2, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/search-value
 [:moon:]: https://www.npmjs.com/package/@extra-array/search-value.min
 [:ledger:]: https://unpkg.com/@extra-array/search-value/
+[searchValue]: https://github.com/nodef/extra-array/wiki/searchValue
+[searchValueRight]: https://github.com/nodef/extra-array/wiki/searchValueRight
+[searchValueAll]: https://github.com/nodef/extra-array/wiki/searchValueAll
+[search]: https://github.com/nodef/extra-array/wiki/search
+[scan]: https://github.com/nodef/extra-array/wiki/scan
+[find]: https://github.com/nodef/extra-array/wiki/find

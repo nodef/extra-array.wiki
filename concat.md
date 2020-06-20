@@ -31,3 +31,4 @@ array.concat(x, y, y);
 [concat]: https://github.com/nodef/extra-array/wiki/concat
 [concat$]: https://github.com/nodef/extra-array/wiki/concat$
 [:vhs:]: https://asciinema.org/a/332028
+[join]: https://github.com/nodef/extra-array/wiki/join

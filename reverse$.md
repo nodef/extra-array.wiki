@@ -33,3 +33,6 @@ x;
 [:package:]: https://www.npmjs.com/package/@extra-array/reverse-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/reverse-update.min
 [:ledger:]: https://unpkg.com/@extra-array/reverse-update/
+[repeat]: https://github.com/nodef/extra-array/wiki/repeat
+[cycle]: https://github.com/nodef/extra-array/wiki/cycle
+[rotate]: https://github.com/nodef/extra-array/wiki/rotate

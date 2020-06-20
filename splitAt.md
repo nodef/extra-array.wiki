@@ -32,3 +32,7 @@ array.splitAt(x, [0, 1, 3, 4]);
 [:package:]: https://www.npmjs.com/package/@extra-array/split-at
 [:moon:]: https://www.npmjs.com/package/@extra-array/split-at.min
 [:ledger:]: https://unpkg.com/@extra-array/split-at/
+[split]: https://github.com/nodef/extra-array/wiki/split
+[splitAt]: https://github.com/nodef/extra-array/wiki/splitAt
+[cut]: https://github.com/nodef/extra-array/wiki/cut
+[group]: https://github.com/nodef/extra-array/wiki/group

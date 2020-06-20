@@ -34,3 +34,4 @@ const array = require('extra-array');
 [isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
 [:ledger:]: https://unpkg.com/@extra-array/subsequences/
 [:vhs:]: https://asciinema.org/a/332139
+[searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence

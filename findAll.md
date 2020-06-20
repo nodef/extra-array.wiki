@@ -50,3 +50,8 @@ array.findAll(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-array/find-all
 [:moon:]: https://www.npmjs.com/package/@extra-array/find-all.min
 [:ledger:]: https://unpkg.com/@extra-array/find-all/
+[find]: https://github.com/nodef/extra-array/wiki/find
+[findRight]: https://github.com/nodef/extra-array/wiki/findRight
+[findAll]: https://github.com/nodef/extra-array/wiki/findAll
+[search]: https://github.com/nodef/extra-array/wiki/search
+[scan]: https://github.com/nodef/extra-array/wiki/scan

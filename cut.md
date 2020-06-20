@@ -32,3 +32,4 @@ array.cut(x, [0, 4]);
 [cutRight]: https://github.com/nodef/extra-array/wiki/cutRight
 [split]: https://github.com/nodef/extra-array/wiki/split
 [:vhs:]: https://asciinema.org/a/332035
+[group]: https://github.com/nodef/extra-array/wiki/group

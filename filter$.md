@@ -51,3 +51,5 @@ array.filter$(x, v => v % 2 === 0);
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
 [:vhs:]: https://asciinema.org/a/332045
+[filterAt]: https://github.com/nodef/extra-array/wiki/filterAt
+[reject]: https://github.com/nodef/extra-array/wiki/reject

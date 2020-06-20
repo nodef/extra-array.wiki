@@ -33,3 +33,6 @@ array.find(x, v => v % 2 == 1);
 [findRight]: https://github.com/nodef/extra-array/wiki/findRight
 [findIndex]: https://github.com/nodef/extra-array/wiki/findIndex
 [:vhs:]: https://asciinema.org/a/332047
+[findAll]: https://github.com/nodef/extra-array/wiki/findAll
+[search]: https://github.com/nodef/extra-array/wiki/search
+[scan]: https://github.com/nodef/extra-array/wiki/scan

@@ -29,3 +29,8 @@ array.dropRight(x, 3);
 [:package:]: https://www.npmjs.com/package/@extra-array/drop-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/drop-right.min
 [:ledger:]: https://unpkg.com/@extra-array/drop-right/
+[drop]: https://github.com/nodef/extra-array/wiki/drop
+[dropRight]: https://github.com/nodef/extra-array/wiki/dropRight
+[dropWhile]: https://github.com/nodef/extra-array/wiki/dropWhile
+[dropWhileRight]: https://github.com/nodef/extra-array/wiki/dropWhileRight
+[take]: https://github.com/nodef/extra-array/wiki/take

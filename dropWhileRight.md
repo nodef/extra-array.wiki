@@ -29,3 +29,8 @@ array.dropWhileRight(x, v => v >= 4);
 [:package:]: https://www.npmjs.com/package/@extra-array/drop-while-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/drop-while-right.min
 [:ledger:]: https://unpkg.com/@extra-array/drop-while-right/
+[drop]: https://github.com/nodef/extra-array/wiki/drop
+[dropRight]: https://github.com/nodef/extra-array/wiki/dropRight
+[dropWhile]: https://github.com/nodef/extra-array/wiki/dropWhile
+[dropWhileRight]: https://github.com/nodef/extra-array/wiki/dropWhileRight
+[take]: https://github.com/nodef/extra-array/wiki/take

@@ -54,3 +54,4 @@ array.union$(x, y, null, v => Math.abs(v));
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
 [:vhs:]: https://asciinema.org/a/332147
+[symmetricDifference]: https://github.com/nodef/extra-array/wiki/symmetricDifference

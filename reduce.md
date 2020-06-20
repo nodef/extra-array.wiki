@@ -37,3 +37,4 @@ array.reduce(x, (acc, v) => acc+v, 100);
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
 [:vhs:]: https://asciinema.org/a/332114
+[reject]: https://github.com/nodef/extra-array/wiki/reject

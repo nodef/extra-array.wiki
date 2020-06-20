@@ -37,3 +37,4 @@ array.partitionAs(x, v => v % 3);
 [partitionAs]: https://github.com/nodef/extra-array/wiki/partitionAs
 [group]: https://github.com/nodef/extra-array/wiki/group
 [:vhs:]: https://asciinema.org/a/332103
+[count]: https://github.com/nodef/extra-array/wiki/count

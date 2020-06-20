@@ -39,3 +39,5 @@ array.search(x, 2, null, v => Math.abs(v));
 [searchRight]: https://github.com/nodef/extra-array/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-array/wiki/searchAll
 [:vhs:]: https://asciinema.org/a/332122
+[scan]: https://github.com/nodef/extra-array/wiki/scan
+[find]: https://github.com/nodef/extra-array/wiki/find

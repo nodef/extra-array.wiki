@@ -34,3 +34,6 @@ array.rotate(x, -1);
 [rotate]: https://github.com/nodef/extra-array/wiki/rotate
 [rotate$]: https://github.com/nodef/extra-array/wiki/rotate$
 [:vhs:]: https://asciinema.org/a/332121
+[repeat]: https://github.com/nodef/extra-array/wiki/repeat
+[cycle]: https://github.com/nodef/extra-array/wiki/cycle
+[reverse]: https://github.com/nodef/extra-array/wiki/reverse

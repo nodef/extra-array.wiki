@@ -37,3 +37,9 @@ array.searchValueRight(x, 2, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/search-value-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/search-value-right.min
 [:ledger:]: https://unpkg.com/@extra-array/search-value-right/
+[searchValue]: https://github.com/nodef/extra-array/wiki/searchValue
+[searchValueRight]: https://github.com/nodef/extra-array/wiki/searchValueRight
+[searchValueAll]: https://github.com/nodef/extra-array/wiki/searchValueAll
+[search]: https://github.com/nodef/extra-array/wiki/search
+[scan]: https://github.com/nodef/extra-array/wiki/scan
+[find]: https://github.com/nodef/extra-array/wiki/find

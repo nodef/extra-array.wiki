@@ -34,3 +34,5 @@ array.take(x, 3);
 [:moon:]: https://www.npmjs.com/package/@extra-array/take.min
 [:ledger:]: https://unpkg.com/@extra-array/take/
 [:vhs:]: https://asciinema.org/a/332145
+[takeRight]: https://github.com/nodef/extra-array/wiki/takeRight
+[takeWhileRight]: https://github.com/nodef/extra-array/wiki/takeWhileRight

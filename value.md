@@ -30,3 +30,4 @@ array.value(x, 0.5);
 [values]: https://github.com/nodef/extra-array/wiki/values
 [isValue]: https://github.com/nodef/extra-array/wiki/isValue
 [:vhs:]: https://asciinema.org/a/332152
+[searchValue]: https://github.com/nodef/extra-array/wiki/searchValue

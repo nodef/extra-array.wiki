@@ -42,3 +42,8 @@ array.isPrefix(x, [-1, -2], null, v => Math.abs(v));
 [isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
 [:ledger:]: https://unpkg.com/@extra-array/is-prefix/
 [:vhs:]: https://asciinema.org/a/332081
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
+[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
+[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

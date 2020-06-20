@@ -35,3 +35,5 @@ array.group(x, null, v => Math.abs(v));
 [group]: https://github.com/nodef/extra-array/wiki/group
 [partition]: https://github.com/nodef/extra-array/wiki/partition
 [:vhs:]: https://asciinema.org/a/332060
+[cut]: https://github.com/nodef/extra-array/wiki/cut
+[split]: https://github.com/nodef/extra-array/wiki/split

@@ -33,3 +33,4 @@ array.count(x, v => v % 2 === 0);
 [count]: https://github.com/nodef/extra-array/wiki/count
 [countAs]: https://github.com/nodef/extra-array/wiki/countAs
 [:vhs:]: https://asciinema.org/a/332033
+[partition]: https://github.com/nodef/extra-array/wiki/partition

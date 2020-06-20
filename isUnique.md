@@ -35,3 +35,6 @@ array.isUnique(x, null, v => Math.abs(v));
 [:moon:]: https://www.npmjs.com/package/@extra-array/is-unique.min
 [:ledger:]: https://unpkg.com/@extra-array/is-unique/
 [:vhs:]: https://asciinema.org/a/332084
+[isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
+[isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
+[intersection]: https://github.com/nodef/extra-array/wiki/intersection

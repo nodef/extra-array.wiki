@@ -29,3 +29,9 @@ array.cutAt(x, [0, 4]);
 [:package:]: https://www.npmjs.com/package/@extra-array/cut-at
 [:moon:]: https://www.npmjs.com/package/@extra-array/cut-at.min
 [:ledger:]: https://unpkg.com/@extra-array/cut-at/
+[cut]: https://github.com/nodef/extra-array/wiki/cut
+[cutRight]: https://github.com/nodef/extra-array/wiki/cutRight
+[cutAt]: https://github.com/nodef/extra-array/wiki/cutAt
+[cutAtRight]: https://github.com/nodef/extra-array/wiki/cutAtRight
+[split]: https://github.com/nodef/extra-array/wiki/split
+[group]: https://github.com/nodef/extra-array/wiki/group

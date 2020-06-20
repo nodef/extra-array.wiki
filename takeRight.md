@@ -29,3 +29,8 @@ array.takeRight(x, 3);
 [:package:]: https://www.npmjs.com/package/@extra-array/take-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/take-right.min
 [:ledger:]: https://unpkg.com/@extra-array/take-right/
+[take]: https://github.com/nodef/extra-array/wiki/take
+[takeRight]: https://github.com/nodef/extra-array/wiki/takeRight
+[takeWhile]: https://github.com/nodef/extra-array/wiki/takeWhile
+[takeWhileRight]: https://github.com/nodef/extra-array/wiki/takeWhileRight
+[drop]: https://github.com/nodef/extra-array/wiki/drop

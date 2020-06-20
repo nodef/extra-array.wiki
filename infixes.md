@@ -29,3 +29,4 @@ const array = require('extra-array');
 [isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
 [:ledger:]: https://unpkg.com/@extra-array/infixes/
 [:vhs:]: https://asciinema.org/a/332067
+[searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix

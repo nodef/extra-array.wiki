@@ -37,3 +37,12 @@ array.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/search-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-array/search-subsequence.min
 [:ledger:]: https://unpkg.com/@extra-array/search-subsequence/
+[subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
+[subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
+[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
+[searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
+[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
+[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

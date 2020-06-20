@@ -37,3 +37,9 @@ array.isValue(x, 3, null, v => Math.abs(v));
 [isValue]: https://github.com/nodef/extra-array/wiki/isValue
 [:ledger:]: https://unpkg.com/@extra-array/is-value/
 [:vhs:]: https://asciinema.org/a/332085
+[searchValue]: https://github.com/nodef/extra-array/wiki/searchValue
+[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
+[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
+[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
+[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

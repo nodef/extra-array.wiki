@@ -29,3 +29,8 @@ array.takeWhileRight(x, v => v >= 4);
 [:package:]: https://www.npmjs.com/package/@extra-array/take-while-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/take-while-right.min
 [:ledger:]: https://unpkg.com/@extra-array/take-while-right/
+[take]: https://github.com/nodef/extra-array/wiki/take
+[takeRight]: https://github.com/nodef/extra-array/wiki/takeRight
+[takeWhile]: https://github.com/nodef/extra-array/wiki/takeWhile
+[takeWhileRight]: https://github.com/nodef/extra-array/wiki/takeWhileRight
+[drop]: https://github.com/nodef/extra-array/wiki/drop

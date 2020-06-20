@@ -33,3 +33,4 @@ array.partition(x, v => v % 2 == 1);
 [partitionAs]: https://github.com/nodef/extra-array/wiki/partitionAs
 [group]: https://github.com/nodef/extra-array/wiki/group
 [:vhs:]: https://asciinema.org/a/332102
+[count]: https://github.com/nodef/extra-array/wiki/count

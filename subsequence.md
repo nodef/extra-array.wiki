@@ -37,3 +37,4 @@ array.subsequence(x, 2, 0.3);
 [isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
 [:ledger:]: https://unpkg.com/@extra-array/subsequence/
 [:vhs:]: https://asciinema.org/a/332138
+[searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence

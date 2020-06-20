@@ -34,3 +34,10 @@ array.scanUntilRight(x, v => v % 6 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-array/scan-until-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/scan-until-right.min
 [:ledger:]: https://unpkg.com/@extra-array/scan-until-right/
+[scanWhile]: https://github.com/nodef/extra-array/wiki/scanWhile
+[scanWhileRight]: https://github.com/nodef/extra-array/wiki/scanWhileRight
+[scanUntil]: https://github.com/nodef/extra-array/wiki/scanUntil
+[scanUntilRight]: https://github.com/nodef/extra-array/wiki/scanUntilRight
+[search]: https://github.com/nodef/extra-array/wiki/search
+[scan]: https://github.com/nodef/extra-array/wiki/scan
+[find]: https://github.com/nodef/extra-array/wiki/find

@@ -33,3 +33,5 @@ array.drop(x, 3);
 [:moon:]: https://www.npmjs.com/package/@extra-array/drop.min
 [:ledger:]: https://unpkg.com/@extra-array/drop/
 [:vhs:]: https://asciinema.org/a/332039
+[dropRight]: https://github.com/nodef/extra-array/wiki/dropRight
+[dropWhileRight]: https://github.com/nodef/extra-array/wiki/dropWhileRight

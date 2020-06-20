@@ -26,3 +26,4 @@ array.fromRange(0, 8, 2);
 [:moon:]: https://www.npmjs.com/package/@extra-array/from-range.min
 [:ledger:]: https://unpkg.com/@extra-array/from-range/
 [:vhs:]: https://asciinema.org/a/332057
+[from$]: https://github.com/nodef/extra-array/wiki/from$

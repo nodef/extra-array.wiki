@@ -38,3 +38,4 @@ array.set$(x, 3, 80);
 [set$]: https://github.com/nodef/extra-array/wiki/set$
 [get]: https://github.com/nodef/extra-array/wiki/get
 [:vhs:]: https://asciinema.org/a/332125
+[remove]: https://github.com/nodef/extra-array/wiki/remove

@@ -40,3 +40,9 @@ array.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
 [:ledger:]: https://unpkg.com/@extra-array/is-subsequence/
 [:vhs:]: https://asciinema.org/a/332082
+[searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
+[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
+[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

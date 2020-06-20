@@ -40,3 +40,9 @@ array.isInfix(x, [-2, -3], null, v => Math.abs(v));
 [isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
 [:ledger:]: https://unpkg.com/@extra-array/is-infix/
 [:vhs:]: https://asciinema.org/a/332079
+[searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix
+[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
+[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
+[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
+[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

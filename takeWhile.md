@@ -33,3 +33,5 @@ array.takeWhile(x, v => v < 4);
 [:moon:]: https://www.npmjs.com/package/@extra-array/take-while.min
 [:ledger:]: https://unpkg.com/@extra-array/take-while/
 [:vhs:]: https://asciinema.org/a/332146
+[takeRight]: https://github.com/nodef/extra-array/wiki/takeRight
+[takeWhileRight]: https://github.com/nodef/extra-array/wiki/takeWhileRight

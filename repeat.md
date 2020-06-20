@@ -30,3 +30,5 @@ array.repeat(x, 3);
 [repeat]: https://github.com/nodef/extra-array/wiki/repeat
 [cycle]: https://github.com/nodef/extra-array/wiki/cycle
 [:vhs:]: https://asciinema.org/a/332116
+[rotate]: https://github.com/nodef/extra-array/wiki/rotate
+[reverse]: https://github.com/nodef/extra-array/wiki/reverse

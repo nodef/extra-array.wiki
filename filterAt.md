@@ -29,3 +29,10 @@ array.filterAt(x, [1, 3]);
 [:package:]: https://www.npmjs.com/package/@extra-array/filter-at
 [:moon:]: https://www.npmjs.com/package/@extra-array/filter-at.min
 [:ledger:]: https://unpkg.com/@extra-array/filter-at/
+[filter]: https://github.com/nodef/extra-array/wiki/filter
+[filter$]: https://github.com/nodef/extra-array/wiki/filter$
+[filterAt]: https://github.com/nodef/extra-array/wiki/filterAt
+[map]: https://github.com/nodef/extra-array/wiki/map
+[reject]: https://github.com/nodef/extra-array/wiki/reject
+[reduce]: https://github.com/nodef/extra-array/wiki/reduce
+[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate

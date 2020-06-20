@@ -26,3 +26,7 @@ array.remove(x, 2);
 [:package:]: https://www.npmjs.com/package/@extra-array/remove
 [:moon:]: https://www.npmjs.com/package/@extra-array/remove.min
 [:ledger:]: https://unpkg.com/@extra-array/remove/
+[remove]: https://github.com/nodef/extra-array/wiki/remove
+[remove$]: https://github.com/nodef/extra-array/wiki/remove$
+[get]: https://github.com/nodef/extra-array/wiki/get
+[set]: https://github.com/nodef/extra-array/wiki/set

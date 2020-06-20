@@ -30,3 +30,10 @@ array.reject(x, v => v % 2 === 0);
 [:package:]: https://www.npmjs.com/package/@extra-array/reject
 [:moon:]: https://www.npmjs.com/package/@extra-array/reject.min
 [:ledger:]: https://unpkg.com/@extra-array/reject/
+[reject]: https://github.com/nodef/extra-array/wiki/reject
+[reject$]: https://github.com/nodef/extra-array/wiki/reject$
+[rejectAt]: https://github.com/nodef/extra-array/wiki/rejectAt
+[map]: https://github.com/nodef/extra-array/wiki/map
+[filter]: https://github.com/nodef/extra-array/wiki/filter
+[reduce]: https://github.com/nodef/extra-array/wiki/reduce
+[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
