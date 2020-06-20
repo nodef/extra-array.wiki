@@ -9,13 +9,13 @@ array.takeRight(x, [n]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.takeRight(x, 2)];
+array.takeRight(x, 2);
 // [ 4, 5 ]
 
-[...iterable.takeRight(x, 3)];
+array.takeRight(x, 3);
 // [ 3, 4, 5 ]
 ```
 

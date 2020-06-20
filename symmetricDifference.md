@@ -11,24 +11,24 @@ array.symmetricDifference(x, y, [fc], [fm]);
 > :stopwatch: Compare function => O(n²).
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
 var y = [3, 4, 5];
-[...iterable.symmetricDifference(x, y)];
+array.symmetricDifference(x, y);
 // [ 1, 2, 5 ]
 
 var y = [-3, -4, -5];
-[...iterable.symmetricDifference(x, y)];
+array.symmetricDifference(x, y);
 // [
 //    1,  2,  3, 4,
 //   -3, -4, -5
 // ]
 
-[...iterable.symmetricDifference(x, y, (a, b) => Math.abs(a) - Math.abs(b))];
+array.symmetricDifference(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // [ 1, 2, -5 ]
 
-[...iterable.symmetricDifference(x, y, null, v => Math.abs(v))];
+array.symmetricDifference(x, y, null, v => Math.abs(v));
 // [ 1, 2, -5 ]
 ```
 
