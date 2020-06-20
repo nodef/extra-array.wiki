@@ -4,7 +4,7 @@ Breaks iterable considering indices as separator. [:running:] [:vhs:] [:package:
 
 ```javascript
 array.splitAt(x, is);
-// x:  an iterable
+// x:  an array
 // is: indices (sorted)
 ```
 

@@ -4,7 +4,7 @@ Finds first index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 
 ```javascript
 array.searchValue(x, v, [fc], [fm]);
-// x:  an iterable
+// x:  an array
 // v:  search value
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
