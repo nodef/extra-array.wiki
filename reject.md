@@ -8,13 +8,13 @@ array.reject(x, ft);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.reject(x, v => v % 2 === 1)];
+array.reject(x, v => v % 2 === 1);
 // [ 2, 4 ]
 
-[...iterable.reject(x, v => v % 2 === 0)];
+array.reject(x, v => v % 2 === 0);
 // [ 1, 3, 5 ]
 ```
 

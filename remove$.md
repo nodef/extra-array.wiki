@@ -9,10 +9,13 @@ array.remove$(x, i);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.remove(x, 2)];
+array.remove$(x, 2);
+// [ 1, 2, 4, 5 ]
+
+x;
 // [ 1, 2, 4, 5 ]
 ```
 

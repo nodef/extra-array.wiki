@@ -10,7 +10,7 @@ array.from$(x);
 const array = require('extra-array');
 
 var x = [1, 2].values();
-array.from(x);
+array.from$(x);
 // [ 1, 2 ]
 ```
 

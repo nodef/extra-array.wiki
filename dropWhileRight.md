@@ -9,13 +9,13 @@ array.dropWhileRight(x, ft);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.dropWhileRight(x, v => v >= 3)];
+array.dropWhileRight(x, v => v >= 3);
 // [ 1, 2 ]
 
-[...iterable.dropWhileRight(x, v => v >= 4)];
+array.dropWhileRight(x, v => v >= 4);
 // [ 1, 2, 3 ]
 ```
 

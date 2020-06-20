@@ -11,19 +11,19 @@ array.searchSubsequence(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
-iterable.searchSubsequence(x, [2, 4]);
+array.searchSubsequence(x, [2, 4]);
 // 1
 
-iterable.searchSubsequence(x, [-2, -4]);
+array.searchSubsequence(x, [-2, -4]);
 // -1
 
-iterable.searchSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
+array.searchSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // 1
 
-iterable.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
+array.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 // 1
 ```
 

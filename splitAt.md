@@ -9,14 +9,14 @@ array.splitAt(x, is);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 2, 3, 5, 4, 4, 7];
-[...iterable.splitAt(x, [1, 2, 5, 6])];
+array.splitAt(x, [1, 2, 5, 6]);
 // [ [ 1 ], [ 3, 5 ], [ 7 ] ]
 
 var x = [2, 4, 5, 6, 8];
-[...iterable.splitAt(x, [0, 1, 3, 4])];
+array.splitAt(x, [0, 1, 3, 4]);
 // [ [ 5 ] ]
 ```
 

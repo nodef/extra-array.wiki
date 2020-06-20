@@ -13,8 +13,8 @@ const array = require('extra-array');
 array.last([1, 2, 3]);
 // 3
 
-array.last([]);
-// undefined
+array.last([], -1);
+// -1
 ```
 
 ### references

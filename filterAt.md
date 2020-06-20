@@ -10,13 +10,13 @@ array.filterAt(x, is);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [2, 4, 6, 8];
-[...iterable.filterAt(x, [1, 2])];
+array.filterAt(x, [1, 2]);
 // [ 4, 6 ]
 
-[...iterable.filterAt(x, [1, 3])];
+array.filterAt(x, [1, 3]);
 // [ 4, 8 ]
 ```
 

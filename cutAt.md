@@ -9,13 +9,13 @@ array.cutAt(x, is);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.cutAt(x, [1, 3])];
+array.cutAt(x, [1, 3]);
 // [ [ 1 ], [ 2, 3 ], [ 4, 5 ] ]
 
-[...iterable.cutAt(x, [0, 4])];
+array.cutAt(x, [0, 4]);
 // [ [], [ 1, 2, 3, 4 ], [ 5 ] ]
 ```
 

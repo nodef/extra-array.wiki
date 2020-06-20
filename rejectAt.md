@@ -10,13 +10,13 @@ array.rejectAt(x, is);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [2, 4, 6, 8];
-[...iterable.rejectAt(x, [1, 2])];
+array.rejectAt(x, [1, 2]);
 // [ 2, 8 ]
 
-[...iterable.rejectAt(x, [1, 3])];
+array.rejectAt(x, [1, 3]);
 // [ 2, 6 ]
 ```
 

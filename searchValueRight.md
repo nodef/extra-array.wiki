@@ -12,17 +12,17 @@ array.searchValueRight(x, v, [fc], [fm]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 3, 2, 5];
-iterable.searchValueRight(x, 2);
+array.searchValueRight(x, 2);
 // 3              ^
 
 var x = [1, 2, 3, -2, 5];
-iterable.searchValueRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
+array.searchValueRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 // 3               ^
 
-iterable.searchValueRight(x, 2, null, v => Math.abs(v));
+array.searchValueRight(x, 2, null, v => Math.abs(v));
 // 3               ^
 ```
 

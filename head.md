@@ -13,8 +13,8 @@ const array = require('extra-array');
 array.head([1, 2, 3]);
 // 1
 
-array.head([]);
-// undefined
+array.head([], -1);
+// -1
 ```
 
 ### references

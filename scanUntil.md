@@ -10,16 +10,16 @@ array.scanUntil(x, ft);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 1, 2, 2, 3, 3, 4, 4];
-iterable.scanUntil(x, v => v % 2 === 0);
+array.scanUntil(x, v => v % 2 === 0);
 // 2           ^
 
-iterable.scanUntil(x, v => v % 3 === 0);
+array.scanUntil(x, v => v % 3 === 0);
 // 4                 ^
 
-iterable.scanUntil(x, v => v % 6 === 0);
+array.scanUntil(x, v => v % 6 === 0);
 // 8                            ^
 ```
 

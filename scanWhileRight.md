@@ -10,16 +10,16 @@ array.scanWhileRight(x, ft);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 1, 2, 2, 3, 3, 4, 4];
-iterable.scanWhileRight(x, v => v % 3 !== 0);
+array.scanWhileRight(x, v => v % 3 !== 0);
 // 6                       ^
 
-iterable.scanWhileRight(x, v => v % 2 !== 0);
+array.scanWhileRight(x, v => v % 2 !== 0);
 // 8                            ^
 
-iterable.scanWhileRight(x, v => v % 6 !== 0);
+array.scanWhileRight(x, v => v % 6 !== 0);
 // 0    ^
 ```
 

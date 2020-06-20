@@ -9,13 +9,13 @@ array.dropRight(x, [n]);
 ```
 
 ```javascript
-const iterable = require('extra-iterable');
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-[...iterable.dropRight(x, 2)];
+array.dropRight(x, 2);
 // [ 1, 2, 3 ]
 
-[...iterable.dropRight(x, 3)];
+array.dropRight(x, 3);
 // [ 1, 2 ]
 ```
 

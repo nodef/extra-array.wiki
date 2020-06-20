@@ -15,13 +15,13 @@ const array = require('extra-array');
 
 var x = [1, 2, -3, -4];
 array.max(x);
-// 2
+// [ 1, 2 ]
 
 array.max(x, (a, b) => Math.abs(a) - Math.abs(b));
-// -4
+// [ 3, -4 ]
 
 array.max(x, null, v => Math.abs(v));
-// -4
+// [ 3, -4 ]
 ```
 
 ### references
