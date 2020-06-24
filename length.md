@@ -5,7 +5,7 @@ Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 array.length(x, [i], [I]);
 // x: an array
 // i: start index (-ve: from right) (0)
-// I: end index (-ve: from right) (end)
+// I: end index (-ve: from right) (X)
 ```
 
 ```javascript
