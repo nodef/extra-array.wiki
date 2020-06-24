@@ -1,9 +1,9 @@
-Copies part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Moves part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [moveWithin], [moveWithin$].<br>
 > Similar: [copy], [copyWithin], [moveWithin].
 
 ```javascript
-array.copyWithin(x, [j], [i], [I]);
+array.moveWithin(x, [j], [i], [I]);
 // x: an array
 // j: write index (0)
 // i: read start index (0)
@@ -27,3 +27,12 @@ array.moveWithin(x, 6, 3, 5);
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 - [array-move: @sindresorhus](https://www.npmjs.com/package/array-move)
 
+[moveWithin]: https://github.com/nodef/extra-array/wiki/moveWithin
+[moveWithin$]: https://github.com/nodef/extra-array/wiki/moveWithin$
+[copy]: https://github.com/nodef/extra-array/wiki/copy
+[copyWithin]: https://github.com/nodef/extra-array/wiki/copyWithin
+[:running:]: https://npm.runkit.com/@extra-array/move-within
+[:vhs:]: https://asciinema.org/a/342304
+[:package:]: https://www.npmjs.com/package/@extra-array/move-within
+[:moon:]: https://www.npmjs.com/package/@extra-array/move-within.min
+[:ledger:]: https://unpkg.com/@extra-array/move-within/

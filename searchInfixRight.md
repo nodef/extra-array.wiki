@@ -39,3 +39,11 @@ array.searchInfixRight(x, y, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/search-infix-right
 [:moon:]: https://www.npmjs.com/package/@extra-array/search-infix-right.min
 [:ledger:]: https://unpkg.com/@extra-array/search-infix-right/
+[searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix
+[searchInfixRight]: https://github.com/nodef/extra-array/wiki/searchInfixRight
+[searchInfixAll]: https://github.com/nodef/extra-array/wiki/searchInfixAll
+[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[search]: https://github.com/nodef/extra-array/wiki/search
+[scan]: https://github.com/nodef/extra-array/wiki/scan
+[find]: https://github.com/nodef/extra-array/wiki/find
+[:vhs:]: https://asciinema.org/a/342307

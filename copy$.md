@@ -49,3 +49,4 @@ array.copy$(x, y, 1, 1, 2);
 [copy$]: https://github.com/nodef/extra-array/wiki/copy$
 [copyWithin]: https://github.com/nodef/extra-array/wiki/copyWithin
 [:vhs:]: https://asciinema.org/a/332029
+[moveWithin]: https://github.com/nodef/extra-array/wiki/moveWithin
