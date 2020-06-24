@@ -29,4 +29,5 @@ array.moveWithin$(x, 6, 3, 5);
 
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+- [array-move: @sindresorhus](https://www.npmjs.com/package/array-move)
 
