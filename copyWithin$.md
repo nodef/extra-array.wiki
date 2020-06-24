@@ -1,6 +1,6 @@
 Copies part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [copyWithin], [copyWithin$].<br>
-> Similar: [copy], [copyWithin].
+> Similar: [copy], [copyWithin], [moveWithin].
 
 ```javascript
 array.copyWithin$(x, [j], [i], [I]);
