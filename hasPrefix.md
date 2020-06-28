@@ -34,16 +34,3 @@ array.isPrefix(x, [-1, -2], null, v => Math.abs(v));
 - [String.prototype.startsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith)
 - [iterable-starts-with: @oprogramador](https://www.npmjs.com/package/iterable-starts-with)
 
-[:running:]: https://npm.runkit.com/@extra-array/is-prefix
-[:package:]: https://www.npmjs.com/package/@extra-array/is-prefix
-[:moon:]: https://www.npmjs.com/package/@extra-array/is-prefix.min
-[prefix]: https://github.com/nodef/extra-array/wiki/prefix
-[prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
-[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
-[:ledger:]: https://unpkg.com/@extra-array/is-prefix/
-[:vhs:]: https://asciinema.org/a/332081
-[isValue]: https://github.com/nodef/extra-array/wiki/isValue
-[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
-[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
-[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
-[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

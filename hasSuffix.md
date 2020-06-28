@@ -34,16 +34,3 @@ array.isSuffix(x, [-3, -4], null, v => Math.abs(v));
 - [String.prototype.endsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/endsWith)
 - [ends-with: @jonschlinkert](https://www.npmjs.com/package/ends-with)
 
-[:running:]: https://npm.runkit.com/@extra-array/is-suffix
-[:package:]: https://www.npmjs.com/package/@extra-array/is-suffix
-[:moon:]: https://www.npmjs.com/package/@extra-array/is-suffix.min
-[suffix]: https://github.com/nodef/extra-array/wiki/suffix
-[suffixes]: https://github.com/nodef/extra-array/wiki/suffixes
-[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
-[:ledger:]: https://unpkg.com/@extra-array/is-suffix/
-[:vhs:]: https://asciinema.org/a/332083
-[isValue]: https://github.com/nodef/extra-array/wiki/isValue
-[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
-[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
-[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
-[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

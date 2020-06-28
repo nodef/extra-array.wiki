@@ -32,17 +32,3 @@ array.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[:running:]: https://npm.runkit.com/@extra-array/is-subsequence
-[:package:]: https://www.npmjs.com/package/@extra-array/is-subsequence
-[:moon:]: https://www.npmjs.com/package/@extra-array/is-subsequence.min
-[subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
-[subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
-[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
-[:ledger:]: https://unpkg.com/@extra-array/is-subsequence/
-[:vhs:]: https://asciinema.org/a/332082
-[searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence
-[isValue]: https://github.com/nodef/extra-array/wiki/isValue
-[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
-[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
-[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
-[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

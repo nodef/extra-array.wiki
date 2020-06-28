@@ -32,16 +32,3 @@ array.isPermutation(x, [3, -1, -2, 4], null, v => Math.abs(v));
 - [Data.List.permutations: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:permutations)
 - [List-Extra.isPermutationOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isPermutationOf)
 
-[:running:]: https://npm.runkit.com/@extra-array/is-permutation
-[:package:]: https://www.npmjs.com/package/@extra-array/is-permutation
-[:moon:]: https://www.npmjs.com/package/@extra-array/is-permutation.min
-[permutation]: https://github.com/nodef/extra-array/wiki/permutation
-[permutations]: https://github.com/nodef/extra-array/wiki/permutations
-[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
-[:ledger:]: https://unpkg.com/@extra-array/is-permutation/
-[:vhs:]: https://asciinema.org/a/332080
-[isValue]: https://github.com/nodef/extra-array/wiki/isValue
-[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
-[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
-[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
-[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
