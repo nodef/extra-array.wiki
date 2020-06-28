@@ -1,5 +1,5 @@
 Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue], [searchValue].
+> Similar: [value], [values], [hasValue], [searchValue].
 
 ```javascript
 array.value(x, [r]);
@@ -28,6 +28,6 @@ array.value(x, 0.5);
 [:ledger:]: https://unpkg.com/@extra-array/value/
 [value]: https://github.com/nodef/extra-array/wiki/value
 [values]: https://github.com/nodef/extra-array/wiki/values
-[isValue]: https://github.com/nodef/extra-array/wiki/isValue
+[hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
 [:vhs:]: https://asciinema.org/a/332152
 [searchValue]: https://github.com/nodef/extra-array/wiki/searchValue

@@ -1,5 +1,5 @@
 Picks an arbitrary prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [prefix], [prefixes], [isPrefix].
+> Similar: [prefix], [prefixes], [hasPrefix].
 
 ```javascript
 array.prefix(x, [n], [r]);
@@ -27,6 +27,6 @@ array.prefix(x, -1, 0.5);
 [:moon:]: https://www.npmjs.com/package/@extra-array/prefix.min
 [prefix]: https://github.com/nodef/extra-array/wiki/prefix
 [prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
-[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
+[hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
 [:ledger:]: https://unpkg.com/@extra-array/prefix/
 [:vhs:]: https://asciinema.org/a/332109

@@ -1,6 +1,6 @@
 Picks an arbitrary permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [permutation], [permutation$].<br>
-> Similar: [permutation], [permutations], [isPermutation].
+> Similar: [permutation], [permutations], [hasPermutation].
 
 ```javascript
 array.permutation(x, [n], [r]);
@@ -38,5 +38,5 @@ array.permutation(x, 3, 0.3);
 [permutation]: https://github.com/nodef/extra-array/wiki/permutation
 [permutation$]: https://github.com/nodef/extra-array/wiki/permutation$
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
-[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation
+[hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
 [:vhs:]: https://asciinema.org/a/332105

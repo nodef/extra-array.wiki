@@ -1,5 +1,5 @@
 Lists all possible infixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [infix], [infixes], [isInfix], [searchInfix].
+> Similar: [infix], [infixes], [hasInfix], [searchInfix].
 
 ```javascript
 array.infixes(x, [n]);
@@ -26,7 +26,7 @@ const array = require('extra-array');
 [:moon:]: https://www.npmjs.com/package/@extra-array/infixes.min
 [infix]: https://github.com/nodef/extra-array/wiki/infix
 [infixes]: https://github.com/nodef/extra-array/wiki/infixes
-[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
 [:ledger:]: https://unpkg.com/@extra-array/infixes/
 [:vhs:]: https://asciinema.org/a/332067
 [searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix

@@ -1,6 +1,6 @@
 Finds indices of an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
-> Similar: [isInfix], [searchInfix].<br>
+> Similar: [hasInfix], [searchInfix].<br>
 > Similar: [search], [scan], [find].
 
 ```javascript
@@ -50,7 +50,7 @@ array.searchInfixAll(x, y, null, v => Math.abs(v));
 [searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix
 [searchInfixRight]: https://github.com/nodef/extra-array/wiki/searchInfixRight
 [searchInfixAll]: https://github.com/nodef/extra-array/wiki/searchInfixAll
-[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
+[hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
 [search]: https://github.com/nodef/extra-array/wiki/search
 [scan]: https://github.com/nodef/extra-array/wiki/scan
 [find]: https://github.com/nodef/extra-array/wiki/find

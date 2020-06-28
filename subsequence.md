@@ -1,5 +1,5 @@
 Picks an arbitrary subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [subsequence], [subsequences], [isSubsequence], [searchSubsequence].
+> Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
 ```javascript
 array.subsequence(x, [n], [r]);
@@ -34,7 +34,7 @@ array.subsequence(x, 2, 0.3);
 [:moon:]: https://www.npmjs.com/package/@extra-array/subsequence.min
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
-[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
+[hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
 [:ledger:]: https://unpkg.com/@extra-array/subsequence/
 [:vhs:]: https://asciinema.org/a/332138
 [searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence

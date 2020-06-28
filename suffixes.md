@@ -1,5 +1,5 @@
 Lists all possible suffixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [suffix], [suffixes], [isSuffix].
+> Similar: [suffix], [suffixes], [hasSuffix].
 
 ```javascript
 array.suffixes(x, [n]);
@@ -26,6 +26,6 @@ const array = require('extra-array');
 [:moon:]: https://www.npmjs.com/package/@extra-array/suffixes.min
 [suffix]: https://github.com/nodef/extra-array/wiki/suffix
 [suffixes]: https://github.com/nodef/extra-array/wiki/suffixes
-[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
+[hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
 [:ledger:]: https://unpkg.com/@extra-array/suffixes/
 [:vhs:]: https://asciinema.org/a/332141

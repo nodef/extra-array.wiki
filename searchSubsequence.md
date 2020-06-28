@@ -1,6 +1,6 @@
 Finds first index of a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [subsequence], [subsequences], [isSubsequence], [searchSubsequence].<br>
-> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence], [isPermutation].
+> Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].<br>
+> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
 ```javascript
 array.searchSubsequence(x, y, [fc], [fm]);
@@ -39,10 +39,4 @@ array.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [:ledger:]: https://unpkg.com/@extra-array/search-subsequence/
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
-[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
 [searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence
-[isValue]: https://github.com/nodef/extra-array/wiki/isValue
-[isPrefix]: https://github.com/nodef/extra-array/wiki/isPrefix
-[isInfix]: https://github.com/nodef/extra-array/wiki/isInfix
-[isSuffix]: https://github.com/nodef/extra-array/wiki/isSuffix
-[isPermutation]: https://github.com/nodef/extra-array/wiki/isPermutation

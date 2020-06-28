@@ -1,5 +1,5 @@
 Lists all possible subsequences. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [subsequence], [subsequences], [isSubsequence], [searchSubsequence].
+> Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
 ```javascript
 array.subsequences(x, [n]);
@@ -31,7 +31,7 @@ const array = require('extra-array');
 [:moon:]: https://www.npmjs.com/package/@extra-array/subsequences.min
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
-[isSubsequence]: https://github.com/nodef/extra-array/wiki/isSubsequence
+[hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
 [:ledger:]: https://unpkg.com/@extra-array/subsequences/
 [:vhs:]: https://asciinema.org/a/332139
 [searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence
