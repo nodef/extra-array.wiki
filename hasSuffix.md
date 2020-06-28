@@ -3,7 +3,7 @@ Checks if array ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
 ```javascript
-array.isSuffix(x, y, [fc], [fm]);
+array.hasSuffix(x, y, [fc], [fm]);
 // x:  an array
 // y:  suffix?
 // fc: compare function (a, b)
@@ -34,3 +34,16 @@ array.hasSuffix(x, [-3, -4], null, v => Math.abs(v));
 - [String.prototype.endsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/endsWith)
 - [ends-with: @jonschlinkert](https://www.npmjs.com/package/ends-with)
 
+[suffix]: https://github.com/nodef/extra-array/wiki/suffix
+[suffixes]: https://github.com/nodef/extra-array/wiki/suffixes
+[hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
+[hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
+[hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
+[hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
+[hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
+[:running:]: https://npm.runkit.com/@extra-array/has-suffix
+[:vhs:]: https://asciinema.org/a/343743
+[:package:]: https://www.npmjs.com/package/@extra-array/has-suffix
+[:moon:]: https://www.npmjs.com/package/@extra-array/has-suffix.min
+[:ledger:]: https://unpkg.com/@extra-array/has-suffix/

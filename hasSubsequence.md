@@ -3,7 +3,7 @@ Checks if array has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
 ```javascript
-array.isSubsequence(x, y, [fc], [fm]);
+array.hasSubsequence(x, y, [fc], [fm]);
 // x:  an array
 // y:  subsequence?
 // fc: compare function (a, b)
@@ -32,3 +32,17 @@ array.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
+[subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
+[subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
+[hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
+[searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence
+[hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
+[hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
+[hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
+[:running:]: https://npm.runkit.com/@extra-array/has-subsequence
+[:vhs:]: https://asciinema.org/a/343742
+[:package:]: https://www.npmjs.com/package/@extra-array/has-subsequence
+[:moon:]: https://www.npmjs.com/package/@extra-array/has-subsequence.min
+[:ledger:]: https://unpkg.com/@extra-array/has-subsequence/

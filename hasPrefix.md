@@ -3,7 +3,7 @@ Checks if array starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
 ```javascript
-array.isPrefix(x, y, [fc], [fm]);
+array.hasPrefix(x, y, [fc], [fm]);
 // x:  an array
 // y:  prefix?
 // fc: compare function (a, b)
@@ -34,3 +34,16 @@ array.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 - [String.prototype.startsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith)
 - [iterable-starts-with: @oprogramador](https://www.npmjs.com/package/iterable-starts-with)
 
+[prefix]: https://github.com/nodef/extra-array/wiki/prefix
+[prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
+[hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
+[hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
+[hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
+[hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
+[:running:]: https://npm.runkit.com/@extra-array/has-prefix
+[:vhs:]: https://asciinema.org/a/343741
+[:package:]: https://www.npmjs.com/package/@extra-array/has-prefix
+[:moon:]: https://www.npmjs.com/package/@extra-array/has-prefix.min
+[:ledger:]: https://unpkg.com/@extra-array/has-prefix/

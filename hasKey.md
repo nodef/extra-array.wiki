@@ -1,13 +1,11 @@
-Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if array has a key. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [value], [values], [hasValue], [searchValue].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
 ```javascript
-array.hasValue(x, v, [fc], [fm]);
-// x:  an array
-// v:  value?
-// fc: compare function (a, b)
-// fm: map function (v, i, x)
+array.hasKey(x, [k]);
+// x: an array
+// k: key?
 ```
 
 ```javascript
@@ -29,3 +27,17 @@ array.hasKey(x, -1);
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
+[value]: https://github.com/nodef/extra-array/wiki/value
+[values]: https://github.com/nodef/extra-array/wiki/values
+[hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
+[searchValue]: https://github.com/nodef/extra-array/wiki/searchValue
+[hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
+[hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
+[hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
+[:running:]: https://npm.runkit.com/@extra-array/has-key
+[:vhs:]: https://asciinema.org/a/343739
+[:package:]: https://www.npmjs.com/package/@extra-array/has-key
+[:moon:]: https://www.npmjs.com/package/@extra-array/has-key.min
+[:ledger:]: https://unpkg.com/@extra-array/has-key/
