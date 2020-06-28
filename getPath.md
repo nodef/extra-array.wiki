@@ -28,12 +28,3 @@ array.getPath(x, [0, 1, 2]);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
-[:running:]: https://npm.runkit.com/@extra-array/get
-[:package:]: https://www.npmjs.com/package/@extra-array/get
-[:moon:]: https://www.npmjs.com/package/@extra-array/get.min
-[:ledger:]: https://unpkg.com/@extra-array/get/
-[get]: https://github.com/nodef/extra-array/wiki/get
-[getAll]: https://github.com/nodef/extra-array/wiki/getAll
-[set]: https://github.com/nodef/extra-array/wiki/set
-[:vhs:]: https://asciinema.org/a/332058
-[remove]: https://github.com/nodef/extra-array/wiki/remove
