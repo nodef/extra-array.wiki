@@ -13,14 +13,14 @@ array.hasValue(x, v, [fc], [fm]);
 ```javascript
 const array = require('extra-array');
 
-var x = [1, 2, -3];
+var x = [10, 20, 30];
+array.hasKey(x, 2);
+// true
+
 array.hasKey(x, 3);
 // false
 
-array.hasKey(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
-// true
-
-array.hasKey(x, 3, null, v => Math.abs(v));
+array.hasKey(x, -1);
 // true
 ```
 
