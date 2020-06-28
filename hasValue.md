@@ -14,13 +14,13 @@ array.isValue(x, v, [fc], [fm]);
 const array = require('extra-array');
 
 var x = [1, 2, -3];
-array.isValue(x, 3);
+array.hasValue(x, 3);
 // false
 
-array.isValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+array.hasValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-array.isValue(x, 3, null, v => Math.abs(v));
+array.hasValue(x, 3, null, v => Math.abs(v));
 // true
 ```
 

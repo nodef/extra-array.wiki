@@ -14,16 +14,16 @@ array.isInfix(x, y, [fc], [fm]);
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.isInfix(x, [2, 3]);
+array.hasInfix(x, [2, 3]);
 // true
 
-array.isInfix(x, [-2, -3]);
+array.hasInfix(x, [-2, -3]);
 // false
 
-array.isInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
+array.hasInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-array.isInfix(x, [-2, -3], null, v => Math.abs(v));
+array.hasInfix(x, [-2, -3], null, v => Math.abs(v));
 // true
 ```
 

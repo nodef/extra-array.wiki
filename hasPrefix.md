@@ -14,16 +14,16 @@ array.isPrefix(x, y, [fc], [fm]);
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.isPrefix(x, [1, 2]);
+array.hasPrefix(x, [1, 2]);
 // true
 
-array.isPrefix(x, [-1, -2]);
+array.hasPrefix(x, [-1, -2]);
 // false
 
-array.isPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
+array.hasPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-array.isPrefix(x, [-1, -2], null, v => Math.abs(v));
+array.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 // true
 ```
 

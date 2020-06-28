@@ -14,16 +14,16 @@ array.isSubsequence(x, y, [fc], [fm]);
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.isSubsequence(x, [2, 4]);
+array.hasSubsequence(x, [2, 4]);
 // true
 
-array.isSubsequence(x, [-2, -4]);
+array.hasSubsequence(x, [-2, -4]);
 // false
 
-array.isSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
+array.hasSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-array.isSubsequence(x, [-2, -4], null, v => Math.abs(v));
+array.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
 // true
 ```
 

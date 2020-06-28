@@ -14,16 +14,16 @@ array.isSuffix(x, y, [fc], [fm]);
 const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.isSuffix(x, [3, 4]);
+array.hasSuffix(x, [3, 4]);
 // true
 
-array.isSuffix(x, [-3, -4]);
+array.hasSuffix(x, [-3, -4]);
 // false
 
-array.isSuffix(x, [-3, -4], (a, b) => Math.abs(a) - Math.abs(b));
+array.hasSuffix(x, [-3, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // true
 
-array.isSuffix(x, [-3, -4], null, v => Math.abs(v));
+array.hasSuffix(x, [-3, -4], null, v => Math.abs(v));
 // true
 ```
 
