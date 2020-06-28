@@ -34,3 +34,4 @@ x;
 [remove$]: https://github.com/nodef/extra-array/wiki/remove$
 [get]: https://github.com/nodef/extra-array/wiki/get
 [set]: https://github.com/nodef/extra-array/wiki/set
+[removePath$]: https://github.com/nodef/extra-array/wiki/removePath$

@@ -40,3 +40,9 @@ array.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence
+[hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
+[hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
+[hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
+[hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
+[hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
+[hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation

@@ -27,3 +27,5 @@ var x = [1, 2, 3];
 [values]: https://github.com/nodef/extra-array/wiki/values
 [entries]: https://github.com/nodef/extra-array/wiki/entries
 [:vhs:]: https://asciinema.org/a/332153
+[value]: https://github.com/nodef/extra-array/wiki/value
+[hasValue]: https://github.com/nodef/extra-array/wiki/hasValue

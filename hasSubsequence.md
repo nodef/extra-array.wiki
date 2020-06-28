@@ -46,3 +46,4 @@ array.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/has-subsequence
 [:moon:]: https://www.npmjs.com/package/@extra-array/has-subsequence.min
 [:ledger:]: https://unpkg.com/@extra-array/has-subsequence/
+[hasPath]: https://github.com/nodef/extra-array/wiki/hasPath

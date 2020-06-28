@@ -43,3 +43,4 @@ array.hasValue(x, 3, null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/has-value
 [:moon:]: https://www.npmjs.com/package/@extra-array/has-value.min
 [:ledger:]: https://unpkg.com/@extra-array/has-value/
+[hasPath]: https://github.com/nodef/extra-array/wiki/hasPath

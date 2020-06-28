@@ -34,3 +34,4 @@ array.get(x, 3);
 [set]: https://github.com/nodef/extra-array/wiki/set
 [:vhs:]: https://asciinema.org/a/332058
 [remove]: https://github.com/nodef/extra-array/wiki/remove
+[getPath]: https://github.com/nodef/extra-array/wiki/getPath

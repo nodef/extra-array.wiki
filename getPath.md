@@ -1,12 +1,12 @@
-Gets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets value at path in a nested array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
-array.get(x, i);
-// x: an array
-// i: index (-ve: from right)
+array.getPath(x, p);
+// x: a nested array
+// p: path
 ```
 
 ```javascript
@@ -29,3 +29,16 @@ array.getPath(x, [0, 1, 2]);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
+[get]: https://github.com/nodef/extra-array/wiki/get
+[getAll]: https://github.com/nodef/extra-array/wiki/getAll
+[getPath]: https://github.com/nodef/extra-array/wiki/getPath
+[hasPath]: https://github.com/nodef/extra-array/wiki/hasPath
+[setPath$]: https://github.com/nodef/extra-array/wiki/setPath$
+[removePath$]: https://github.com/nodef/extra-array/wiki/removePath$
+[set]: https://github.com/nodef/extra-array/wiki/set
+[remove]: https://github.com/nodef/extra-array/wiki/remove
+[:running:]: https://npm.runkit.com/@extra-array/get-path
+[:vhs:]: https://asciinema.org/a/343813
+[:package:]: https://www.npmjs.com/package/@extra-array/get-path
+[:moon:]: https://www.npmjs.com/package/@extra-array/get-path.min
+[:ledger:]: https://unpkg.com/@extra-array/get-path/

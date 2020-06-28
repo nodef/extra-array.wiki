@@ -47,3 +47,4 @@ array.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 [:package:]: https://www.npmjs.com/package/@extra-array/has-prefix
 [:moon:]: https://www.npmjs.com/package/@extra-array/has-prefix.min
 [:ledger:]: https://unpkg.com/@extra-array/has-prefix/
+[hasPath]: https://github.com/nodef/extra-array/wiki/hasPath

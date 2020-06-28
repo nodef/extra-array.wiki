@@ -1,12 +1,14 @@
-Gets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Sets value at path in a nested array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [set], [set$], [setPath$].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 
 ```javascript
-array.get(x, i);
-// x: an array
-// i: index (-ve: from right)
+array.setPath$(x, p, v);
+// x: a nested array (updated)
+// p: path
+// v: value
+// --> x
 ```
 
 ```javascript
@@ -32,3 +34,16 @@ array.setPath$(x, [0, 1, 2], 100);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
+[set]: https://github.com/nodef/extra-array/wiki/set
+[set$]: https://github.com/nodef/extra-array/wiki/set$
+[setPath$]: https://github.com/nodef/extra-array/wiki/setPath$
+[hasPath]: https://github.com/nodef/extra-array/wiki/hasPath
+[getPath]: https://github.com/nodef/extra-array/wiki/getPath
+[removePath$]: https://github.com/nodef/extra-array/wiki/removePath$
+[get]: https://github.com/nodef/extra-array/wiki/get
+[remove]: https://github.com/nodef/extra-array/wiki/remove
+[:running:]: https://npm.runkit.com/@extra-array/set-path-update
+[:vhs:]: https://asciinema.org/a/343816
+[:package:]: https://www.npmjs.com/package/@extra-array/set-path-update
+[:moon:]: https://www.npmjs.com/package/@extra-array/set-path-update.min
+[:ledger:]: https://unpkg.com/@extra-array/set-path-update/

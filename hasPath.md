@@ -1,11 +1,11 @@
-Gets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if nested array has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [hasValue], [hasPrefix], [hasSuffix], [hasInfix], [hasSubsequence], [hasPermutation], [hasPath].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].
 
 ```javascript
-array.get(x, i);
-// x: an array
-// i: index (-ve: from right)
+array.hasPath(x, p);
+// x: a nested array
+// p: path
 ```
 
 ```javascript
@@ -28,3 +28,18 @@ array.hasPath(x, [0, 1, 2]);
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
 - [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
 
+[hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
+[hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
+[hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
+[hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
+[hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
+[hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
+[hasPath]: https://github.com/nodef/extra-array/wiki/hasPath
+[getPath]: https://github.com/nodef/extra-array/wiki/getPath
+[setPath$]: https://github.com/nodef/extra-array/wiki/setPath$
+[removePath$]: https://github.com/nodef/extra-array/wiki/removePath$
+[:running:]: https://npm.runkit.com/@extra-array/has-path
+[:vhs:]: https://asciinema.org/a/343814
+[:package:]: https://www.npmjs.com/package/@extra-array/has-path
+[:moon:]: https://www.npmjs.com/package/@extra-array/has-path.min
+[:ledger:]: https://unpkg.com/@extra-array/has-path/
