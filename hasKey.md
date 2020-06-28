@@ -1,9 +1,9 @@
 Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [value], [values], [isValue], [searchValue].<br>
-> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence], [isPermutation].
+> Similar: [value], [values], [hasValue], [searchValue].<br>
+> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
 ```javascript
-array.isValue(x, v, [fc], [fm]);
+array.hasValue(x, v, [fc], [fm]);
 // x:  an array
 // v:  value?
 // fc: compare function (a, b)

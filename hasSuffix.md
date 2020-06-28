@@ -1,6 +1,6 @@
 Checks if array ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [suffix], [suffixes], [isSuffix].<br>
-> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence], [isPermutation].
+> Similar: [suffix], [suffixes], [hasSuffix].<br>
+> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
 ```javascript
 array.isSuffix(x, y, [fc], [fm]);

@@ -1,6 +1,6 @@
 Checks if array starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
-> Similar: [prefix], [prefixes], [isPrefix].<br>
-> Similar: [isValue], [isPrefix], [isInfix], [isSuffix], [isSubsequence], [isPermutation].
+> Similar: [prefix], [prefixes], [hasPrefix].<br>
+> Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
 ```javascript
 array.isPrefix(x, y, [fc], [fm]);
