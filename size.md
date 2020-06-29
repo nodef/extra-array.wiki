@@ -27,9 +27,6 @@ array.size(x, 1, 3);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[:running:]: https://npm.runkit.com/@extra-array/length
-[:package:]: https://www.npmjs.com/package/@extra-array/length
-[:moon:]: https://www.npmjs.com/package/@extra-array/length.min
 [:running:]: https://npm.runkit.com/@extra-array/size
 [:package:]: https://www.npmjs.com/package/@extra-array/size
 [:moon:]: https://www.npmjs.com/package/@extra-array/size.min

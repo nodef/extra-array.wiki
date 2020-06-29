@@ -30,8 +30,6 @@ array.swap$(x, 0, 3);
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
-[default]: https://github.com/nodef/extra-array/wiki/swap
-[update]: https://github.com/nodef/extra-array/wiki/swap$
 [:running:]: https://npm.runkit.com/@extra-array/swap-update
 [:package:]: https://www.npmjs.com/package/@extra-array/swap-update
 [:moon:]: https://www.npmjs.com/package/@extra-array/swap-update.min

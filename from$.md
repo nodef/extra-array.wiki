@@ -24,10 +24,6 @@ array.from$(x);
 [fromApply]: https://github.com/nodef/extra-array/wiki/fromApply
 [isIterator]: https://github.com/nodef/extra-array/wiki/isIterator
 [iterator]: https://github.com/nodef/extra-array/wiki/iterator
-[:running:]: https://npm.runkit.com/@extra-array/from
-[:package:]: https://www.npmjs.com/package/@extra-array/from
-[:moon:]: https://www.npmjs.com/package/@extra-array/from.min
-[:ledger:]: https://unpkg.com/@extra-array/from/
 [:vhs:]: https://asciinema.org/a/332054
 [:running:]: https://npm.runkit.com/@extra-array/from-update
 [:package:]: https://www.npmjs.com/package/@extra-array/from-update
