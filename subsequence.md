@@ -1,4 +1,5 @@
 Picks an arbitrary subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
 ```javascript

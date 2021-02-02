@@ -1,4 +1,5 @@
 Checks if array starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [prefix], [prefixes], [hasPrefix].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
 

@@ -1,4 +1,5 @@
 Finds indices of value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [searchValue], [searchValueRight], [searchValueAll].<br>
 > Similar: [search], [scan], [find].
 

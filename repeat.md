@@ -1,4 +1,5 @@
 Repeats an array given times. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [repeat], [cycle], [rotate], [reverse].
 
 ```javascript

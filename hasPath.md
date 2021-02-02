@@ -1,4 +1,5 @@
 Checks if nested array has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [hasValue], [hasPrefix], [hasSuffix], [hasInfix], [hasSubsequence], [hasPermutation], [hasPath].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].
 

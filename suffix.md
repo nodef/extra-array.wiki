@@ -1,4 +1,5 @@
 Picks an arbitrary suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [suffix], [suffixes], [hasSuffix].
 
 ```javascript

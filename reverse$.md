@@ -1,4 +1,5 @@
 Reverses the array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [reverse], [reverse$].<br>
 > Similar: [repeat], [cycle], [rotate], [reverse].
 

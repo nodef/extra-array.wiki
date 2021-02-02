@@ -1,4 +1,5 @@
 Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [filter], [filter$], [filterAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 

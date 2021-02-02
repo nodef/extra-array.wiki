@@ -1,4 +1,5 @@
 Checks if array has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
 

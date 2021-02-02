@@ -1,4 +1,5 @@
 Copies part of array to another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [copy], [copy$].<br>
 > Similar: [copy], [copyWithin], [moveWithin].
 

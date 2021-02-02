@@ -1,4 +1,5 @@
 Checks if array has a permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [permutation], [permutations], [hasPermutation].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
 

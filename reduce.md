@@ -1,4 +1,5 @@
 Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [reduce], [reduceRight].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 

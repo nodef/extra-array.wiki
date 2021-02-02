@@ -1,4 +1,5 @@
 Breaks array considering test as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [split], [splitAt].<br>
 > Similar: [cut], [split], [group].
 

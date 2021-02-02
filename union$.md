@@ -1,4 +1,5 @@
 Gives values present in any array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference].
 

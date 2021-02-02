@@ -1,4 +1,5 @@
 Breaks array when test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [cut], [cutRight].<br>
 > Similar: [cut], [split], [group].
 

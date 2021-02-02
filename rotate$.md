@@ -1,4 +1,5 @@
 Rotates values in array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [rotate], [rotate$].<br>
 > Similar: [repeat], [cycle], [rotate], [reverse].
 

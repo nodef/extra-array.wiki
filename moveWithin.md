@@ -1,4 +1,5 @@
 Moves part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [moveWithin], [moveWithin$].<br>
 > Similar: [copy], [copyWithin], [moveWithin].
 

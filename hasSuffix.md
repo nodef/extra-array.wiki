@@ -1,4 +1,5 @@
 Checks if array ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [suffix], [suffixes], [hasSuffix].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
 

@@ -1,4 +1,5 @@
 Gets a part of array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [slice], [slice$].
 
 ```javascript

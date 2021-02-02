@@ -1,4 +1,5 @@
 Generates array from function application. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [from], [from$], [fromRange], [fromApply].
 
 ```javascript

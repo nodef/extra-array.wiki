@@ -1,4 +1,5 @@
 Removes value at path in a nested array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [remove], [remove$], [removePath$].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
 > Similar: [get], [set], [remove].

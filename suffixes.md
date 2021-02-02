@@ -1,4 +1,5 @@
 Lists all possible suffixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [suffix], [suffixes], [hasSuffix].
 
 ```javascript

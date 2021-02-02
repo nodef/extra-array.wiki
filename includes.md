@@ -1,4 +1,5 @@
 Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [search], [indexOf], [isValue], [includes].
 
 ```javascript

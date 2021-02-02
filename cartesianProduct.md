@@ -1,4 +1,5 @@
 Lists cartesian product of arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [cartesianProduct], [zip].
 
 ```javascript

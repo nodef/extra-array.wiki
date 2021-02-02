@@ -1,4 +1,5 @@
 Lists all possible prefixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [prefix], [prefixes], [hasPrefix].
 
 ```javascript

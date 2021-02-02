@@ -1,4 +1,5 @@
 Gives values present in both arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [union], [intersection], [difference], [symmetricDifference].<br>
 > Similar: [isUnique], [isDisjoint], [intersection].
 

@@ -1,4 +1,5 @@
 Picks an arbitrary infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [infix], [infixes], [hasInfix], [searchInfix].
 
 ```javascript

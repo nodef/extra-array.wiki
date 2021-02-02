@@ -1,4 +1,5 @@
 Picks an arbitrary permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Alternatives: [permutation], [permutation$].<br>
 > Similar: [permutation], [permutations], [hasPermutation].
 

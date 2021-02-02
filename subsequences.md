@@ -1,4 +1,5 @@
 Lists all possible subsequences. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
 ```javascript

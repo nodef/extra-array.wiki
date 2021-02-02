@@ -1,4 +1,5 @@
 Lists all possible permutations. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [permutation], [permutations], [hasPermutation].
 
 ```javascript

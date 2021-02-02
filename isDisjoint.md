@@ -1,4 +1,5 @@
 Checks if arrays have no value in common. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [isUnique], [isDisjoint], [intersection].
 
 ```javascript
