@@ -1,4 +1,12 @@
-Combines values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Combines values from arrays.
+[:package:](https://www.npmjs.com/package/@extra-array/zip)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/zip)
+[:vhs:](https://asciinema.org/a/332154)
+[:moon:](https://www.npmjs.com/package/@extra-array/zip.min)
+[:scroll:](https://unpkg.com/@extra-array/zip/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [cartesianProduct], [zip].
 
@@ -50,8 +58,3 @@ array.zip([x, y], null, array.head, 0);
 
 [cartesianProduct]: https://github.com/nodef/extra-array/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-array/wiki/zip
-[:running:]: https://npm.runkit.com/@extra-array/zip
-[:package:]: https://www.npmjs.com/package/@extra-array/zip
-[:moon:]: https://www.npmjs.com/package/@extra-array/zip.min
-[:ledger:]: https://unpkg.com/@extra-array/zip/
-[:vhs:]: https://asciinema.org/a/332154

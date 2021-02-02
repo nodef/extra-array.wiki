@@ -1,4 +1,12 @@
-Checks is array is empty. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks is array is empty.
+[:package:](https://www.npmjs.com/package/@extra-array/is-empty)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/is-empty)
+[:vhs:](https://asciinema.org/a/332077)
+[:moon:](https://www.npmjs.com/package/@extra-array/is-empty.min)
+[:scroll:](https://unpkg.com/@extra-array/is-empty/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
@@ -36,8 +44,3 @@ array.isEmpty(x);
 [indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
 [size]: https://github.com/nodef/extra-array/wiki/size
 [isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty
-[:running:]: https://npm.runkit.com/@extra-array/is-empty
-[:package:]: https://www.npmjs.com/package/@extra-array/is-empty
-[:moon:]: https://www.npmjs.com/package/@extra-array/is-empty.min
-[:ledger:]: https://unpkg.com/@extra-array/is-empty/
-[:vhs:]: https://asciinema.org/a/332077

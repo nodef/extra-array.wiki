@@ -1,4 +1,12 @@
-Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Segregates values by test result.
+[:package:](https://www.npmjs.com/package/@extra-array/partition)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/partition)
+[:vhs:](https://asciinema.org/a/332102)
+[:moon:](https://www.npmjs.com/package/@extra-array/partition.min)
+[:scroll:](https://unpkg.com/@extra-array/partition/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [partition], [partitionAs].<br>
 > Similar: [count], [partition].
@@ -9,7 +17,7 @@ Segregates values by test result. [:running:] [:vhs:] [:package:] [:moon:] [:led
 array.partition(x, ft);
 // x:  an array
 // ft: test function (v, i, x)
-// --> [satisfies, doesnt]
+// → [satisfies, doesnt]
 ```
 
 ```javascript
@@ -32,12 +40,6 @@ array.partition(x, v => v % 2 == 1);
 
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
-[:running:]: https://npm.runkit.com/@extra-array/partition
-[:package:]: https://www.npmjs.com/package/@extra-array/partition
-[:moon:]: https://www.npmjs.com/package/@extra-array/partition.min
-[:ledger:]: https://unpkg.com/@extra-array/partition/
 [partition]: https://github.com/nodef/extra-array/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-array/wiki/partitionAs
-[group]: https://github.com/nodef/extra-array/wiki/group
-[:vhs:]: https://asciinema.org/a/332102
 [count]: https://github.com/nodef/extra-array/wiki/count

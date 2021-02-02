@@ -1,4 +1,12 @@
-Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Exchanges two values.
+[:package:](https://www.npmjs.com/package/@extra-array/swap)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/swap)
+[:vhs:](https://asciinema.org/a/332143)
+[:moon:](https://www.npmjs.com/package/@extra-array/swap.min)
+[:scroll:](https://unpkg.com/@extra-array/swap/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [swap], [swap$].
 
@@ -32,10 +40,5 @@ array.swap(x, 0, 3);
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
-[:running:]: https://npm.runkit.com/@extra-array/swap
-[:package:]: https://www.npmjs.com/package/@extra-array/swap
-[:moon:]: https://www.npmjs.com/package/@extra-array/swap.min
-[:ledger:]: https://unpkg.com/@extra-array/swap/
 [swap]: https://github.com/nodef/extra-array/wiki/swap
 [swap$]: https://github.com/nodef/extra-array/wiki/swap$
-[:vhs:]: https://asciinema.org/a/332143

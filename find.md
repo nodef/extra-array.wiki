@@ -1,4 +1,12 @@
-Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds first value passing a test.
+[:package:](https://www.npmjs.com/package/@extra-array/find)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/find)
+[:vhs:](https://asciinema.org/a/332047)
+[:moon:](https://www.npmjs.com/package/@extra-array/find.min)
+[:scroll:](https://unpkg.com/@extra-array/find/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [find], [findRight], [findAll].<br>
 > Similar: [search], [scan], [find].
@@ -32,14 +40,8 @@ array.find(x, v => v % 2 == 1);
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
 
-[:running:]: https://npm.runkit.com/@extra-array/find
-[:package:]: https://www.npmjs.com/package/@extra-array/find
-[:moon:]: https://www.npmjs.com/package/@extra-array/find.min
-[:ledger:]: https://unpkg.com/@extra-array/find/
 [find]: https://github.com/nodef/extra-array/wiki/find
 [findRight]: https://github.com/nodef/extra-array/wiki/findRight
-[findIndex]: https://github.com/nodef/extra-array/wiki/findIndex
-[:vhs:]: https://asciinema.org/a/332047
 [findAll]: https://github.com/nodef/extra-array/wiki/findAll
 [search]: https://github.com/nodef/extra-array/wiki/search
 [scan]: https://github.com/nodef/extra-array/wiki/scan

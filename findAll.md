@@ -1,4 +1,12 @@
-Finds all values passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds all values passing a test.
+[:package:](https://www.npmjs.com/package/@extra-array/find-all)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/find-all)
+[:vhs:](https://asciinema.org/a/332046)
+[:moon:](https://www.npmjs.com/package/@extra-array/find-all.min)
+[:scroll:](https://unpkg.com/@extra-array/find-all/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [find], [findRight], [findAll].<br>
 > Similar: [search], [scan], [find].
@@ -43,16 +51,6 @@ array.findAll(x, v => v % 2 === 0);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[filter]: https://github.com/nodef/extra-array/wiki/filter
-[filter$]: https://github.com/nodef/extra-array/wiki/filter$
-[map]: https://github.com/nodef/extra-array/wiki/map
-[reduce]: https://github.com/nodef/extra-array/wiki/reduce
-[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
-[:vhs:]: https://asciinema.org/a/332046
-[:running:]: https://npm.runkit.com/@extra-array/find-all
-[:package:]: https://www.npmjs.com/package/@extra-array/find-all
-[:moon:]: https://www.npmjs.com/package/@extra-array/find-all.min
-[:ledger:]: https://unpkg.com/@extra-array/find-all/
 [find]: https://github.com/nodef/extra-array/wiki/find
 [findRight]: https://github.com/nodef/extra-array/wiki/findRight
 [findAll]: https://github.com/nodef/extra-array/wiki/findAll

@@ -1,4 +1,12 @@
-Finds last value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds last value passing a test.
+[:package:](https://www.npmjs.com/package/@extra-array/find-right)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/find-right)
+[:vhs:](https://asciinema.org/a/332050)
+[:moon:](https://www.npmjs.com/package/@extra-array/find-right.min)
+[:scroll:](https://unpkg.com/@extra-array/find-right/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [find], [findRight], [findAll].<br>
 > Similar: [search], [scan], [find].
@@ -32,14 +40,8 @@ array.findRight(x, v => v % 2 == 1);
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
 - [_.findLastIndex: lodash](https://lodash.com/docs/4.17.15#findLastIndex)
 
-[:running:]: https://npm.runkit.com/@extra-array/find-right
-[:package:]: https://www.npmjs.com/package/@extra-array/find-right
-[:moon:]: https://www.npmjs.com/package/@extra-array/find-right.min
-[:ledger:]: https://unpkg.com/@extra-array/find-right/
 [find]: https://github.com/nodef/extra-array/wiki/find
 [findRight]: https://github.com/nodef/extra-array/wiki/findRight
-[findIndex]: https://github.com/nodef/extra-array/wiki/findIndex
-[:vhs:]: https://asciinema.org/a/332050
 [findAll]: https://github.com/nodef/extra-array/wiki/findAll
 [search]: https://github.com/nodef/extra-array/wiki/search
 [scan]: https://github.com/nodef/extra-array/wiki/scan

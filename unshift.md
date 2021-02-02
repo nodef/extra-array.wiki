@@ -1,4 +1,12 @@
-Adds values to the start. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Adds values to the start.
+[:package:](https://www.npmjs.com/package/@extra-array/unshift)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/unshift)
+[:vhs:](https://asciinema.org/a/332151)
+[:moon:](https://www.npmjs.com/package/@extra-array/unshift.min)
+[:scroll:](https://unpkg.com/@extra-array/unshift/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [unshift], [unshift$].<br>
 > Similar: [push], [pop], [shift], [unshift].
@@ -33,13 +41,8 @@ array.unshift(x, 1, 2);
 - [Array.unshift: Ruby](https://ruby-doc.org/core-2.5.0/Array.html#method-i-unshift)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-array/unshift
-[:package:]: https://www.npmjs.com/package/@extra-array/unshift
-[:moon:]: https://www.npmjs.com/package/@extra-array/unshift.min
-[:ledger:]: https://unpkg.com/@extra-array/unshift/
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
 [unshift$]: https://github.com/nodef/extra-array/wiki/unshift$
 [push]: https://github.com/nodef/extra-array/wiki/push
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [shift]: https://github.com/nodef/extra-array/wiki/shift
-[:vhs:]: https://asciinema.org/a/332151

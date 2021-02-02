@@ -1,4 +1,12 @@
-Gets values from left. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets values from left.
+[:package:](https://www.npmjs.com/package/@extra-array/left)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/left)
+[:vhs:](https://asciinema.org/a/332091)
+[:moon:](https://www.npmjs.com/package/@extra-array/left.min)
+[:scroll:](https://unpkg.com/@extra-array/left/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [left], [middle], [right].
 
@@ -33,12 +41,6 @@ array.left(x, 2);
 - [Data.List.init: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
 - [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
 
-[:running:]: https://npm.runkit.com/@extra-array/left
-[:package:]: https://www.npmjs.com/package/@extra-array/left
-[:moon:]: https://www.npmjs.com/package/@extra-array/left.min
-[:ledger:]: https://unpkg.com/@extra-array/left/
 [left]: https://github.com/nodef/extra-array/wiki/left
-[left$]: https://github.com/nodef/extra-array/wiki/left$
 [middle]: https://github.com/nodef/extra-array/wiki/middle
 [right]: https://github.com/nodef/extra-array/wiki/right
-[:vhs:]: https://asciinema.org/a/332091

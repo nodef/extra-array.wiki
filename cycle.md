@@ -1,4 +1,12 @@
-Gives values that cycle through array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values that cycle through array.
+[:package:](https://www.npmjs.com/package/@extra-array/cycle)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/cycle)
+[:vhs:](https://asciinema.org/a/332037)
+[:moon:](https://www.npmjs.com/package/@extra-array/cycle.min)
+[:scroll:](https://unpkg.com/@extra-array/cycle/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [repeat], [cycle], [rotate], [reverse].
 
@@ -34,12 +42,7 @@ array.cycle(x, 1, 6);
 - [List-Extra.cycle: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#cycle)
 - [Data.List.cycle: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:cycle)
 
-[:running:]: https://npm.runkit.com/@extra-array/cycle
-[:package:]: https://www.npmjs.com/package/@extra-array/cycle
-[:moon:]: https://www.npmjs.com/package/@extra-array/cycle.min
-[:ledger:]: https://unpkg.com/@extra-array/cycle/
 [repeat]: https://github.com/nodef/extra-array/wiki/repeat
 [cycle]: https://github.com/nodef/extra-array/wiki/cycle
-[:vhs:]: https://asciinema.org/a/332037
 [rotate]: https://github.com/nodef/extra-array/wiki/rotate
 [reverse]: https://github.com/nodef/extra-array/wiki/reverse

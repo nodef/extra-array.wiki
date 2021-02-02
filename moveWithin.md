@@ -1,4 +1,12 @@
-Moves part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Moves part of array within.
+[:package:](https://www.npmjs.com/package/@extra-array/move-within)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/move-within)
+[:vhs:](https://asciinema.org/a/342304)
+[:moon:](https://www.npmjs.com/package/@extra-array/move-within.min)
+[:scroll:](https://unpkg.com/@extra-array/move-within/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [moveWithin], [moveWithin$].<br>
 > Similar: [copy], [copyWithin], [moveWithin].
@@ -38,8 +46,3 @@ array.moveWithin(x, 6, 3, 5);
 [moveWithin$]: https://github.com/nodef/extra-array/wiki/moveWithin$
 [copy]: https://github.com/nodef/extra-array/wiki/copy
 [copyWithin]: https://github.com/nodef/extra-array/wiki/copyWithin
-[:running:]: https://npm.runkit.com/@extra-array/move-within
-[:vhs:]: https://asciinema.org/a/342304
-[:package:]: https://www.npmjs.com/package/@extra-array/move-within
-[:moon:]: https://www.npmjs.com/package/@extra-array/move-within.min
-[:ledger:]: https://unpkg.com/@extra-array/move-within/

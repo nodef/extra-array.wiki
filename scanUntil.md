@@ -1,4 +1,12 @@
-Scans from left, until a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Scans from left, until a test passes.
+[:package:](https://www.npmjs.com/package/@extra-array/scan-until)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/scan-until)
+[:vhs:](https://asciinema.org/a/339809)
+[:moon:](https://www.npmjs.com/package/@extra-array/scan-until.min)
+[:scroll:](https://unpkg.com/@extra-array/scan-until/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [scanWhile], [scanWhileRight], [scanUntil], [scanUntilRight].<br>
 > Similar: [search], [scan], [find].
@@ -9,7 +17,7 @@ Scans from left, until a test passes. [:running:] [:vhs:] [:package:] [:moon:] [
 array.scanUntil(x, ft);
 // x:  an array
 // ft: test function (v, i, x)
-// --> index where test passes
+// → index where test passes
 ```
 
 ```javascript
@@ -36,11 +44,6 @@ array.scanUntil(x, v => v % 6 === 0);
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:vhs:]: https://asciinema.org/a/339809
-[:running:]: https://npm.runkit.com/@extra-array/scan-until
-[:package:]: https://www.npmjs.com/package/@extra-array/scan-until
-[:moon:]: https://www.npmjs.com/package/@extra-array/scan-until.min
-[:ledger:]: https://unpkg.com/@extra-array/scan-until/
 [scanWhile]: https://github.com/nodef/extra-array/wiki/scanWhile
 [scanWhileRight]: https://github.com/nodef/extra-array/wiki/scanWhileRight
 [scanUntil]: https://github.com/nodef/extra-array/wiki/scanUntil

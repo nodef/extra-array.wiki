@@ -1,4 +1,12 @@
-Checks if there are no duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if there are no duplicate values.
+[:package:](https://www.npmjs.com/package/@extra-array/is-unique)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/is-unique)
+[:vhs:](https://asciinema.org/a/332084)
+[:moon:](https://www.npmjs.com/package/@extra-array/is-unique.min)
+[:scroll:](https://unpkg.com/@extra-array/is-unique/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [isUnique], [isDisjoint], [intersection].
 
@@ -37,11 +45,6 @@ array.isUnique(x, null, v => Math.abs(v));
 - [List-Extra.allDifferentBy: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#allDifferentBy)
 - [is-iterable-uniq: @Richienb](https://www.npmjs.com/package/is-iterable-uniq)
 
-[:running:]: https://npm.runkit.com/@extra-array/is-unique
-[:package:]: https://www.npmjs.com/package/@extra-array/is-unique
-[:moon:]: https://www.npmjs.com/package/@extra-array/is-unique.min
-[:ledger:]: https://unpkg.com/@extra-array/is-unique/
-[:vhs:]: https://asciinema.org/a/332084
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection

@@ -1,4 +1,12 @@
-Merges values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Merges values from arrays.
+[:package:](https://www.npmjs.com/package/@extra-array/interleave)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/interleave)
+[:vhs:](https://asciinema.org/a/332069)
+[:moon:](https://www.npmjs.com/package/@extra-array/interleave.min)
+[:scroll:](https://unpkg.com/@extra-array/interleave/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
@@ -32,12 +40,7 @@ array.interleave([x, y]);
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
 - [itertools.interleave: Rust](https://docs.rs/itertools/0.6.0/itertools/structs/struct.Interleave.html)
 
-[:running:]: https://npm.runkit.com/@extra-array/interleave
-[:package:]: https://www.npmjs.com/package/@extra-array/interleave
-[:moon:]: https://www.npmjs.com/package/@extra-array/interleave.min
-[:ledger:]: https://unpkg.com/@extra-array/interleave/
 [interleave]: https://github.com/nodef/extra-array/wiki/interleave
 [intermix]: https://github.com/nodef/extra-array/wiki/intermix
 [interpolate]: https://github.com/nodef/extra-array/wiki/interpolate
 [intersperse]: https://github.com/nodef/extra-array/wiki/intersperse
-[:vhs:]: https://asciinema.org/a/332069

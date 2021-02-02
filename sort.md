@@ -1,4 +1,12 @@
-Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Arranges values in an order.
+[:package:](https://www.npmjs.com/package/@extra-array/sort)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/sort)
+[:vhs:](https://asciinema.org/a/332134)
+[:moon:](https://www.npmjs.com/package/@extra-array/sort.min)
+[:scroll:](https://unpkg.com/@extra-array/sort/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [sort], [sort$].<br>
 > Similar: [sort], [merge].
@@ -37,11 +45,6 @@ array.sort(x, null, v => Math.abs(v));
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 - [Array.sortBy: sugarjs](https://sugarjs.com/docs/#/Array/sortBy)
 
-[:running:]: https://npm.runkit.com/@extra-array/sort
-[:package:]: https://www.npmjs.com/package/@extra-array/sort
-[:moon:]: https://www.npmjs.com/package/@extra-array/sort.min
-[:ledger:]: https://unpkg.com/@extra-array/sort/
 [sort]: https://github.com/nodef/extra-array/wiki/sort
 [sort$]: https://github.com/nodef/extra-array/wiki/sort$
 [merge]: https://github.com/nodef/extra-array/wiki/merge
-[:vhs:]: https://asciinema.org/a/332134

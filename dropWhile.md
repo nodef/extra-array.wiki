@@ -1,4 +1,12 @@
-Discards values from left, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards values from left, while a test passes.
+[:package:](https://www.npmjs.com/package/@extra-array/drop-while)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/drop-while)
+[:vhs:](https://asciinema.org/a/332040)
+[:moon:](https://www.npmjs.com/package/@extra-array/drop-while.min)
+[:scroll:](https://unpkg.com/@extra-array/drop-while/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
@@ -35,10 +43,5 @@ array.dropWhile(x, v => v < 4);
 [drop]: https://github.com/nodef/extra-array/wiki/drop
 [dropWhile]: https://github.com/nodef/extra-array/wiki/dropWhile
 [take]: https://github.com/nodef/extra-array/wiki/take
-[:running:]: https://npm.runkit.com/@extra-array/drop-while
-[:package:]: https://www.npmjs.com/package/@extra-array/drop-while
-[:moon:]: https://www.npmjs.com/package/@extra-array/drop-while.min
-[:ledger:]: https://unpkg.com/@extra-array/drop-while/
-[:vhs:]: https://asciinema.org/a/332040
 [dropRight]: https://github.com/nodef/extra-array/wiki/dropRight
 [dropWhileRight]: https://github.com/nodef/extra-array/wiki/dropWhileRight

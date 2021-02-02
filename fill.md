@@ -1,4 +1,12 @@
-Fills with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Fills with given value.
+[:package:](https://www.npmjs.com/package/@extra-array/fill)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/fill)
+[:vhs:](https://asciinema.org/a/332044)
+[:moon:](https://www.npmjs.com/package/@extra-array/fill.min)
+[:scroll:](https://unpkg.com/@extra-array/fill/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [fill], [fill$].
 
@@ -36,10 +44,5 @@ array.fill(x, 2, 1, 3);
 - [_.fill: lodash](https://lodash.com/docs/4.17.15#fill)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-array/fill
-[:package:]: https://www.npmjs.com/package/@extra-array/fill
-[:moon:]: https://www.npmjs.com/package/@extra-array/fill.min
-[:ledger:]: https://unpkg.com/@extra-array/fill/
 [fill]: https://github.com/nodef/extra-array/wiki/fill
 [fill$]: https://github.com/nodef/extra-array/wiki/fill$
-[:vhs:]: https://asciinema.org/a/332044

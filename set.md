@@ -1,4 +1,12 @@
-Sets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Sets value at index.
+[:package:](https://www.npmjs.com/package/@extra-array/set)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/set)
+[:vhs:](https://asciinema.org/a/332126)
+[:moon:](https://www.npmjs.com/package/@extra-array/set.min)
+[:scroll:](https://unpkg.com/@extra-array/set/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [set], [set$], [setPath$].<br>
 > Similar: [get], [set], [remove].
@@ -32,13 +40,8 @@ array.set(x, 3, 80);
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
-[:running:]: https://npm.runkit.com/@extra-array/set
-[:package:]: https://www.npmjs.com/package/@extra-array/set
-[:moon:]: https://www.npmjs.com/package/@extra-array/set.min
-[:ledger:]: https://unpkg.com/@extra-array/set/
 [set]: https://github.com/nodef/extra-array/wiki/set
 [set$]: https://github.com/nodef/extra-array/wiki/set$
 [get]: https://github.com/nodef/extra-array/wiki/get
-[:vhs:]: https://asciinema.org/a/332126
 [remove]: https://github.com/nodef/extra-array/wiki/remove
 [setPath$]: https://github.com/nodef/extra-array/wiki/setPath$

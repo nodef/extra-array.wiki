@@ -1,4 +1,12 @@
-Lists all possible infixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible infixes.
+[:package:](https://www.npmjs.com/package/@extra-array/infixes)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/infixes)
+[:vhs:](https://asciinema.org/a/332067)
+[:moon:](https://www.npmjs.com/package/@extra-array/infixes.min)
+[:scroll:](https://unpkg.com/@extra-array/infixes/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [infix], [infixes], [hasInfix], [searchInfix].
 
@@ -28,12 +36,7 @@ const array = require("extra-array");
 
 - [Data.List.infixes: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:infixes)
 
-[:running:]: https://npm.runkit.com/@extra-array/infixes
-[:package:]: https://www.npmjs.com/package/@extra-array/infixes
-[:moon:]: https://www.npmjs.com/package/@extra-array/infixes.min
 [infix]: https://github.com/nodef/extra-array/wiki/infix
 [infixes]: https://github.com/nodef/extra-array/wiki/infixes
 [hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
-[:ledger:]: https://unpkg.com/@extra-array/infixes/
-[:vhs:]: https://asciinema.org/a/332067
 [searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix

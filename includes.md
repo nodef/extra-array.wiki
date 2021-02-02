@@ -1,4 +1,12 @@
-Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if array has a value.
+[:package:](https://www.npmjs.com/package/@extra-array/includes)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/includes)
+[:vhs:](https://asciinema.org/a/332062)
+[:moon:](https://www.npmjs.com/package/@extra-array/includes.min)
+[:scroll:](https://unpkg.com/@extra-array/includes/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [search], [indexOf], [isValue], [includes].
 
@@ -32,12 +40,7 @@ array.includes(x, -3);
 - [Array.includes: sugarjs](https://sugarjs.com/docs/#/ES7/Array/includes)
 - [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-array/includes
-[:package:]: https://www.npmjs.com/package/@extra-array/includes
-[:moon:]: https://www.npmjs.com/package/@extra-array/includes.min
-[:ledger:]: https://unpkg.com/@extra-array/includes/
 [search]: https://github.com/nodef/extra-array/wiki/search
 [indexOf]: https://github.com/nodef/extra-array/wiki/indexOf
 [isValue]: https://github.com/nodef/extra-array/wiki/isValue
 [includes]: https://github.com/nodef/extra-array/wiki/includes
-[:vhs:]: https://asciinema.org/a/332062

@@ -1,4 +1,12 @@
-Picks an arbitrary suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary suffix.
+[:package:](https://www.npmjs.com/package/@extra-array/suffix)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/suffix)
+[:vhs:](https://asciinema.org/a/332140)
+[:moon:](https://www.npmjs.com/package/@extra-array/suffix.min)
+[:scroll:](https://unpkg.com/@extra-array/suffix/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [suffix], [suffixes], [hasSuffix].
 
@@ -25,11 +33,6 @@ array.suffix(x, -1, 0.5);
 // [ 2, 3 ]
 ```
 
-[:running:]: https://npm.runkit.com/@extra-array/suffix
-[:package:]: https://www.npmjs.com/package/@extra-array/suffix
-[:moon:]: https://www.npmjs.com/package/@extra-array/suffix.min
 [suffix]: https://github.com/nodef/extra-array/wiki/suffix
 [suffixes]: https://github.com/nodef/extra-array/wiki/suffixes
 [hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
-[:ledger:]: https://unpkg.com/@extra-array/suffix/
-[:vhs:]: https://asciinema.org/a/332140

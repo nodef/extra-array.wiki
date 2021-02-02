@@ -1,4 +1,12 @@
-Generates array from function application. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Generates array from function application.
+[:package:](https://www.npmjs.com/package/@extra-array/from-apply)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/from-apply)
+[:vhs:](https://asciinema.org/a/332055)
+[:moon:](https://www.npmjs.com/package/@extra-array/from-apply.min)
+[:scroll:](https://unpkg.com/@extra-array/from-apply/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [from], [from$], [fromRange], [fromApply].
 
@@ -32,9 +40,4 @@ array.fromApply(v => v*2, 2, 4);
 [from]: https://github.com/nodef/extra-array/wiki/from
 [fromRange]: https://github.com/nodef/extra-array/wiki/fromRange
 [fromApply]: https://github.com/nodef/extra-array/wiki/fromApply
-[:running:]: https://npm.runkit.com/@extra-array/from-apply
-[:package:]: https://www.npmjs.com/package/@extra-array/from-apply
-[:moon:]: https://www.npmjs.com/package/@extra-array/from-apply.min
-[:ledger:]: https://unpkg.com/@extra-array/from-apply/
-[:vhs:]: https://asciinema.org/a/332055
 [from$]: https://github.com/nodef/extra-array/wiki/from$

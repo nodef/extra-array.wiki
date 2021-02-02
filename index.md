@@ -1,4 +1,12 @@
-Gets zero-based index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets zero-based index.
+[:package:](https://www.npmjs.com/package/@extra-array/index)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/index)
+[:vhs:](https://asciinema.org/a/332063)
+[:moon:](https://www.npmjs.com/package/@extra-array/index.min)
+[:scroll:](https://unpkg.com/@extra-array/index/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
@@ -32,12 +40,7 @@ array.index(x, -10);
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
-[:running:]: https://npm.runkit.com/@extra-array/index
-[:package:]: https://www.npmjs.com/package/@extra-array/index
-[:moon:]: https://www.npmjs.com/package/@extra-array/index.min
-[:ledger:]: https://unpkg.com/@extra-array/index/
 [index]: https://github.com/nodef/extra-array/wiki/index
 [indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
 [size]: https://github.com/nodef/extra-array/wiki/size
 [isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/332063

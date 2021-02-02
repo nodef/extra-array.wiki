@@ -1,4 +1,12 @@
-Finds index of first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds index of first value passing a test.
+[:package:](https://www.npmjs.com/package/@extra-array/search)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/search)
+[:vhs:](https://asciinema.org/a/332122)
+[:moon:](https://www.npmjs.com/package/@extra-array/search.min)
+[:scroll:](https://unpkg.com/@extra-array/search/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
@@ -9,7 +17,7 @@ Finds index of first value passing a test. [:running:] [:vhs:] [:package:] [:moo
 array.search(x, ft);
 // x:  an array
 // ft: test function (v, i, x)
-// --> index of value, -1 if not found
+// → index of value, -1 if not found
 ```
 
 ```javascript
@@ -38,13 +46,8 @@ array.search(x, 2, null, v => Math.abs(v));
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
 - [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
 
-[:running:]: https://npm.runkit.com/@extra-array/search
-[:package:]: https://www.npmjs.com/package/@extra-array/search
-[:moon:]: https://www.npmjs.com/package/@extra-array/search.min
-[:ledger:]: https://unpkg.com/@extra-array/search/
 [search]: https://github.com/nodef/extra-array/wiki/search
 [searchRight]: https://github.com/nodef/extra-array/wiki/searchRight
 [searchAll]: https://github.com/nodef/extra-array/wiki/searchAll
-[:vhs:]: https://asciinema.org/a/332122
 [scan]: https://github.com/nodef/extra-array/wiki/scan
 [find]: https://github.com/nodef/extra-array/wiki/find

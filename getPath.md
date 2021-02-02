@@ -1,4 +1,12 @@
-Gets value at path in a nested array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets value at path in a nested array.
+[:package:](https://www.npmjs.com/package/@extra-array/get-path)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/get-path)
+[:vhs:](https://asciinema.org/a/343813)
+[:moon:](https://www.npmjs.com/package/@extra-array/get-path.min)
+[:scroll:](https://unpkg.com/@extra-array/get-path/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
@@ -44,8 +52,3 @@ array.getPath(x, [0, 1, 2]);
 [removePath$]: https://github.com/nodef/extra-array/wiki/removePath$
 [set]: https://github.com/nodef/extra-array/wiki/set
 [remove]: https://github.com/nodef/extra-array/wiki/remove
-[:running:]: https://npm.runkit.com/@extra-array/get-path
-[:vhs:]: https://asciinema.org/a/343813
-[:package:]: https://www.npmjs.com/package/@extra-array/get-path
-[:moon:]: https://www.npmjs.com/package/@extra-array/get-path.min
-[:ledger:]: https://unpkg.com/@extra-array/get-path/

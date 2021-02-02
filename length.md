@@ -1,4 +1,12 @@
-Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Counts the number of values.
+[:package:](https://www.npmjs.com/package/@extra-array/length)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/length)
+[:vhs:](https://asciinema.org/a/332092)
+[:moon:](https://www.npmjs.com/package/@extra-array/length.min)
+[:scroll:](https://unpkg.com/@extra-array/length/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
@@ -37,9 +45,4 @@ array.length(x, 1, 3);
 [index]: https://github.com/nodef/extra-array/wiki/index
 [indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
 [size]: https://github.com/nodef/extra-array/wiki/size
-[:running:]: https://npm.runkit.com/@extra-array/length
-[:package:]: https://www.npmjs.com/package/@extra-array/length
-[:moon:]: https://www.npmjs.com/package/@extra-array/length.min
-[:ledger:]: https://unpkg.com/@extra-array/length/
 [isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/332092

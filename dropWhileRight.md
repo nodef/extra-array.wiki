@@ -1,4 +1,12 @@
-Discards values from right, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards values from right, while a test passes.
+[:package:](https://www.npmjs.com/package/@extra-array/drop-while-right)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/drop-while-right)
+[:vhs:](https://asciinema.org/a/339739)
+[:moon:](https://www.npmjs.com/package/@extra-array/drop-while-right.min)
+[:scroll:](https://unpkg.com/@extra-array/drop-while-right/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
@@ -31,11 +39,6 @@ array.dropWhileRight(x, v => v >= 4);
 - [Data.List.dropWhile: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:dropWhile)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
-[:vhs:]: https://asciinema.org/a/339739
-[:running:]: https://npm.runkit.com/@extra-array/drop-while-right
-[:package:]: https://www.npmjs.com/package/@extra-array/drop-while-right
-[:moon:]: https://www.npmjs.com/package/@extra-array/drop-while-right.min
-[:ledger:]: https://unpkg.com/@extra-array/drop-while-right/
 [drop]: https://github.com/nodef/extra-array/wiki/drop
 [dropRight]: https://github.com/nodef/extra-array/wiki/dropRight
 [dropWhile]: https://github.com/nodef/extra-array/wiki/dropWhile

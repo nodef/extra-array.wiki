@@ -1,4 +1,12 @@
-Lists cartesian product of arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists cartesian product of arrays.
+[:package:](https://www.npmjs.com/package/@extra-array/cartesian-product)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/cartesian-product)
+[:vhs:](https://asciinema.org/a/332024)
+[:moon:](https://www.npmjs.com/package/@extra-array/cartesian-product.min)
+[:scroll:](https://unpkg.com/@extra-array/cartesian-product/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [cartesianProduct], [zip].
 
@@ -47,8 +55,3 @@ array.cartesianProduct([x, y], ([a, b]) => a + b);
 
 [cartesianProduct]: https://github.com/nodef/extra-array/wiki/cartesianProduct
 [zip]: https://github.com/nodef/extra-array/wiki/zip
-[:running:]: https://npm.runkit.com/@extra-array/cartesian-product
-[:package:]: https://www.npmjs.com/package/@extra-array/cartesian-product
-[:moon:]: https://www.npmjs.com/package/@extra-array/cartesian-product.min
-[:ledger:]: https://unpkg.com/@extra-array/cartesian-product/
-[:vhs:]: https://asciinema.org/a/332024

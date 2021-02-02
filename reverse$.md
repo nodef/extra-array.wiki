@@ -1,4 +1,12 @@
-Reverses the array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Reverses the array.
+[:package:](https://www.npmjs.com/package/@extra-array/reverse-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/reverse-update)
+[:vhs:](undefined)
+[:moon:](https://www.npmjs.com/package/@extra-array/reverse-update.min)
+[:scroll:](https://unpkg.com/@extra-array/reverse-update/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [reverse], [reverse$].<br>
 > Similar: [repeat], [cycle], [rotate], [reverse].
@@ -8,7 +16,7 @@ Reverses the array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 ```javascript
 array.reverse$(x);
 // x: an array (updated)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -35,11 +43,6 @@ x;
 
 [reverse]: https://github.com/nodef/extra-array/wiki/reverse
 [reverse$]: https://github.com/nodef/extra-array/wiki/reverse$
-[:running:]: https://npm.runkit.com/@extra-array/reverse-update
-[:vhs:]: https://asciinema.org/a/332156
-[:package:]: https://www.npmjs.com/package/@extra-array/reverse-update
-[:moon:]: https://www.npmjs.com/package/@extra-array/reverse-update.min
-[:ledger:]: https://unpkg.com/@extra-array/reverse-update/
 [repeat]: https://github.com/nodef/extra-array/wiki/repeat
 [cycle]: https://github.com/nodef/extra-array/wiki/cycle
 [rotate]: https://github.com/nodef/extra-array/wiki/rotate

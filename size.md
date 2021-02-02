@@ -1,4 +1,12 @@
-Counts the number of values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Counts the number of values.
+[:package:](https://www.npmjs.com/package/@extra-array/size)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/size)
+[:vhs:](https://asciinema.org/a/332129)
+[:moon:](https://www.npmjs.com/package/@extra-array/size.min)
+[:scroll:](https://unpkg.com/@extra-array/size/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
@@ -34,12 +42,7 @@ array.size(x, 1, 3);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 
-[:running:]: https://npm.runkit.com/@extra-array/size
-[:package:]: https://www.npmjs.com/package/@extra-array/size
-[:moon:]: https://www.npmjs.com/package/@extra-array/size.min
-[:ledger:]: https://unpkg.com/@extra-array/size/
 [index]: https://github.com/nodef/extra-array/wiki/index
 [indexRange]: https://github.com/nodef/extra-array/wiki/indexRange
 [size]: https://github.com/nodef/extra-array/wiki/size
 [isEmpty]: https://github.com/nodef/extra-array/wiki/isEmpty
-[:vhs:]: https://asciinema.org/a/332129

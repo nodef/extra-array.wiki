@@ -1,4 +1,12 @@
-Adds values to the end. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Adds values to the end.
+[:package:](https://www.npmjs.com/package/@extra-array/push-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/push-update)
+[:vhs:](https://asciinema.org/a/332111)
+[:moon:](https://www.npmjs.com/package/@extra-array/push-update.min)
+[:scroll:](https://unpkg.com/@extra-array/push-update/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [push], [push$].<br>
 > Similar: [push], [pop], [shift], [unshift].
@@ -9,7 +17,7 @@ Adds values to the end. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 array.push$(x, ...vs);
 // x:  an array (updated)
 // vs: values to add
-// --> x
+// → x
 ```
 
 ```javascript
@@ -35,13 +43,8 @@ array.push$(x, 3, 4);
 
 - [Array.prototype.push: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 
-[:running:]: https://npm.runkit.com/@extra-array/push-update
-[:package:]: https://www.npmjs.com/package/@extra-array/push-update
-[:moon:]: https://www.npmjs.com/package/@extra-array/push-update.min
-[:ledger:]: https://unpkg.com/@extra-array/push-update/
 [push]: https://github.com/nodef/extra-array/wiki/push
 [push$]: https://github.com/nodef/extra-array/wiki/push$
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [shift]: https://github.com/nodef/extra-array/wiki/shift
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
-[:vhs:]: https://asciinema.org/a/332111

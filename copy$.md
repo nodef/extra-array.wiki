@@ -1,4 +1,12 @@
-Copies part of array to another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Copies part of array to another.
+[:package:](https://www.npmjs.com/package/@extra-array/copy-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/copy-update)
+[:vhs:](https://asciinema.org/a/332029)
+[:moon:](https://www.npmjs.com/package/@extra-array/copy-update.min)
+[:scroll:](https://unpkg.com/@extra-array/copy-update/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [copy], [copy$].<br>
 > Similar: [copy], [copyWithin], [moveWithin].
@@ -12,7 +20,7 @@ array.copy$(x, y, [j], [i], [I]);
 // j: write index (0)
 // i: read start index (0)
 // I: read end index (X)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -48,12 +56,7 @@ array.copy$(x, y, 1, 1, 2);
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 - [Collections.copy: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
 
-[:running:]: https://npm.runkit.com/@extra-array/copy-update
-[:package:]: https://www.npmjs.com/package/@extra-array/copy-update
-[:moon:]: https://www.npmjs.com/package/@extra-array/copy-update.min
-[:ledger:]: https://unpkg.com/@extra-array/copy-update/
 [copy]: https://github.com/nodef/extra-array/wiki/copy
 [copy$]: https://github.com/nodef/extra-array/wiki/copy$
 [copyWithin]: https://github.com/nodef/extra-array/wiki/copyWithin
-[:vhs:]: https://asciinema.org/a/332029
 [moveWithin]: https://github.com/nodef/extra-array/wiki/moveWithin

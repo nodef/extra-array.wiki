@@ -1,4 +1,12 @@
-Places values of an array between another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Places values of an array between another.
+[:package:](https://www.npmjs.com/package/@extra-array/intermix)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/intermix)
+[:vhs:](https://asciinema.org/a/332070)
+[:moon:](https://www.npmjs.com/package/@extra-array/intermix.min)
+[:scroll:](https://unpkg.com/@extra-array/intermix/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
@@ -41,12 +49,7 @@ array.intermix(x, y, 1, 2);
 - [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
 
-[:running:]: https://npm.runkit.com/@extra-array/intermix
-[:package:]: https://www.npmjs.com/package/@extra-array/intermix
-[:moon:]: https://www.npmjs.com/package/@extra-array/intermix.min
-[:ledger:]: https://unpkg.com/@extra-array/intermix/
 [interleave]: https://github.com/nodef/extra-array/wiki/interleave
 [intermix]: https://github.com/nodef/extra-array/wiki/intermix
 [interpolate]: https://github.com/nodef/extra-array/wiki/interpolate
 [intersperse]: https://github.com/nodef/extra-array/wiki/intersperse
-[:vhs:]: https://asciinema.org/a/332070

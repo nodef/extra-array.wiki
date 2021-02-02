@@ -1,4 +1,12 @@
-Picks an arbitrary prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary prefix.
+[:package:](https://www.npmjs.com/package/@extra-array/prefix)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/prefix)
+[:vhs:](https://asciinema.org/a/332109)
+[:moon:](https://www.npmjs.com/package/@extra-array/prefix.min)
+[:scroll:](https://unpkg.com/@extra-array/prefix/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [prefix], [prefixes], [hasPrefix].
 
@@ -25,11 +33,6 @@ array.prefix(x, -1, 0.5);
 // [ 1, 2 ]
 ```
 
-[:running:]: https://npm.runkit.com/@extra-array/prefix
-[:package:]: https://www.npmjs.com/package/@extra-array/prefix
-[:moon:]: https://www.npmjs.com/package/@extra-array/prefix.min
 [prefix]: https://github.com/nodef/extra-array/wiki/prefix
 [prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
 [hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
-[:ledger:]: https://unpkg.com/@extra-array/prefix/
-[:vhs:]: https://asciinema.org/a/332109

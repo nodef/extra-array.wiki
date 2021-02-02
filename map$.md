@@ -1,4 +1,12 @@
-Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Updates values based on map function.
+[:package:](https://www.npmjs.com/package/@extra-array/map-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/map-update)
+[:vhs:](https://asciinema.org/a/332093)
+[:moon:](https://www.npmjs.com/package/@extra-array/map-update.min)
+[:scroll:](https://unpkg.com/@extra-array/map-update/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [map], [map$].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
@@ -9,7 +17,7 @@ Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [
 array.map$(x, fm);
 // x:  an array (updated)
 // fm: map function (v, i, x)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -33,14 +41,9 @@ x;
 - [Array.prototype.map: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
 - [array_map: PHP](https://www.php.net/manual/en/function.array-map.php)
 
-[:running:]: https://npm.runkit.com/@extra-array/map-update
-[:package:]: https://www.npmjs.com/package/@extra-array/map-update
-[:moon:]: https://www.npmjs.com/package/@extra-array/map-update.min
-[:ledger:]: https://unpkg.com/@extra-array/map-update/
 [map]: https://github.com/nodef/extra-array/wiki/map
 [map$]: https://github.com/nodef/extra-array/wiki/map$
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
-[:vhs:]: https://asciinema.org/a/332093
 [reject]: https://github.com/nodef/extra-array/wiki/reject

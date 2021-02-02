@@ -1,4 +1,12 @@
-Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Arranges values in an order.
+[:package:](https://www.npmjs.com/package/@extra-array/sort-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/sort-update)
+[:vhs:](https://asciinema.org/a/332133)
+[:moon:](https://www.npmjs.com/package/@extra-array/sort-update.min)
+[:scroll:](https://unpkg.com/@extra-array/sort-update/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [sort], [sort$].<br>
 > Similar: [sort], [merge].
@@ -10,7 +18,7 @@ array.sort$(x, [fc], [fm]);
 // x:  an array (updated)
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
-// --> x
+// → x
 ```
 
 ```javascript
@@ -42,11 +50,6 @@ array.sort$(x, null, v => Math.abs(v));
 - [Array.prototype.sort: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
 - [Array.sortBy: sugarjs](https://sugarjs.com/docs/#/Array/sortBy)
 
-[:running:]: https://npm.runkit.com/@extra-array/sort-update
-[:package:]: https://www.npmjs.com/package/@extra-array/sort-update
-[:moon:]: https://www.npmjs.com/package/@extra-array/sort-update.min
-[:ledger:]: https://unpkg.com/@extra-array/sort-update/
 [sort]: https://github.com/nodef/extra-array/wiki/sort
 [sort$]: https://github.com/nodef/extra-array/wiki/sort$
 [merge]: https://github.com/nodef/extra-array/wiki/merge
-[:vhs:]: https://asciinema.org/a/332133

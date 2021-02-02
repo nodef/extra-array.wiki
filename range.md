@@ -1,4 +1,12 @@
-Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds smallest and largest entries.
+[:package:](https://www.npmjs.com/package/@extra-array/range)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/range)
+[:vhs:](https://asciinema.org/a/332113)
+[:moon:](https://www.npmjs.com/package/@extra-array/range.min)
+[:scroll:](https://unpkg.com/@extra-array/range/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [min], [max], [range].
 
@@ -9,7 +17,7 @@ array.range(x, [fc], [fm]);
 // x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
-// --> [smallest, largest]
+// → [smallest, largest]
 ```
 
 ```javascript
@@ -34,11 +42,6 @@ array.range(x, null, v => Math.abs(v));
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 
-[:running:]: https://npm.runkit.com/@extra-array/range
-[:package:]: https://www.npmjs.com/package/@extra-array/range
-[:moon:]: https://www.npmjs.com/package/@extra-array/range.min
-[:ledger:]: https://unpkg.com/@extra-array/range/
 [min]: https://github.com/nodef/extra-array/wiki/min
 [max]: https://github.com/nodef/extra-array/wiki/max
 [range]: https://github.com/nodef/extra-array/wiki/range
-[:vhs:]: https://asciinema.org/a/332113

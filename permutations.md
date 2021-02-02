@@ -1,4 +1,12 @@
-Lists all possible permutations. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible permutations.
+[:package:](https://www.npmjs.com/package/@extra-array/permutations)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/permutations)
+[:vhs:](https://asciinema.org/a/332961)
+[:moon:](https://www.npmjs.com/package/@extra-array/permutations.min)
+[:scroll:](https://unpkg.com/@extra-array/permutations/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [permutation], [permutations], [hasPermutation].
 
@@ -40,11 +48,6 @@ const array = require("extra-array");
 
 - [Data.List.permutations: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:permutations)
 
-[:running:]: https://npm.runkit.com/@extra-array/permutations
-[:package:]: https://www.npmjs.com/package/@extra-array/permutations
-[:moon:]: https://www.npmjs.com/package/@extra-array/permutations.min
 [permutation]: https://github.com/nodef/extra-array/wiki/permutation
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
-[:ledger:]: https://unpkg.com/@extra-array/permutations/
-[:vhs:]: https://asciinema.org/a/332961

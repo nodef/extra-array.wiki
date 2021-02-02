@@ -1,4 +1,12 @@
-Copies part of array to another. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Copies part of array to another.
+[:package:](https://www.npmjs.com/package/@extra-array/copy)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/copy)
+[:vhs:](https://asciinema.org/a/332030)
+[:moon:](https://www.npmjs.com/package/@extra-array/copy.min)
+[:scroll:](https://unpkg.com/@extra-array/copy/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [copy], [copy$].<br>
 > Similar: [copy], [copyWithin], [moveWithin].
@@ -41,12 +49,7 @@ array.copy(x, y, 1, 1, 2);
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 - [Collections.copy: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
 
-[:running:]: https://npm.runkit.com/@extra-array/copy
-[:package:]: https://www.npmjs.com/package/@extra-array/copy
-[:moon:]: https://www.npmjs.com/package/@extra-array/copy.min
-[:ledger:]: https://unpkg.com/@extra-array/copy/
 [copy]: https://github.com/nodef/extra-array/wiki/copy
 [copy$]: https://github.com/nodef/extra-array/wiki/copy$
 [copyWithin]: https://github.com/nodef/extra-array/wiki/copyWithin
-[:vhs:]: https://asciinema.org/a/332030
 [moveWithin]: https://github.com/nodef/extra-array/wiki/moveWithin

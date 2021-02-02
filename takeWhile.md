@@ -1,4 +1,12 @@
-Keeps values from left, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps values from left, while a test passes.
+[:package:](https://www.npmjs.com/package/@extra-array/take-while)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/take-while)
+[:vhs:](https://asciinema.org/a/332146)
+[:moon:](https://www.npmjs.com/package/@extra-array/take-while.min)
+[:scroll:](https://unpkg.com/@extra-array/take-while/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [take], [takeRight], [takeWhile], [takeWhileRight].<br>
 > Similar: [take], [drop].
@@ -35,10 +43,5 @@ array.takeWhile(x, v => v < 4);
 [take]: https://github.com/nodef/extra-array/wiki/take
 [takeWhile]: https://github.com/nodef/extra-array/wiki/takeWhile
 [drop]: https://github.com/nodef/extra-array/wiki/drop
-[:running:]: https://npm.runkit.com/@extra-array/take-while
-[:package:]: https://www.npmjs.com/package/@extra-array/take-while
-[:moon:]: https://www.npmjs.com/package/@extra-array/take-while.min
-[:ledger:]: https://unpkg.com/@extra-array/take-while/
-[:vhs:]: https://asciinema.org/a/332146
 [takeRight]: https://github.com/nodef/extra-array/wiki/takeRight
 [takeWhileRight]: https://github.com/nodef/extra-array/wiki/takeWhileRight

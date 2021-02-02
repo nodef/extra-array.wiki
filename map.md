@@ -1,4 +1,12 @@
-Updates values based on map function. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Updates values based on map function.
+[:package:](https://www.npmjs.com/package/@extra-array/map)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/map)
+[:vhs:](https://asciinema.org/a/332094)
+[:moon:](https://www.npmjs.com/package/@extra-array/map.min)
+[:scroll:](https://unpkg.com/@extra-array/map/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [map], [map$].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
@@ -31,14 +39,9 @@ array.map(x, v => v * 2);
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
 
-[:running:]: https://npm.runkit.com/@extra-array/map
-[:package:]: https://www.npmjs.com/package/@extra-array/map
-[:moon:]: https://www.npmjs.com/package/@extra-array/map.min
-[:ledger:]: https://unpkg.com/@extra-array/map/
 [map]: https://github.com/nodef/extra-array/wiki/map
 [map$]: https://github.com/nodef/extra-array/wiki/map$
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
-[:vhs:]: https://asciinema.org/a/332094
 [reject]: https://github.com/nodef/extra-array/wiki/reject

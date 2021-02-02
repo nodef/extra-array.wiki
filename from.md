@@ -1,4 +1,12 @@
-Converts iterable to array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Converts iterable to array.
+[:package:](https://www.npmjs.com/package/@extra-array/from)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/from)
+[:vhs:](https://asciinema.org/a/332054)
+[:moon:](https://www.npmjs.com/package/@extra-array/from.min)
+[:scroll:](https://unpkg.com/@extra-array/from/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [from], [from$], [fromRange], [fromApply].
 
@@ -29,11 +37,4 @@ array.from(x);
 [from]: https://github.com/nodef/extra-array/wiki/from
 [fromRange]: https://github.com/nodef/extra-array/wiki/fromRange
 [fromApply]: https://github.com/nodef/extra-array/wiki/fromApply
-[isIterator]: https://github.com/nodef/extra-array/wiki/isIterator
-[iterator]: https://github.com/nodef/extra-array/wiki/iterator
-[:running:]: https://npm.runkit.com/@extra-array/from
-[:package:]: https://www.npmjs.com/package/@extra-array/from
-[:moon:]: https://www.npmjs.com/package/@extra-array/from.min
-[:ledger:]: https://unpkg.com/@extra-array/from/
-[:vhs:]: https://asciinema.org/a/332054
 [from$]: https://github.com/nodef/extra-array/wiki/from$

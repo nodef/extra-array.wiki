@@ -1,4 +1,12 @@
-Checks if array has a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if array has a subsequence.
+[:package:](https://www.npmjs.com/package/@extra-array/has-subsequence)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/has-subsequence)
+[:vhs:](https://asciinema.org/a/343742)
+[:moon:](https://www.npmjs.com/package/@extra-array/has-subsequence.min)
+[:scroll:](https://unpkg.com/@extra-array/has-subsequence/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
@@ -48,9 +56,4 @@ array.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
 [hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
 [hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
 [hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
-[:running:]: https://npm.runkit.com/@extra-array/has-subsequence
-[:vhs:]: https://asciinema.org/a/343742
-[:package:]: https://www.npmjs.com/package/@extra-array/has-subsequence
-[:moon:]: https://www.npmjs.com/package/@extra-array/has-subsequence.min
-[:ledger:]: https://unpkg.com/@extra-array/has-subsequence/
 [hasPath]: https://github.com/nodef/extra-array/wiki/hasPath

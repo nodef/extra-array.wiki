@@ -1,4 +1,12 @@
-Removes value at path in a nested array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes value at path in a nested array.
+[:package:](https://www.npmjs.com/package/@extra-array/remove-path-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/remove-path-update)
+[:vhs:](https://asciinema.org/a/343815)
+[:moon:](https://www.npmjs.com/package/@extra-array/remove-path-update.min)
+[:scroll:](https://unpkg.com/@extra-array/remove-path-update/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [remove], [remove$], [removePath$].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
@@ -10,7 +18,7 @@ Removes value at path in a nested array. [:running:] [:vhs:] [:package:] [:moon:
 array.removePath$(x, p);
 // x: a nested array (updated)
 // p: path
-// --> x
+// → x
 ```
 
 ```javascript
@@ -48,8 +56,3 @@ array.removePath$(x, [0, 1, 2], 100);
 [setPath$]: https://github.com/nodef/extra-array/wiki/setPath$
 [get]: https://github.com/nodef/extra-array/wiki/get
 [set]: https://github.com/nodef/extra-array/wiki/set
-[:running:]: https://npm.runkit.com/@extra-array/remove-path-update
-[:vhs:]: https://asciinema.org/a/343815
-[:package:]: https://www.npmjs.com/package/@extra-array/remove-path-update
-[:moon:]: https://www.npmjs.com/package/@extra-array/remove-path-update.min
-[:ledger:]: https://unpkg.com/@extra-array/remove-path-update/

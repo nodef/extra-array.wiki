@@ -1,4 +1,12 @@
-Gets values from middle. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets values from middle.
+[:package:](https://www.npmjs.com/package/@extra-array/middle)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/middle)
+[:vhs:](https://asciinema.org/a/332099)
+[:moon:](https://www.npmjs.com/package/@extra-array/middle.min)
+[:scroll:](https://unpkg.com/@extra-array/middle/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [left], [middle], [right].
 
@@ -32,12 +40,6 @@ array.middle(x, 1, 2);
 - [Strings.Mid: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.mid?view=netframework-4.8)
 - [Mid: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/mid-function)
 
-[:running:]: https://npm.runkit.com/@extra-array/middle
-[:package:]: https://www.npmjs.com/package/@extra-array/middle
-[:moon:]: https://www.npmjs.com/package/@extra-array/middle.min
-[:ledger:]: https://unpkg.com/@extra-array/middle/
 [middle]: https://github.com/nodef/extra-array/wiki/middle
-[middle$]: https://github.com/nodef/extra-array/wiki/middle$
 [left]: https://github.com/nodef/extra-array/wiki/left
 [right]: https://github.com/nodef/extra-array/wiki/right
-[:vhs:]: https://asciinema.org/a/332099

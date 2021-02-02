@@ -1,4 +1,12 @@
-Gets a part of array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets a part of array.
+[:package:](https://www.npmjs.com/package/@extra-array/slice)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/slice)
+[:vhs:](https://asciinema.org/a/332131)
+[:moon:](https://www.npmjs.com/package/@extra-array/slice.min)
+[:scroll:](https://unpkg.com/@extra-array/slice/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [slice], [slice$].
 
@@ -34,10 +42,5 @@ array.slice(x, -3, -1);
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [_.slice: lodash](https://lodash.com/docs/4.17.15#slice)
 
-[:running:]: https://npm.runkit.com/@extra-array/slice
-[:package:]: https://www.npmjs.com/package/@extra-array/slice
-[:moon:]: https://www.npmjs.com/package/@extra-array/slice.min
-[:ledger:]: https://unpkg.com/@extra-array/slice/
 [slice]: https://github.com/nodef/extra-array/wiki/slice
 [slice$]: https://github.com/nodef/extra-array/wiki/slice$
-[:vhs:]: https://asciinema.org/a/332131

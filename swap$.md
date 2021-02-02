@@ -1,4 +1,12 @@
-Exchanges two values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Exchanges two values.
+[:package:](https://www.npmjs.com/package/@extra-array/swap-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/swap-update)
+[:vhs:](https://asciinema.org/a/332142)
+[:moon:](https://www.npmjs.com/package/@extra-array/swap-update.min)
+[:scroll:](https://unpkg.com/@extra-array/swap-update/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [swap], [swap$].
 
@@ -9,7 +17,7 @@ array.swap$(x, i, j);
 // x: an array (updated)
 // i: an index
 // j: another index
-// --> x
+// → x
 ```
 
 ```javascript
@@ -37,10 +45,5 @@ array.swap$(x, 0, 3);
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
 
-[:running:]: https://npm.runkit.com/@extra-array/swap-update
-[:package:]: https://www.npmjs.com/package/@extra-array/swap-update
-[:moon:]: https://www.npmjs.com/package/@extra-array/swap-update.min
-[:ledger:]: https://unpkg.com/@extra-array/swap-update/
 [swap]: https://github.com/nodef/extra-array/wiki/swap
 [swap$]: https://github.com/nodef/extra-array/wiki/swap$
-[:vhs:]: https://asciinema.org/a/332142

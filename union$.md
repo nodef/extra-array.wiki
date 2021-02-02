@@ -1,4 +1,12 @@
-Gives values present in any array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values present in any array.
+[:package:](https://www.npmjs.com/package/@extra-array/union-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/union-update)
+[:vhs:](https://asciinema.org/a/332147)
+[:moon:](https://www.npmjs.com/package/@extra-array/union-update.min)
+[:scroll:](https://unpkg.com/@extra-array/union-update/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference].
@@ -11,7 +19,7 @@ array.union$(x, y, [fc], [fm]);
 // y:  another array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
-// --> x
+// → x
 ```
 > :stopwatch: Compare function => O(n²).
 
@@ -49,16 +57,8 @@ array.union$(x, y, null, v => Math.abs(v));
 - [_.unionWith: lodash](https://lodash.com/docs/4.17.15#unionWith)
 - [Array.union: sugarjs](https://sugarjs.com/docs/#/Array/union)
 
-[:running:]: https://npm.runkit.com/@extra-array/union-update
-[:package:]: https://www.npmjs.com/package/@extra-array/union-update
-[:moon:]: https://www.npmjs.com/package/@extra-array/union-update.min
-[:ledger:]: https://unpkg.com/@extra-array/union-update/
 [union]: https://github.com/nodef/extra-array/wiki/union
 [union$]: https://github.com/nodef/extra-array/wiki/union$
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection
 [difference]: https://github.com/nodef/extra-array/wiki/difference
-[unique]: https://github.com/nodef/extra-array/wiki/unique
-[isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
-[isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/332147
 [symmetricDifference]: https://github.com/nodef/extra-array/wiki/symmetricDifference

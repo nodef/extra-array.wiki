@@ -1,4 +1,12 @@
-Removes or replaces existing values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes or replaces existing values.
+[:package:](https://www.npmjs.com/package/@extra-array/splice-update)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/splice-update)
+[:vhs:](https://asciinema.org/a/332135)
+[:moon:](https://www.npmjs.com/package/@extra-array/splice-update.min)
+[:scroll:](https://unpkg.com/@extra-array/splice-update/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [splice], [splice$].
 
@@ -42,10 +50,5 @@ array.splice$(x, 2, 2, 30, 40);
 - [Array.insert: sugarjs](https://sugarjs.com/docs/#/Array/insert)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-array/splice-update
-[:package:]: https://www.npmjs.com/package/@extra-array/splice-update
-[:moon:]: https://www.npmjs.com/package/@extra-array/splice-update.min
-[:ledger:]: https://unpkg.com/@extra-array/splice-update/
 [splice]: https://github.com/nodef/extra-array/wiki/splice
 [splice$]: https://github.com/nodef/extra-array/wiki/splice$
-[:vhs:]: https://asciinema.org/a/332135

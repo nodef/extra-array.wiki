@@ -1,4 +1,12 @@
-Breaks array after given indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks array after given indices.
+[:package:](https://www.npmjs.com/package/@extra-array/cut-at-right)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/cut-at-right)
+[:vhs:](https://asciinema.org/a/339732)
+[:moon:](https://www.npmjs.com/package/@extra-array/cut-at-right.min)
+[:scroll:](https://unpkg.com/@extra-array/cut-at-right/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [cut], [cutRight], [cutAt], [cutAtRight].<br>
 > Similar: [cut], [split], [group].
@@ -31,11 +39,6 @@ array.cutAtRight(x, [0, 4]);
 - [Data.List.splitAt: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
 - [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
 
-[:vhs:]: https://asciinema.org/a/339732
-[:running:]: https://npm.runkit.com/@extra-array/cut-at-right
-[:package:]: https://www.npmjs.com/package/@extra-array/cut-at-right
-[:moon:]: https://www.npmjs.com/package/@extra-array/cut-at-right.min
-[:ledger:]: https://unpkg.com/@extra-array/cut-at-right/
 [cut]: https://github.com/nodef/extra-array/wiki/cut
 [cutRight]: https://github.com/nodef/extra-array/wiki/cutRight
 [cutAt]: https://github.com/nodef/extra-array/wiki/cutAt

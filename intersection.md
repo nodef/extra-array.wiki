@@ -1,4 +1,12 @@
-Gives values present in both arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values present in both arrays.
+[:package:](https://www.npmjs.com/package/@extra-array/intersection)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/intersection)
+[:vhs:](https://asciinema.org/a/332072)
+[:moon:](https://www.npmjs.com/package/@extra-array/intersection.min)
+[:scroll:](https://unpkg.com/@extra-array/intersection/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [union], [intersection], [difference], [symmetricDifference].<br>
 > Similar: [isUnique], [isDisjoint], [intersection].
@@ -43,15 +51,9 @@ array.intersection(x, y, null, v => Math.abs(v));
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
 
-[:running:]: https://npm.runkit.com/@extra-array/intersection
-[:package:]: https://www.npmjs.com/package/@extra-array/intersection
-[:moon:]: https://www.npmjs.com/package/@extra-array/intersection.min
-[:ledger:]: https://unpkg.com/@extra-array/intersection/
 [union]: https://github.com/nodef/extra-array/wiki/union
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection
 [difference]: https://github.com/nodef/extra-array/wiki/difference
-[unique]: https://github.com/nodef/extra-array/wiki/unique
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
 [isDisjoint]: https://github.com/nodef/extra-array/wiki/isDisjoint
-[:vhs:]: https://asciinema.org/a/332072
 [symmetricDifference]: https://github.com/nodef/extra-array/wiki/symmetricDifference

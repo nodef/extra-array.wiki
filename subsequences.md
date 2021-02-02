@@ -1,4 +1,12 @@
-Lists all possible subsequences. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Lists all possible subsequences.
+[:package:](https://www.npmjs.com/package/@extra-array/subsequences)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/subsequences)
+[:vhs:](https://asciinema.org/a/332139)
+[:moon:](https://www.npmjs.com/package/@extra-array/subsequences.min)
+[:scroll:](https://unpkg.com/@extra-array/subsequences/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
@@ -33,12 +41,7 @@ const array = require("extra-array");
 
 - [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 
-[:running:]: https://npm.runkit.com/@extra-array/subsequences
-[:package:]: https://www.npmjs.com/package/@extra-array/subsequences
-[:moon:]: https://www.npmjs.com/package/@extra-array/subsequences.min
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
-[:ledger:]: https://unpkg.com/@extra-array/subsequences/
-[:vhs:]: https://asciinema.org/a/332139
 [searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence

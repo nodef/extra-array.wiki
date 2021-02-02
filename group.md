@@ -1,4 +1,12 @@
-Breaks array keeping similar values together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks array keeping similar values together.
+[:package:](https://www.npmjs.com/package/@extra-array/group)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/group)
+[:vhs:](https://asciinema.org/a/332060)
+[:moon:](https://www.npmjs.com/package/@extra-array/group.min)
+[:scroll:](https://unpkg.com/@extra-array/group/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [cut], [split], [group].
 
@@ -35,12 +43,6 @@ array.group(x, null, v => Math.abs(v));
 - [List-Extra.group: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#group)
 - [List-Extra.groupWhile: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#groupWhile)
 
-[:running:]: https://npm.runkit.com/@extra-array/group
-[:package:]: https://www.npmjs.com/package/@extra-array/group
-[:moon:]: https://www.npmjs.com/package/@extra-array/group.min
-[:ledger:]: https://unpkg.com/@extra-array/group/
 [group]: https://github.com/nodef/extra-array/wiki/group
-[partition]: https://github.com/nodef/extra-array/wiki/partition
-[:vhs:]: https://asciinema.org/a/332060
 [cut]: https://github.com/nodef/extra-array/wiki/cut
 [split]: https://github.com/nodef/extra-array/wiki/split

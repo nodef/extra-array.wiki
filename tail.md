@@ -1,4 +1,12 @@
-Gets values except first. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets values except first.
+[:package:](https://www.npmjs.com/package/@extra-array/tail)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/tail)
+[:vhs:](https://asciinema.org/a/332144)
+[:moon:](https://www.npmjs.com/package/@extra-array/tail.min)
+[:scroll:](https://unpkg.com/@extra-array/tail/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [head], [tail], [init], [last].
 
@@ -32,8 +40,3 @@ array.tail([1]);
 [tail]: https://github.com/nodef/extra-array/wiki/tail
 [init]: https://github.com/nodef/extra-array/wiki/init
 [last]: https://github.com/nodef/extra-array/wiki/last
-[:running:]: https://npm.runkit.com/@extra-array/tail
-[:package:]: https://www.npmjs.com/package/@extra-array/tail
-[:moon:]: https://www.npmjs.com/package/@extra-array/tail.min
-[:ledger:]: https://unpkg.com/@extra-array/tail/
-[:vhs:]: https://asciinema.org/a/332144

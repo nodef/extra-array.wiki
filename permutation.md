@@ -1,4 +1,12 @@
-Picks an arbitrary permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary permutation.
+[:package:](https://www.npmjs.com/package/@extra-array/permutation)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/permutation)
+[:vhs:](https://asciinema.org/a/332105)
+[:moon:](https://www.npmjs.com/package/@extra-array/permutation.min)
+[:scroll:](https://unpkg.com/@extra-array/permutation/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [permutation], [permutation$].<br>
 > Similar: [permutation], [permutations], [hasPermutation].
@@ -38,12 +46,7 @@ array.permutation(x, 3, 0.3);
 - [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
-[:running:]: https://npm.runkit.com/@extra-array/permutation
-[:package:]: https://www.npmjs.com/package/@extra-array/permutation
-[:moon:]: https://www.npmjs.com/package/@extra-array/permutation.min
-[:ledger:]: https://unpkg.com/@extra-array/permutation/
 [permutation]: https://github.com/nodef/extra-array/wiki/permutation
 [permutation$]: https://github.com/nodef/extra-array/wiki/permutation$
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
-[:vhs:]: https://asciinema.org/a/332105

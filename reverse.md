@@ -1,4 +1,12 @@
-Reverses the array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Reverses the array.
+[:package:](https://www.npmjs.com/package/@extra-array/reverse)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/reverse)
+[:vhs:](https://asciinema.org/a/332117)
+[:moon:](https://www.npmjs.com/package/@extra-array/reverse.min)
+[:scroll:](https://unpkg.com/@extra-array/reverse/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [reverse], [reverse$].<br>
 > Similar: [repeat], [cycle], [rotate], [reverse].
@@ -29,13 +37,8 @@ array.reverse(x);
 - [_.reverse: lodash](https://lodash.com/docs/4.17.15#reverse)
 - [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-array/reverse
-[:package:]: https://www.npmjs.com/package/@extra-array/reverse
-[:moon:]: https://www.npmjs.com/package/@extra-array/reverse.min
-[:ledger:]: https://unpkg.com/@extra-array/reverse/
 [reverse]: https://github.com/nodef/extra-array/wiki/reverse
 [reverse$]: https://github.com/nodef/extra-array/wiki/reverse$
-[:vhs:]: https://asciinema.org/a/332117
 [repeat]: https://github.com/nodef/extra-array/wiki/repeat
 [cycle]: https://github.com/nodef/extra-array/wiki/cycle
 [rotate]: https://github.com/nodef/extra-array/wiki/rotate

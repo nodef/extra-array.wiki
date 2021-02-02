@@ -1,4 +1,12 @@
-Finds largest entry. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds largest entry.
+[:package:](https://www.npmjs.com/package/@extra-array/max)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/max)
+[:vhs:](https://asciinema.org/a/332095)
+[:moon:](https://www.npmjs.com/package/@extra-array/max.min)
+[:scroll:](https://unpkg.com/@extra-array/max/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [min], [max], [range].
 
@@ -9,7 +17,7 @@ array.max(x, [fc], [fm]);
 // x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
-// --> [index, value]
+// → [index, value]
 ```
 
 ```javascript
@@ -35,12 +43,6 @@ array.max(x, null, v => Math.abs(v));
 - [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
 - [Array.max: sugarjs](https://sugarjs.com/docs/#/Array/max)
 
-[:running:]: https://npm.runkit.com/@extra-array/max
-[:package:]: https://www.npmjs.com/package/@extra-array/max
-[:moon:]: https://www.npmjs.com/package/@extra-array/max.min
-[:ledger:]: https://unpkg.com/@extra-array/max/
 [max]: https://github.com/nodef/extra-array/wiki/max
-[maxIndex]: https://github.com/nodef/extra-array/wiki/maxIndex
 [min]: https://github.com/nodef/extra-array/wiki/min
 [range]: https://github.com/nodef/extra-array/wiki/range
-[:vhs:]: https://asciinema.org/a/332095

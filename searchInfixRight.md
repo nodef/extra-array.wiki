@@ -1,4 +1,12 @@
-Finds last index of an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Finds last index of an infix.
+[:package:](https://www.npmjs.com/package/@extra-array/search-infix-right)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/search-infix-right)
+[:vhs:](https://asciinema.org/a/342307)
+[:moon:](https://www.npmjs.com/package/@extra-array/search-infix-right.min)
+[:scroll:](https://unpkg.com/@extra-array/search-infix-right/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
 > Similar: [hasInfix], [searchInfix].<br>
@@ -42,10 +50,6 @@ array.searchInfixRight(x, y, null, v => Math.abs(v));
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
-[:running:]: https://npm.runkit.com/@extra-array/search-infix-right
-[:package:]: https://www.npmjs.com/package/@extra-array/search-infix-right
-[:moon:]: https://www.npmjs.com/package/@extra-array/search-infix-right.min
-[:ledger:]: https://unpkg.com/@extra-array/search-infix-right/
 [searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix
 [searchInfixRight]: https://github.com/nodef/extra-array/wiki/searchInfixRight
 [searchInfixAll]: https://github.com/nodef/extra-array/wiki/searchInfixAll
@@ -53,4 +57,3 @@ array.searchInfixRight(x, y, null, v => Math.abs(v));
 [search]: https://github.com/nodef/extra-array/wiki/search
 [scan]: https://github.com/nodef/extra-array/wiki/scan
 [find]: https://github.com/nodef/extra-array/wiki/find
-[:vhs:]: https://asciinema.org/a/342307

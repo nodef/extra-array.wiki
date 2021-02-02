@@ -1,4 +1,12 @@
-Checks if array ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if array ends with a suffix.
+[:package:](https://www.npmjs.com/package/@extra-array/has-suffix)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/has-suffix)
+[:vhs:](https://asciinema.org/a/343743)
+[:moon:](https://www.npmjs.com/package/@extra-array/has-suffix.min)
+[:scroll:](https://unpkg.com/@extra-array/has-suffix/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [suffix], [suffixes], [hasSuffix].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
@@ -49,9 +57,4 @@ array.hasSuffix(x, [-3, -4], null, v => Math.abs(v));
 [hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
 [hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
 [hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
-[:running:]: https://npm.runkit.com/@extra-array/has-suffix
-[:vhs:]: https://asciinema.org/a/343743
-[:package:]: https://www.npmjs.com/package/@extra-array/has-suffix
-[:moon:]: https://www.npmjs.com/package/@extra-array/has-suffix.min
-[:ledger:]: https://unpkg.com/@extra-array/has-suffix/
 [hasPath]: https://github.com/nodef/extra-array/wiki/hasPath

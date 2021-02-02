@@ -1,4 +1,12 @@
-Removes last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Removes last value.
+[:package:](https://www.npmjs.com/package/@extra-array/pop)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/pop)
+[:vhs:](https://asciinema.org/a/332108)
+[:moon:](https://www.npmjs.com/package/@extra-array/pop.min)
+[:scroll:](https://unpkg.com/@extra-array/pop/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [pop], [pop$].<br>
 > Similar: [push], [pop], [shift], [unshift].
@@ -31,13 +39,8 @@ array.pop(x);
 - [Array.prototype.pop: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
 
-[:running:]: https://npm.runkit.com/@extra-array/pop
-[:package:]: https://www.npmjs.com/package/@extra-array/pop
-[:moon:]: https://www.npmjs.com/package/@extra-array/pop.min
-[:ledger:]: https://unpkg.com/@extra-array/pop/
 [pop]: https://github.com/nodef/extra-array/wiki/pop
 [pop$]: https://github.com/nodef/extra-array/wiki/pop$
 [push]: https://github.com/nodef/extra-array/wiki/push
 [shift]: https://github.com/nodef/extra-array/wiki/shift
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift
-[:vhs:]: https://asciinema.org/a/332108

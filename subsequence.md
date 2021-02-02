@@ -1,4 +1,12 @@
-Picks an arbitrary subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary subsequence.
+[:package:](https://www.npmjs.com/package/@extra-array/subsequence)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/subsequence)
+[:vhs:](https://asciinema.org/a/332138)
+[:moon:](https://www.npmjs.com/package/@extra-array/subsequence.min)
+[:scroll:](https://unpkg.com/@extra-array/subsequence/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
@@ -36,12 +44,7 @@ array.subsequence(x, 2, 0.3);
 - [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
-[:running:]: https://npm.runkit.com/@extra-array/subsequence
-[:package:]: https://www.npmjs.com/package/@extra-array/subsequence
-[:moon:]: https://www.npmjs.com/package/@extra-array/subsequence.min
 [subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
-[:ledger:]: https://unpkg.com/@extra-array/subsequence/
-[:vhs:]: https://asciinema.org/a/332138
 [searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence

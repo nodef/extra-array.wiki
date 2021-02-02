@@ -1,4 +1,12 @@
-Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Segregates values by similarity.
+[:package:](https://www.npmjs.com/package/@extra-array/partition-as)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/partition-as)
+[:vhs:](https://asciinema.org/a/332103)
+[:moon:](https://www.npmjs.com/package/@extra-array/partition-as.min)
+[:scroll:](https://unpkg.com/@extra-array/partition-as/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [partition], [partitionAs].<br>
 > Similar: [count], [partition].
@@ -9,7 +17,7 @@ Segregates values by similarity. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 array.partitionAs(x, [fm]);
 // x:  an array
 // fm: map function (v, i, x)
-// --> Map {key => values}
+// → Map {key => values}
 ```
 
 ```javascript
@@ -33,12 +41,6 @@ array.partitionAs(x, v => v % 3);
 - [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 - [Array.groupBy: sugarjs](https://sugarjs.com/docs/#/Array/groupBy)
 
-[:running:]: https://npm.runkit.com/@extra-array/partition-as
-[:package:]: https://www.npmjs.com/package/@extra-array/partition-as
-[:moon:]: https://www.npmjs.com/package/@extra-array/partition-as.min
-[:ledger:]: https://unpkg.com/@extra-array/partition-as/
 [partition]: https://github.com/nodef/extra-array/wiki/partition
 [partitionAs]: https://github.com/nodef/extra-array/wiki/partitionAs
-[group]: https://github.com/nodef/extra-array/wiki/group
-[:vhs:]: https://asciinema.org/a/332103
 [count]: https://github.com/nodef/extra-array/wiki/count

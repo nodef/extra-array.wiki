@@ -1,4 +1,12 @@
-Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps values which pass a test.
+[:package:](https://www.npmjs.com/package/@extra-array/filter)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/filter)
+[:vhs:](https://asciinema.org/a/332046)
+[:moon:](https://www.npmjs.com/package/@extra-array/filter.min)
+[:scroll:](https://unpkg.com/@extra-array/filter/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [filter], [filter$], [filterAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
@@ -43,15 +51,10 @@ array.filter(x, v => v % 2 === 0);
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
 
-[:running:]: https://npm.runkit.com/@extra-array/filter
-[:package:]: https://www.npmjs.com/package/@extra-array/filter
-[:moon:]: https://www.npmjs.com/package/@extra-array/filter.min
-[:ledger:]: https://unpkg.com/@extra-array/filter/
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [filter$]: https://github.com/nodef/extra-array/wiki/filter$
 [map]: https://github.com/nodef/extra-array/wiki/map
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
-[:vhs:]: https://asciinema.org/a/332046
 [filterAt]: https://github.com/nodef/extra-array/wiki/filterAt
 [reject]: https://github.com/nodef/extra-array/wiki/reject

@@ -1,4 +1,12 @@
-Discards values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards values which pass a test.
+[:package:](https://www.npmjs.com/package/@extra-array/reject)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/reject)
+[:vhs:](https://asciinema.org/a/339802)
+[:moon:](https://www.npmjs.com/package/@extra-array/reject.min)
+[:scroll:](https://unpkg.com/@extra-array/reject/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [reject], [reject$], [rejectAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
@@ -32,11 +40,6 @@ array.reject(x, v => v % 2 === 0);
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 - [iterable_filter: PHP](https://www.php.net/manual/en/function.iterable-filter.php)
 
-[:vhs:]: https://asciinema.org/a/339802
-[:running:]: https://npm.runkit.com/@extra-array/reject
-[:package:]: https://www.npmjs.com/package/@extra-array/reject
-[:moon:]: https://www.npmjs.com/package/@extra-array/reject.min
-[:ledger:]: https://unpkg.com/@extra-array/reject/
 [reject]: https://github.com/nodef/extra-array/wiki/reject
 [reject$]: https://github.com/nodef/extra-array/wiki/reject$
 [rejectAt]: https://github.com/nodef/extra-array/wiki/rejectAt

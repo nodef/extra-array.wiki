@@ -1,4 +1,12 @@
-Gives values not present in both arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives values not present in both arrays.
+[:package:](https://www.npmjs.com/package/@extra-array/symmetric-difference)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/symmetric-difference)
+[:vhs:](https://asciinema.org/a/339833)
+[:moon:](https://www.npmjs.com/package/@extra-array/symmetric-difference.min)
+[:scroll:](https://unpkg.com/@extra-array/symmetric-difference/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [union], [intersection], [difference], [symmetricDifference].
 
@@ -45,11 +53,6 @@ array.symmetricDifference(x, y, null, v => Math.abs(v));
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
 - [Set.difference: Python](https://www.programiz.com/python-programming/methods/set/difference)
 
-[:vhs:]: https://asciinema.org/a/339833
-[:running:]: https://npm.runkit.com/@extra-array/symmetric-difference
-[:package:]: https://www.npmjs.com/package/@extra-array/symmetric-difference
-[:moon:]: https://www.npmjs.com/package/@extra-array/symmetric-difference.min
-[:ledger:]: https://unpkg.com/@extra-array/symmetric-difference/
 [union]: https://github.com/nodef/extra-array/wiki/union
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection
 [difference]: https://github.com/nodef/extra-array/wiki/difference

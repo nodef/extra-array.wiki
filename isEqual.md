@@ -1,4 +1,12 @@
-Checks if two arrays are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if two arrays are equal.
+[:package:](https://www.npmjs.com/package/@extra-array/is-equal)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/is-equal)
+[:vhs:](https://asciinema.org/a/332078)
+[:moon:](https://www.npmjs.com/package/@extra-array/is-equal.min)
+[:scroll:](https://unpkg.com/@extra-array/is-equal/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [compare], [isEqual].
 
@@ -39,10 +47,5 @@ array.isEqual(x, [11, 12], null, v => v % 10);
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
 - [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
 
-[:running:]: https://npm.runkit.com/@extra-array/is-equal
-[:package:]: https://www.npmjs.com/package/@extra-array/is-equal
-[:moon:]: https://www.npmjs.com/package/@extra-array/is-equal.min
-[:ledger:]: https://unpkg.com/@extra-array/is-equal/
 [compare]: https://github.com/nodef/extra-array/wiki/compare
 [isEqual]: https://github.com/nodef/extra-array/wiki/isEqual
-[:vhs:]: https://asciinema.org/a/332078

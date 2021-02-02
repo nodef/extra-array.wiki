@@ -1,4 +1,12 @@
-Checks if nested array has a path. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if nested array has a path.
+[:package:](https://www.npmjs.com/package/@extra-array/has-path)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/has-path)
+[:vhs:](https://asciinema.org/a/343814)
+[:moon:](https://www.npmjs.com/package/@extra-array/has-path.min)
+[:scroll:](https://unpkg.com/@extra-array/has-path/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [hasValue], [hasPrefix], [hasSuffix], [hasInfix], [hasSubsequence], [hasPermutation], [hasPath].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].
@@ -45,8 +53,3 @@ array.hasPath(x, [0, 1, 2]);
 [getPath]: https://github.com/nodef/extra-array/wiki/getPath
 [setPath$]: https://github.com/nodef/extra-array/wiki/setPath$
 [removePath$]: https://github.com/nodef/extra-array/wiki/removePath$
-[:running:]: https://npm.runkit.com/@extra-array/has-path
-[:vhs:]: https://asciinema.org/a/343814
-[:package:]: https://www.npmjs.com/package/@extra-array/has-path
-[:moon:]: https://www.npmjs.com/package/@extra-array/has-path.min
-[:ledger:]: https://unpkg.com/@extra-array/has-path/

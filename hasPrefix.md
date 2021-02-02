@@ -1,4 +1,12 @@
-Checks if array starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if array starts with a prefix.
+[:package:](https://www.npmjs.com/package/@extra-array/has-prefix)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/has-prefix)
+[:vhs:](https://asciinema.org/a/343741)
+[:moon:](https://www.npmjs.com/package/@extra-array/has-prefix.min)
+[:scroll:](https://unpkg.com/@extra-array/has-prefix/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [prefix], [prefixes], [hasPrefix].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
@@ -49,9 +57,4 @@ array.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 [hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
 [hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
 [hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
-[:running:]: https://npm.runkit.com/@extra-array/has-prefix
-[:vhs:]: https://asciinema.org/a/343741
-[:package:]: https://www.npmjs.com/package/@extra-array/has-prefix
-[:moon:]: https://www.npmjs.com/package/@extra-array/has-prefix.min
-[:ledger:]: https://unpkg.com/@extra-array/has-prefix/
 [hasPath]: https://github.com/nodef/extra-array/wiki/hasPath

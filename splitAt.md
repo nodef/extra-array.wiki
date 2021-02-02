@@ -1,4 +1,12 @@
-Breaks iterable considering indices as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks iterable considering indices as separator.
+[:package:](https://www.npmjs.com/package/@extra-array/split-at)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/split-at)
+[:vhs:](https://asciinema.org/a/339831)
+[:moon:](https://www.npmjs.com/package/@extra-array/split-at.min)
+[:scroll:](https://unpkg.com/@extra-array/split-at/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [split], [splitAt].<br>
 > Similar: [cut], [split], [group].
@@ -34,11 +42,6 @@ array.splitAt(x, [0, 1, 3, 4]);
 - [String.Split: C#](https://docs.microsoft.com/en-us/dotnet/api/system.string.split?view=netcore-3.1)
 - [explode: PHP](https://www.php.net/manual/en/function.explode.php)
 
-[:vhs:]: https://asciinema.org/a/339831
-[:running:]: https://npm.runkit.com/@extra-array/split-at
-[:package:]: https://www.npmjs.com/package/@extra-array/split-at
-[:moon:]: https://www.npmjs.com/package/@extra-array/split-at.min
-[:ledger:]: https://unpkg.com/@extra-array/split-at/
 [split]: https://github.com/nodef/extra-array/wiki/split
 [splitAt]: https://github.com/nodef/extra-array/wiki/splitAt
 [cut]: https://github.com/nodef/extra-array/wiki/cut

@@ -1,4 +1,12 @@
-Discards first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Discards first n values only.
+[:package:](https://www.npmjs.com/package/@extra-array/drop)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/drop)
+[:vhs:](https://asciinema.org/a/332039)
+[:moon:](https://www.npmjs.com/package/@extra-array/drop.min)
+[:scroll:](https://unpkg.com/@extra-array/drop/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
@@ -35,10 +43,5 @@ array.drop(x, 3);
 [drop]: https://github.com/nodef/extra-array/wiki/drop
 [dropWhile]: https://github.com/nodef/extra-array/wiki/dropWhile
 [take]: https://github.com/nodef/extra-array/wiki/take
-[:running:]: https://npm.runkit.com/@extra-array/drop
-[:package:]: https://www.npmjs.com/package/@extra-array/drop
-[:moon:]: https://www.npmjs.com/package/@extra-array/drop.min
-[:ledger:]: https://unpkg.com/@extra-array/drop/
-[:vhs:]: https://asciinema.org/a/332039
 [dropRight]: https://github.com/nodef/extra-array/wiki/dropRight
 [dropWhileRight]: https://github.com/nodef/extra-array/wiki/dropWhileRight

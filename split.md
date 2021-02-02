@@ -1,4 +1,12 @@
-Breaks array considering test as separator. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks array considering test as separator.
+[:package:](https://www.npmjs.com/package/@extra-array/split)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/split)
+[:vhs:](https://asciinema.org/a/332137)
+[:moon:](https://www.npmjs.com/package/@extra-array/split.min)
+[:scroll:](https://unpkg.com/@extra-array/split/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [split], [splitAt].<br>
 > Similar: [cut], [split], [group].
@@ -34,12 +42,7 @@ array.split(x, v => v % 2 === 0);
 - [String.Split: C#](https://docs.microsoft.com/en-us/dotnet/api/system.string.split?view=netcore-3.1)
 - [explode: PHP](https://www.php.net/manual/en/function.explode.php)
 
-[:running:]: https://npm.runkit.com/@extra-array/split
-[:package:]: https://www.npmjs.com/package/@extra-array/split
-[:moon:]: https://www.npmjs.com/package/@extra-array/split.min
-[:ledger:]: https://unpkg.com/@extra-array/split/
 [cut]: https://github.com/nodef/extra-array/wiki/cut
 [split]: https://github.com/nodef/extra-array/wiki/split
-[:vhs:]: https://asciinema.org/a/332137
 [splitAt]: https://github.com/nodef/extra-array/wiki/splitAt
 [group]: https://github.com/nodef/extra-array/wiki/group

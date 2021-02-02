@@ -1,4 +1,12 @@
-Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Picks an arbitrary value.
+[:package:](https://www.npmjs.com/package/@extra-array/value)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/value)
+[:vhs:](https://asciinema.org/a/332152)
+[:moon:](https://www.npmjs.com/package/@extra-array/value.min)
+[:scroll:](https://unpkg.com/@extra-array/value/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [value], [values], [hasValue], [searchValue].
 
@@ -29,12 +37,7 @@ array.value(x, 0.5);
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 
-[:running:]: https://npm.runkit.com/@extra-array/value
-[:package:]: https://www.npmjs.com/package/@extra-array/value
-[:moon:]: https://www.npmjs.com/package/@extra-array/value.min
-[:ledger:]: https://unpkg.com/@extra-array/value/
 [value]: https://github.com/nodef/extra-array/wiki/value
 [values]: https://github.com/nodef/extra-array/wiki/values
 [hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
-[:vhs:]: https://asciinema.org/a/332152
 [searchValue]: https://github.com/nodef/extra-array/wiki/searchValue

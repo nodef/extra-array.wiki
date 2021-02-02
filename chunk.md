@@ -1,4 +1,12 @@
-Breaks array into chunks of given size. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Breaks array into chunks of given size.
+[:package:](https://www.npmjs.com/package/@extra-array/chunk)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/chunk)
+[:vhs:](https://asciinema.org/a/332025)
+[:moon:](https://www.npmjs.com/package/@extra-array/chunk.min)
+[:scroll:](https://unpkg.com/@extra-array/chunk/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 <br>
 
@@ -41,9 +49,3 @@ array.chunk(x, 4, 3);
 - [chunk: @ryancole](https://www.npmjs.com/package/chunk)
 - [iterable.chunk: @zhiyelee](https://www.npmjs.com/package/iterable.chunk)
 - [chunk-iterable: @haio](https://www.npmjs.com/package/chunk-iterable)
-
-[:running:]: https://npm.runkit.com/@extra-array/chunk
-[:package:]: https://www.npmjs.com/package/@extra-array/chunk
-[:moon:]: https://www.npmjs.com/package/@extra-array/chunk.min
-[:ledger:]: https://unpkg.com/@extra-array/chunk/
-[:vhs:]: https://asciinema.org/a/332025

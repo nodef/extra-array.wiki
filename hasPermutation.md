@@ -1,4 +1,12 @@
-Checks if array has a permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if array has a permutation.
+[:package:](https://www.npmjs.com/package/@extra-array/has-permutation)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/has-permutation)
+[:vhs:](https://asciinema.org/a/343740)
+[:moon:](https://www.npmjs.com/package/@extra-array/has-permutation.min)
+[:scroll:](https://unpkg.com/@extra-array/has-permutation/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Similar: [permutation], [permutations], [hasPermutation].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
@@ -47,9 +55,4 @@ array.hasPermutation(x, [3, -1, -2, 4], null, v => Math.abs(v));
 [hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
 [hasSuffix]: https://github.com/nodef/extra-array/wiki/hasSuffix
 [hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
-[:running:]: https://npm.runkit.com/@extra-array/has-permutation
-[:vhs:]: https://asciinema.org/a/343740
-[:package:]: https://www.npmjs.com/package/@extra-array/has-permutation
-[:moon:]: https://www.npmjs.com/package/@extra-array/has-permutation.min
-[:ledger:]: https://unpkg.com/@extra-array/has-permutation/
 [hasPath]: https://github.com/nodef/extra-array/wiki/hasPath

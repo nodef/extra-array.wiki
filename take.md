@@ -1,4 +1,12 @@
-Keeps first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Keeps first n values only.
+[:package:](https://www.npmjs.com/package/@extra-array/take)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
+[:running:](https://npm.runkit.com/@extra-array/take)
+[:vhs:](https://asciinema.org/a/332145)
+[:moon:](https://www.npmjs.com/package/@extra-array/take.min)
+[:scroll:](https://unpkg.com/@extra-array/take/)
+[:newspaper:](https://nodef.github.io/extra-array/)
+[:blue_book:](https://github.com/nodef/extra-array/wiki/)
 
 > Alternatives: [take], [takeRight], [takeWhile], [takeWhileRight].<br>
 > Similar: [take], [drop].
@@ -36,10 +44,5 @@ array.take(x, 3);
 [take]: https://github.com/nodef/extra-array/wiki/take
 [takeWhile]: https://github.com/nodef/extra-array/wiki/takeWhile
 [drop]: https://github.com/nodef/extra-array/wiki/drop
-[:running:]: https://npm.runkit.com/@extra-array/take
-[:package:]: https://www.npmjs.com/package/@extra-array/take
-[:moon:]: https://www.npmjs.com/package/@extra-array/take.min
-[:ledger:]: https://unpkg.com/@extra-array/take/
-[:vhs:]: https://asciinema.org/a/332145
 [takeRight]: https://github.com/nodef/extra-array/wiki/takeRight
 [takeWhileRight]: https://github.com/nodef/extra-array/wiki/takeWhileRight
