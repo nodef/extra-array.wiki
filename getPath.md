@@ -4,6 +4,8 @@ Gets value at path in a nested array. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 array.getPath(x, p);
 // x: a nested array
@@ -24,7 +26,11 @@ array.getPath(x, [0, 1, 2]);
 // undefined
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)

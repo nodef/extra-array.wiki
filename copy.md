@@ -3,6 +3,8 @@ Copies part of array to another. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 > Alternatives: [copy], [copy$].<br>
 > Similar: [copy], [copyWithin], [moveWithin].
 
+<br>
+
 ```javascript
 array.copy(x, y, [j], [i], [I]);
 // x: target array
@@ -30,7 +32,11 @@ array.copy(x, y, 1, 1, 2);
 // [ 1, 20, 3, 4, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 - [Collections.copy: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))

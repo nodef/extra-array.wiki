@@ -3,6 +3,8 @@ Arranges values in an order. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [sort], [sort$].<br>
 > Similar: [sort], [merge].
 
+<br>
+
 ```javascript
 array.sort$(x, [fc], [fm]);
 // x:  an array (updated)
@@ -30,7 +32,11 @@ array.sort$(x, null, v => Math.abs(v));
 // [ 1, -2, -3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Sort.sortBy: Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortBy)
 - [Array.prototype.sort: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)

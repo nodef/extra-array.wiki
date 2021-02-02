@@ -3,6 +3,8 @@ Removes value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [remove], [remove$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 array.remove(x, i);
 // x: an array
@@ -17,7 +19,11 @@ array.remove(x, 2);
 // [ 1, 2, 4, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.splice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)

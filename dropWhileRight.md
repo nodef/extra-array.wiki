@@ -3,6 +3,8 @@ Discards values from right, while a test passes. [:running:] [:vhs:] [:package:]
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
 
+<br>
+
 ```javascript
 array.dropWhileRight(x, ft);
 // x:  an array
@@ -20,7 +22,11 @@ array.dropWhileRight(x, v => v >= 4);
 // [ 1, 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.dropWhile: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:dropWhile)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)

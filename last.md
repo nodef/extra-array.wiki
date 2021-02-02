@@ -2,6 +2,8 @@ Gets last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [head], [tail], [init], [last].
 
+<br>
+
 ```javascript
 array.last(x, [vd]);
 // x:  an array
@@ -18,7 +20,11 @@ array.last([], -1);
 // -1
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.last: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:last)
 - [_.last: lodash](https://lodash.com/docs/4.17.15#last)

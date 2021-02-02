@@ -2,6 +2,8 @@ Gets a part of array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [slice], [slice$].
 
+<br>
+
 ```javascript
 array.slice$(x, [i], [I]);
 // x: an array (updated)
@@ -29,7 +31,11 @@ array.slice$(x, -3, -1);
 // [ 3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 - [_.slice: lodash](https://lodash.com/docs/4.17.15#slice)

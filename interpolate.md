@@ -2,6 +2,8 @@ Estimates new values between existing ones. [:running:] [:vhs:] [:package:] [:mo
 
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
+<br>
+
 ```javascript
 array.interpolate(x, fc);
 // x:  an array

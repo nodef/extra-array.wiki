@@ -3,6 +3,8 @@ Picks an arbitrary permutation. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Alternatives: [permutation], [permutation$].<br>
 > Similar: [permutation], [permutations], [hasPermutation].
 
+<br>
+
 ```javascript
 array.permutation$(x, [n], [r]);
 // x: an array (updated)
@@ -30,7 +32,11 @@ array.permutation$(x, 3, 0.3);
 // [ 5, 3, 1 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [shuffle: PHP](https://www.php.net/manual/en/function.shuffle.php)
 - [Array.shuffle: sugarjs](https://sugarjs.com/docs/#/Array/shuffle)

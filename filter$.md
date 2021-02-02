@@ -3,6 +3,8 @@ Keeps values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 > Alternatives: [filter], [filter$], [filterAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
+<br>
+
 ```javascript
 array.filter$(x, ft);
 // x:  an array (updated)
@@ -25,7 +27,11 @@ array.filter$(x, v => v % 2 === 0);
 // [ 2, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)

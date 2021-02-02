@@ -3,6 +3,8 @@ Copies part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [copyWithin], [copyWithin$].<br>
 > Similar: [copy], [copyWithin], [moveWithin].
 
+<br>
+
 ```javascript
 array.copyWithin$(x, [j], [i], [I]);
 // x: an array (updated)
@@ -31,7 +33,11 @@ array.copyWithin$(x, 3, 1, 2);
 // [ 1, 2, 3, 2, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 

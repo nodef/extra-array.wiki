@@ -3,6 +3,8 @@ Rotates values in array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [rotate], [rotate$].<br>
 > Similar: [repeat], [cycle], [rotate], [reverse].
 
+<br>
+
 ```javascript
 array.rotate(x, [n]);
 // x: an array
@@ -23,7 +25,11 @@ array.rotate(x, -1);
 // [ 4, 1, 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Collections.rotate: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#rotate(java.util.List,%20int))
 - [arr-rotate: @kevva](https://www.npmjs.com/package/arr-rotate)

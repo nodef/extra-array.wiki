@@ -2,6 +2,8 @@ Checks if arrays have no value in common. [:running:] [:vhs:] [:package:] [:moon
 
 > Similar: [isUnique], [isDisjoint], [intersection].
 
+<br>
+
 ```javascript
 array.isDisjoint(x, y, [fc], [fm]);
 // x:  an array
@@ -28,7 +30,11 @@ array.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
 - [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)

@@ -3,6 +3,8 @@ Finds index of last value passing a test. [:running:] [:vhs:] [:package:] [:moon
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 array.searchRight(x, ft);
 // x:  an array
@@ -25,7 +27,11 @@ array.searchRight(x, 2, null, v => Math.abs(v));
 // 3               ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

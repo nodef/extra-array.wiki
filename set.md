@@ -3,6 +3,8 @@ Sets value at index. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [set], [set$], [setPath$].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 array.set(x, i, v);
 // x: an array
@@ -21,7 +23,11 @@ array.set(x, 3, 80);
 // [ 2, 4, 6, 80 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
 - [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))

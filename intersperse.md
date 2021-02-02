@@ -2,6 +2,8 @@ Places a separator between every value. [:running:] [:vhs:] [:package:] [:moon:]
 
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
+<br>
+
 ```javascript
 array.intersperse(x, v);
 // x: an array
@@ -20,7 +22,11 @@ array.intersperse(x, 10);
 // [ 1, 10, 2, 10, 3, 10, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)

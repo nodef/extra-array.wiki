@@ -2,6 +2,8 @@ Lists all possible subsequences. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 
 > Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
+<br>
+
 ```javascript
 array.subsequences(x, [n]);
 // x: an array
@@ -23,7 +25,11 @@ const array = require('extra-array');
 // ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 

@@ -3,6 +3,8 @@ Checks if array ends with a suffix. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [suffix], [suffixes], [hasSuffix].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
 
+<br>
+
 ```javascript
 array.hasSuffix(x, y, [fc], [fm]);
 // x:  an array
@@ -28,7 +30,11 @@ array.hasSuffix(x, [-3, -4], null, v => Math.abs(v));
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isSuffixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSuffixOf)
 - [List-Extra.isSuffixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSuffixOf)

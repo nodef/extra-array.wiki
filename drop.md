@@ -3,6 +3,8 @@ Discards first n values only. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:
 > Alternatives: [drop], [dropRight], [dropWhile], [dropWhileRight].<br>
 > Similar: [take], [drop].
 
+<br>
+
 ```javascript
 array.drop(x, [n]);
 // x: an array
@@ -20,7 +22,11 @@ array.drop(x, 3);
 // [ 4, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.drop: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:drop)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)

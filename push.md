@@ -3,6 +3,8 @@ Adds values to the end. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [push], [push$].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
+<br>
+
 ```javascript
 array.push(x, ...vs);
 // x:  an array
@@ -20,7 +22,11 @@ array.push(x, 3, 4);
 // [ 1, 2, 3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.push: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)

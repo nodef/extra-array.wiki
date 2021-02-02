@@ -3,6 +3,8 @@ Checks if array has a permutation. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Similar: [permutation], [permutations], [hasPermutation].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
 
+<br>
+
 ```javascript
 array.hasPermutation(x, y, [fc], [fm]);
 // x:  an array
@@ -28,7 +30,11 @@ array.hasPermutation(x, [3, -1, -2, 4], null, v => Math.abs(v));
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.permutations: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:permutations)
 - [List-Extra.isPermutationOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isPermutationOf)

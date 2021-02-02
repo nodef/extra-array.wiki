@@ -3,6 +3,8 @@ Moves part of array within. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [moveWithin], [moveWithin$].<br>
 > Similar: [copy], [copyWithin], [moveWithin].
 
+<br>
+
 ```javascript
 array.moveWithin(x, [j], [i], [I]);
 // x: an array
@@ -22,7 +24,11 @@ array.moveWithin(x, 6, 3, 5);
 // [ 1, 2, 3, 6, 4, 5 ] (4,5 to right)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
 - [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)

@@ -2,6 +2,8 @@ Places values of an array between another. [:running:] [:vhs:] [:package:] [:moo
 
 > Similar: [interleave], [intermix], [interpolate], [intersperse].
 
+<br>
+
 ```javascript
 array.intermix(x, y, [m], [n], [s], [t]);
 // x: an array
@@ -30,7 +32,11 @@ array.intermix(x, y, 1, 2);
 // [ 1, 10, 20, 2, 30, 10, 3, 20, 30, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
 - [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)

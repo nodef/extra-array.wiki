@@ -3,6 +3,8 @@ Reduces values to a single value. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [reduce], [reduceRight].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
+<br>
+
 ```javascript
 array.reduce(x, fr, [acc]);
 // x:   an array
@@ -21,7 +23,11 @@ array.reduce(x, (acc, v) => acc+v, 100);
 // 110
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.reduce: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:reduce)
 - [Array.prototype.reduce: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)

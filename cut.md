@@ -3,6 +3,8 @@ Breaks array when test passes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 > Alternatives: [cut], [cutRight].<br>
 > Similar: [cut], [split], [group].
 
+<br>
+
 ```javascript
 array.cut(x, ft);
 // x:  an array
@@ -20,7 +22,11 @@ array.cut(x, [0, 4]);
 // [ [], [ 1, 2, 3, 4 ], [ 5 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.splitAt: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
 - [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)

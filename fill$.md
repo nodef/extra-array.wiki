@@ -2,6 +2,8 @@ Fills with given value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [fill], [fill$].
 
+<br>
+
 ```javascript
 array.fill$(x, v, [i], [I]);
 // x: an array (updated)
@@ -30,7 +32,11 @@ array.fill$(x, 2, 1, 3);
 // [ 1, 2, 2, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.fill: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
 - [_.fill: lodash](https://lodash.com/docs/4.17.15#fill)

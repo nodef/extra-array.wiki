@@ -2,6 +2,8 @@ Lists all possible suffixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [suffix], [suffixes], [hasSuffix].
 
+<br>
+
 ```javascript
 array.suffixes(x, [n]);
 // x: an array
@@ -18,7 +20,11 @@ const array = require('extra-array');
 // [ [ 1, 2, 3 ], [ 2, 3 ], [ 3 ], [] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.tails: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tails)
 

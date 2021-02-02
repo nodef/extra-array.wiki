@@ -3,6 +3,8 @@ Checks if array starts with a prefix. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [prefix], [prefixes], [hasPrefix].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
 
+<br>
+
 ```javascript
 array.hasPrefix(x, y, [fc], [fm]);
 // x:  an array
@@ -28,7 +30,11 @@ array.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isPrefixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isPrefixOf)
 - [List-Extra.isPrefixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isPrefixOf)

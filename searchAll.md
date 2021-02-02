@@ -3,6 +3,8 @@ Finds indices of values passing a test. [:running:] [:vhs:] [:package:] [:moon:]
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 array.searchAll(x, ft);
 // x:  an array
@@ -24,7 +26,11 @@ array.searchAll(x, 2, null, v => Math.abs(v));
 // [ 1, 3 ] ^      ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndices: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndices)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

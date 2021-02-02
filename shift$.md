@@ -3,6 +3,8 @@ Removes first value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [shift], [shift$].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
+<br>
+
 ```javascript
 array.shift$(x);
 // x: an array (updated)
@@ -24,7 +26,11 @@ array.shift$(x);
 // [2, 3, 4]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 

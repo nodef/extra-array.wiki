@@ -3,6 +3,8 @@ Appends values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [concat], [concat$].<br>
 > Similar: [concat], [join].
 
+<br>
+
 ```javascript
 array.concat(...xs);
 // xs: arrays
@@ -20,7 +22,11 @@ array.concat(x, y, y);
 // [ 1, 2, 3, 4, 3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)

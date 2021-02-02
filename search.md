@@ -3,6 +3,8 @@ Finds index of first value passing a test. [:running:] [:vhs:] [:package:] [:moo
 > Alternatives: [search], [searchRight], [searchAll].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 array.search(x, ft);
 // x:  an array
@@ -26,7 +28,11 @@ array.search(x, 2, null, v => Math.abs(v));
 // 1         ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

@@ -3,6 +3,8 @@ Checks if nested array has a path. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Alternatives: [hasValue], [hasPrefix], [hasSuffix], [hasInfix], [hasSubsequence], [hasPermutation], [hasPath].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].
 
+<br>
+
 ```javascript
 array.hasPath(x, p);
 // x: a nested array
@@ -23,7 +25,11 @@ array.hasPath(x, [0, 1, 2]);
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)

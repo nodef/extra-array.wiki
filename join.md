@@ -2,6 +2,8 @@ Joins values together. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [concat], [join].
 
+<br>
+
 ```javascript
 array.join(x, [sep]);
 // x:   an array
@@ -19,7 +21,11 @@ array.join(x, ' : ');
 // '1 : 2'
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
 - [_.join: lodash](https://lodash.com/docs/4.17.15#join)

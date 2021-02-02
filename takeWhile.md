@@ -3,6 +3,8 @@ Keeps values from left, while a test passes. [:running:] [:vhs:] [:package:] [:m
 > Alternatives: [take], [takeRight], [takeWhile], [takeWhileRight].<br>
 > Similar: [take], [drop].
 
+<br>
+
 ```javascript
 array.takeWhile(x, ft);
 // x:  an array
@@ -20,7 +22,11 @@ array.takeWhile(x, v => v < 4);
 // [ 1, 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.takeWhile: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:takeWhile)
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)

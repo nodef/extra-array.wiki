@@ -1,5 +1,7 @@
 Checks if value is array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 array.is(v);
 // v: value
@@ -18,7 +20,11 @@ array.is(new Set([1, 2]));
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.isArray: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray)
 - [Array.isArray: sugarjs](https://sugarjs.com/docs/#/ES5/Array/isArray)

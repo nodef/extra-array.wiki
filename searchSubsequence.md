@@ -3,6 +3,8 @@ Finds first index of a subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:l
 > Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
+<br>
+
 ```javascript
 array.searchSubsequence(x, y, [fc], [fm]);
 // x:  an array
@@ -28,7 +30,11 @@ array.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 // 1
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)

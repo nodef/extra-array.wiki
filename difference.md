@@ -2,6 +2,8 @@ Gives values of array not present in another. [:running:] [:vhs:] [:package:] [:
 
 > Similar: [union], [intersection], [difference], [symmetricDifference].
 
+<br>
+
 ```javascript
 array.difference(x, y, [fc], [fm]);
 // x:  an array
@@ -30,7 +32,11 @@ array.difference(x, y, null, v => Math.abs(v));
 // [ 1, 3, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
 - [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)

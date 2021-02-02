@@ -3,6 +3,8 @@ Discards values which pass a test. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Alternatives: [reject], [reject$], [rejectAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
+<br>
+
 ```javascript
 array.reject$(x, ft);
 // x:  an array (updated)
@@ -25,7 +27,11 @@ array.reject$(x, v => v % 2 === 0);
 // [ 1, 3, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.filter: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:filter)
 - [Array.prototype.filter: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)

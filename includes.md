@@ -2,6 +2,8 @@ Checks if array has a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [search], [indexOf], [isValue], [includes].
 
+<br>
+
 ```javascript
 array.includes(x, v, [i]);
 // x: an array
@@ -20,7 +22,11 @@ array.includes(x, -3);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 - [Array.includes: sugarjs](https://sugarjs.com/docs/#/ES7/Array/includes)

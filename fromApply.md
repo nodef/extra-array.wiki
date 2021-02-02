@@ -2,6 +2,8 @@ Generates array from function application. [:running:] [:vhs:] [:package:] [:moo
 
 > Alternatives: [from], [from$], [fromRange], [fromApply].
 
+<br>
+
 ```javascript
 array.fromApply(fn, v, [n]);
 // fn: map function (v, i, x)
@@ -19,7 +21,11 @@ array.fromApply(v => v*2, 2, 4);
 // [ 2, 4, 8, 16 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.iterate: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:iterate)
 

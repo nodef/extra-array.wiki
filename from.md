@@ -2,6 +2,8 @@ Converts iterable to array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [from], [from$], [fromRange], [fromApply].
 
+<br>
+
 ```javascript
 array.from(x);
 // x: an iterable
@@ -15,7 +17,11 @@ array.from(x);
 // [ 1, 2 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Symbol.iterator: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/iterator)
 - [Array.from: sugarjs](https://sugarjs.com/docs/#/ES6/Array/from)

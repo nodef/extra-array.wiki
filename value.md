@@ -2,6 +2,8 @@ Picks an arbitrary value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [value], [values], [hasValue], [searchValue].
 
+<br>
+
 ```javascript
 array.value(x, [r]);
 // x: an array
@@ -19,7 +21,11 @@ array.value(x, 0.5);
 // 2
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
 

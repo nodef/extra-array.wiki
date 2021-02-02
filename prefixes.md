@@ -2,6 +2,8 @@ Lists all possible prefixes. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [prefix], [prefixes], [hasPrefix].
 
+<br>
+
 ```javascript
 array.prefixes(x, [n]);
 // x: an array
@@ -18,7 +20,11 @@ const array = require('extra-array');
 // [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.inits: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:inits)
 

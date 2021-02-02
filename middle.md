@@ -2,6 +2,8 @@ Gets values from middle. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [left], [middle], [right].
 
+<br>
+
 ```javascript
 array.middle(x, [i], [n]);
 // x: an array
@@ -20,7 +22,11 @@ array.middle(x, 1, 2);
 // [ 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [MID$: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/MID_.htm)
 - [Strings.Mid: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.mid?view=netframework-4.8)

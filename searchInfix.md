@@ -4,6 +4,8 @@ Finds first index of an infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger
 > Similar: [hasInfix], [searchInfix].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 array.searchInfix(x, y, [fc], [fm]);
 // x:  an array
@@ -31,7 +33,11 @@ array.searchInfix(x, y, null, v => Math.abs(v));
 // 1
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)

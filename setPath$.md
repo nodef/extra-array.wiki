@@ -4,6 +4,8 @@ Sets value at path in a nested array. [:running:] [:vhs:] [:package:] [:moon:] [
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 array.setPath$(x, p, v);
 // x: a nested array (updated)
@@ -29,7 +31,11 @@ array.setPath$(x, [0, 1, 2], 100);
 // [ [ 2, 40 ], 60, 8 ] (path not present, no effect)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 - [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)

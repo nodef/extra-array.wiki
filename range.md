@@ -2,6 +2,8 @@ Finds smallest and largest entries. [:running:] [:vhs:] [:package:] [:moon:] [:l
 
 > Similar: [min], [max], [range].
 
+<br>
+
 ```javascript
 array.range(x, [fc], [fm]);
 // x:  an array
@@ -24,7 +26,11 @@ array.range(x, null, v => Math.abs(v));
 // [ [ 0, 1 ], [ 3, -4 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
 

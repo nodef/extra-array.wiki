@@ -2,6 +2,8 @@ Combines values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [cartesianProduct], [zip].
 
+<br>
+
 ```javascript
 array.zip(xs, [fm], [ft], [vd]);
 // xs: arrays
@@ -31,7 +33,11 @@ array.zip([x, y], null, array.head, 0);
 // [ [ 1, 4 ], [ 2, 5 ], [ 3, 0 ] ] (first)
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.zipWith: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:zipWith)
 - [List-Extra.zip: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#zip)

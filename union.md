@@ -3,6 +3,8 @@ Gives values present in any array. [:running:] [:vhs:] [:package:] [:moon:] [:le
 > Alternatives: [union], [union$].<br>
 > Similar: [union], [intersection], [difference], [symmetricDifference].
 
+<br>
+
 ```javascript
 array.union(x, y, [fc], [fm]);
 // x:  an array
@@ -28,7 +30,11 @@ array.union(x, y, null, v => Math.abs(v));
 // [ 1, 2, 3, 4, -5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.union: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:union)
 - [Set.union: Python](https://www.programiz.com/python-programming/methods/set/union)

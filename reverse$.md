@@ -3,6 +3,8 @@ Reverses the array. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [reverse], [reverse$].<br>
 > Similar: [repeat], [cycle], [rotate], [reverse].
 
+<br>
+
 ```javascript
 array.reverse$(x);
 // x: an array (updated)
@@ -20,7 +22,11 @@ x;
 // [ 4, 3, 2, 1 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.reverse: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse)
 - [Collections.reverse: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#reverse(java.util.List))

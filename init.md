@@ -2,6 +2,8 @@ Gets values except last. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [head], [tail], [init], [last].
 
+<br>
+
 ```javascript
 array.init(x);
 // x: an array
@@ -17,7 +19,11 @@ array.init([1]);
 // []
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.init: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:init)
 - [_.initial: lodash](https://lodash.com/docs/4.17.15#initial)

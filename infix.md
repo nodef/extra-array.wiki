@@ -2,6 +2,8 @@ Picks an arbitrary infix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [infix], [infixes], [hasInfix], [searchInfix].
 
+<br>
+
 ```javascript
 array.infix(x, [n], [r]);
 // x: an array

@@ -2,6 +2,8 @@ Checks if there are no duplicate values. [:running:] [:vhs:] [:package:] [:moon:
 
 > Similar: [isUnique], [isDisjoint], [intersection].
 
+<br>
+
 ```javascript
 array.isUnique(x, [fc], [fm]);
 // x:  an array
@@ -24,7 +26,11 @@ array.isUnique(x, null, v => Math.abs(v));
 // false
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.Unique.isUnique: Haskell](https://hackage.haskell.org/package/Unique-0.4.7.7/docs/Data-List-Unique.html#v:isUnique)
 - [List-Extra.allDifferent: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#allDifferent)

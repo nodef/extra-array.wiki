@@ -2,6 +2,8 @@ Gets values from right. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [left], [middle], [right].
 
+<br>
+
 ```javascript
 array.right(x, [n]);
 // x: an array
@@ -19,7 +21,11 @@ array.right(x, 2);
 // [ 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [RIGHT$: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/RIGHT_.htm)
 - [Strings.Right: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.right?view=netframework-4.8)

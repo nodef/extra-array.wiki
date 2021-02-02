@@ -2,6 +2,8 @@ Checks if two arrays are equal. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 
 > Similar: [compare], [isEqual].
 
+<br>
+
 ```javascript
 array.isEqual(x, y, [fc], [fm]);
 // x:  an array
@@ -27,7 +29,11 @@ array.isEqual(x, [11, 12], null, v => v % 10);
 // true
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.isEqual: sugarjs](https://sugarjs.com/docs/#/Array/isEqual)
 - [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)

@@ -2,6 +2,8 @@ Generates array from given number range. [:running:] [:vhs:] [:package:] [:moon:
 
 > Alternatives: [from], [from$], [fromRange], [fromApply].
 
+<br>
+
 ```javascript
 array.fromRange(v, [V], [s]);
 // v: start number

@@ -3,6 +3,8 @@ Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [indexOf], [lastIndexOf].<br>
 > Similar: [search], [indexOf], [isValue], [includes].
 
+<br>
+
 ```javascript
 array.lastIndexOf(x, v, [i]);
 // x: an array
@@ -22,7 +24,11 @@ array.lastIndexOf(x, 2, 2);
 // 1        ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)

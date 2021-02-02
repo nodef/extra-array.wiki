@@ -2,6 +2,8 @@ Picks an arbitrary prefix. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Similar: [prefix], [prefixes], [hasPrefix].
 
+<br>
+
 ```javascript
 array.prefix(x, [n], [r]);
 // x: an array

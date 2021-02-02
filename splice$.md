@@ -2,6 +2,8 @@ Removes or replaces existing values. [:running:] [:vhs:] [:package:] [:moon:] [:
 
 > Alternatives: [splice], [splice$].
 
+<br>
+
 ```javascript
 array.splice$(x, i, [n], ...vs);
 // x:  an array (updated)
@@ -29,7 +31,11 @@ array.splice$(x, 2, 2, 30, 40);
 // [ 1, 2, 30, 40, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.splice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 - [Array.removeAt: sugarjs](https://sugarjs.com/docs/#/Array/removeAt)

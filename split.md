@@ -3,6 +3,8 @@ Breaks array considering test as separator. [:running:] [:vhs:] [:package:] [:mo
 > Alternatives: [split], [splitAt].<br>
 > Similar: [cut], [split], [group].
 
+<br>
+
 ```javascript
 array.split(x, fn);
 // x:  an array
@@ -21,7 +23,11 @@ array.split(x, v => v % 2 === 0);
 // [ [ 5 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [String.prototype.split: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
 - [String.split: Java](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html#split(java.lang.String))

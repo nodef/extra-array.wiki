@@ -3,6 +3,8 @@ Removes last value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [pop], [pop$].<br>
 > Similar: [push], [pop], [shift], [unshift].
 
+<br>
+
 ```javascript
 array.pop$(x);
 // x: an array (updated)
@@ -23,7 +25,11 @@ array.pop$(x);
 // [ 1, 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.pop: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
 

@@ -3,6 +3,8 @@ Scans from right, while a test passes. [:running:] [:vhs:] [:package:] [:moon:] 
 > Alternatives: [scanWhile], [scanWhileRight], [scanUntil], [scanUntilRight].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 array.scanWhileRight(x, ft);
 // x:  an array
@@ -24,7 +26,11 @@ array.scanWhileRight(x, v => v % 6 !== 0);
 // 0    ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

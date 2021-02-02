@@ -3,6 +3,8 @@ Discards values at given indices. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [reject], [reject$], [rejectAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
 
+<br>
+
 ```javascript
 array.rejectAt(x, is);
 // x:  an array
@@ -20,7 +22,11 @@ array.rejectAt(x, [1, 3]);
 // [ 2, 6 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 

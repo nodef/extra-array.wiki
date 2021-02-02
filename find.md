@@ -3,6 +3,8 @@ Finds first value passing a test. [:running:] [:vhs:] [:package:] [:moon:] [:led
 > Alternatives: [find], [findRight], [findAll].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 array.find(x, ft);
 // x:  an array
@@ -20,7 +22,11 @@ array.find(x, v => v % 2 == 1);
 // 1     ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
 - [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)

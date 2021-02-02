@@ -2,6 +2,8 @@ Picks an arbitrary subsequence. [:running:] [:vhs:] [:package:] [:moon:] [:ledge
 
 > Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
+<br>
+
 ```javascript
 array.subsequence(x, [n], [r]);
 // x: an array
@@ -23,7 +25,11 @@ array.subsequence(x, 2, 0.3);
 // [ 3, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [shuffle: PHP](https://www.php.net/manual/en/function.shuffle.php)
 - [shuffle-seed: @webcaetano](https://www.npmjs.com/package/shuffle-seed)

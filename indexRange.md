@@ -2,6 +2,8 @@ Gets index range of part of array. [:running:] [:vhs:] [:package:] [:moon:] [:le
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
+<br>
+
 ```javascript
 array.indexRange(x, [i], [I]);
 // x: an array
@@ -24,7 +26,11 @@ array.indexRange(x, 1, -10);
 // [1, 1]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 

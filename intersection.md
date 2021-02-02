@@ -3,6 +3,8 @@ Gives values present in both arrays. [:running:] [:vhs:] [:package:] [:moon:] [:
 > Similar: [union], [intersection], [difference], [symmetricDifference].<br>
 > Similar: [isUnique], [isDisjoint], [intersection].
 
+<br>
+
 ```javascript
 array.intersection(x, y, [fc], [fm]);
 // x:  an array
@@ -28,7 +30,11 @@ array.intersection(x, y, null, v => Math.abs(v));
 // [ 2, 3 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.Set.intersection: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:intersection)
 - [Set.intersection: Python](https://www.programiz.com/python-programming/methods/set/intersection)

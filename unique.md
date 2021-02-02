@@ -2,6 +2,8 @@ Removes duplicate values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 > Alternatives: [unique], [isUnique].
 
+<br>
+
 ```javascript
 array.unique(x, [fc], [fm]);
 // x:  an array
@@ -25,7 +27,11 @@ array.unique(x, null, v => Math.abs(v));
 // [ 1, 2, 3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.nub: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:nub)
 - [List-Extra.unique: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#unique)

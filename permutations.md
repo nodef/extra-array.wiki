@@ -2,6 +2,8 @@ Lists all possible permutations. [:running:] [:vhs:] [:package:] [:moon:] [:ledg
 
 > Similar: [permutation], [permutations], [hasPermutation].
 
+<br>
+
 ```javascript
 array.permutations(x, [n]);
 // x: an array
@@ -30,7 +32,11 @@ const array = require('extra-array');
 // [ [ 1, 2 ], [ 1, 3 ], [ 2, 1 ], [ 2, 3 ], [ 3, 1 ], [ 3, 2 ] ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Data.List.permutations: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:permutations)
 

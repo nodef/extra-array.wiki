@@ -3,6 +3,8 @@ Finds last index of a value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [searchValue], [searchValueRight], [searchValueAll].<br>
 > Similar: [search], [scan], [find].
 
+<br>
+
 ```javascript
 array.searchValueRight(x, v, [fc], [fm]);
 // x:  an array
@@ -27,7 +29,11 @@ array.searchValueRight(x, 2, null, v => Math.abs(v));
 // 3               ^
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
 - [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)

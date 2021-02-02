@@ -3,6 +3,8 @@ Appends values from arrays. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [concat], [concat$].<br>
 > Similar: [concat], [join].
 
+<br>
+
 ```javascript
 array.concat$(x, ...ys);
 // x:  an array (updated)
@@ -26,7 +28,11 @@ array.concat$(x, y, y);
 // [ 1, 2, 3, 4, 3, 4 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
 - [_.concat: lodash](https://lodash.com/docs/4.17.15#concat)

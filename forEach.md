@@ -1,5 +1,7 @@
 Calls a function for each value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
+<br>
+
 ```javascript
 array.forEach(x, fc);
 // x:  an array
@@ -17,7 +19,11 @@ array.forEach(x, v => console.log(v));
 // -4
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.forEach: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 - [array_walk: PHP](https://www.php.net/manual/en/function.array-walk.php)

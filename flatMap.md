@@ -2,6 +2,8 @@ Flattens nested array, based on map function. [:running:] [:vhs:] [:package:] [:
 
 > Alternatives: [flat], [flatMap].
 
+<br>
+
 ```javascript
 array.flatMap(x, [fm], [ft]);
 // x:  an array
@@ -23,7 +25,11 @@ array.flatMap(x, v => array.flat(v));
 // [ 1, 2, 3, 4, 5 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Array.prototype.flatMap: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap)
 - [_.flatten: lodash](https://lodash.com/docs/#flatten)

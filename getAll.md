@@ -3,6 +3,8 @@ Gets values at indices. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Alternatives: [get], [getAll], [getPath].<br>
 > Similar: [get], [set], [remove].
 
+<br>
+
 ```javascript
 array.getAll(x, is);
 // x:  an array
@@ -20,7 +22,11 @@ array.getAll(x, [1, 3]);
 // [ 4, 8 ]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 
