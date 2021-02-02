@@ -14,7 +14,7 @@ array.symmetricDifference(x, y, [fc], [fm]);
 > :stopwatch: Compare function => O(n²).
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4];
 var y = [3, 4, 5];

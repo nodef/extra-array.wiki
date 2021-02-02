@@ -12,7 +12,7 @@ array.fromApply(fn, v, [n]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 array.fromApply(v => v+2, 2, 4);
 // [ 2, 4, 6, 8 ]

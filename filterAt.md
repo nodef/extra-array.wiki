@@ -13,7 +13,7 @@ array.filterAt(x, is);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [2, 4, 6, 8];
 array.filterAt(x, [1, 2]);

@@ -12,7 +12,7 @@ array.find(x, ft);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4, 5];
 array.find(x, v => v % 2 == 0);

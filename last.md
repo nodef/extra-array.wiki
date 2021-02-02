@@ -11,7 +11,7 @@ array.last(x, [vd]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 array.last([1, 2, 3]);
 // 3

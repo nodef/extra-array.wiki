@@ -11,7 +11,7 @@ array.head(x, [vd]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 array.head([1, 2, 3]);
 // 1

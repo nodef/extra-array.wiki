@@ -12,7 +12,7 @@ array.cut(x, ft);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4, 5];
 array.cut(x, [1, 3]);

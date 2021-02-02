@@ -12,7 +12,7 @@ array.dropRight(x, [n]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4, 5];
 array.dropRight(x, 2);

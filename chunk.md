@@ -10,7 +10,7 @@ array.chunk(x, [n], [s]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4, 5, 6, 7, 8];
 array.chunk(x, 3);

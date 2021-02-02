@@ -9,7 +9,7 @@ array.forEach(x, fc);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, -3, -4];
 array.forEach(x, v => console.log(v));

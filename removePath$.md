@@ -14,7 +14,7 @@ array.removePath$(x, p);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [[2, 4], 6, 8];
 array.removePath$(x, [1], 60);

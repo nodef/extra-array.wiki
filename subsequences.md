@@ -11,7 +11,7 @@ array.subsequences(x, [n]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 [...array.subsequences([1, 2])];
 // [ [], [ 1 ], [ 2 ], [ 1, 2 ] ]

@@ -15,7 +15,7 @@ array.intersection(x, y, [fc], [fm]);
 > :stopwatch: Compare function => O(n²).
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4];
 var y = [2, 3, 5];

@@ -13,7 +13,7 @@ array.min(x, [fc], [fm]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, -3, -4];
 array.min(x);

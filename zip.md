@@ -13,7 +13,7 @@ array.zip(xs, [fm], [ft], [vd]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3];
 var y = [4, 5];

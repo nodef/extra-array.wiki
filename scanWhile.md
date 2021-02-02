@@ -13,7 +13,7 @@ array.scanWhile(x, ft);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 1, 2, 2, 3, 3, 4, 4];
 array.scanWhile(x, v => v % 2 !== 0);

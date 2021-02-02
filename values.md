@@ -11,7 +11,7 @@ array.values(x);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3];
 [...array.values(x)];

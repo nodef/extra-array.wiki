@@ -11,14 +11,14 @@ array.join(x, [sep]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2];
 array.join(x);
-// '1,2'
+// "1,2"
 
-array.join(x, ' : ');
-// '1 : 2'
+array.join(x, " : ");
+// "1 : 2"
 ```
 
 <br>

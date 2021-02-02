@@ -12,7 +12,7 @@ array.cycle(x, [i], [n]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3];
 array.cycle(x, 0, 2);

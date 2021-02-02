@@ -12,7 +12,7 @@ array.swap(x, i, j);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4];
 array.swap(x, 0, 1);

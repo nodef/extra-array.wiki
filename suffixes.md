@@ -11,7 +11,7 @@ array.suffixes(x, [n]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 [...array.suffixes([1, 2])];
 // [ [ 1, 2 ], [ 2 ], [] ]

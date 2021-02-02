@@ -13,7 +13,7 @@ array.slice$(x, [i], [I]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4, 5];
 array.slice$(x, 2);

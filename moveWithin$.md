@@ -15,7 +15,7 @@ array.moveWithin$(x, [j], [i], [I]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4, 5, 6];
 array.moveWithin$(x, 0, 1, 3);

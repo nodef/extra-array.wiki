@@ -12,7 +12,7 @@ array.reject(x, ft);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4, 5];
 array.reject(x, v => v % 2 === 1);

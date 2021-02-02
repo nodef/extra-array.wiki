@@ -13,7 +13,7 @@ array.push$(x, ...vs);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2];
 array.push$(x, 3);

@@ -13,7 +13,7 @@ array.isEqual(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2];
 array.isEqual(x, [1, 2]);

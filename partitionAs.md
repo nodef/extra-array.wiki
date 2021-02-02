@@ -13,7 +13,7 @@ array.partitionAs(x, [fm]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4];
 array.partitionAs(x, v => v % 2 == 0);

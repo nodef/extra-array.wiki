@@ -11,7 +11,7 @@ array.permutations(x, [n]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 [...array.permutations([1, 2])];
 // [ [], [ 1 ], [ 2 ], [ 1, 2 ], [ 2, 1 ] ]

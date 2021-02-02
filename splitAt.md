@@ -12,7 +12,7 @@ array.splitAt(x, is);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 2, 3, 5, 4, 4, 7];
 array.splitAt(x, [1, 2, 5, 6]);

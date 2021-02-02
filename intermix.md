@@ -15,7 +15,7 @@ array.intermix(x, y, [m], [n], [s], [t]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4];
 var y = [10, 20, 30];

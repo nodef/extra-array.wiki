@@ -14,7 +14,7 @@ array.hasPrefix(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4];
 array.hasPrefix(x, [1, 2]);

@@ -11,7 +11,7 @@ array.interpolate(x, fc);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3];
 array.interpolate(x, (a, b) => (a + b)/2);

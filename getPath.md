@@ -13,7 +13,7 @@ array.getPath(x, p);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [[2, 4], 6, 8];
 array.getPath(x, [1]);

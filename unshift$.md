@@ -13,7 +13,7 @@ array.unshift$(x, ...vs);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [3, 4];
 array.unshift$(x, 2);

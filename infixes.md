@@ -11,7 +11,7 @@ array.infixes(x, [n]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 [...array.infixes([1, 2])];
 // [ [], [ 1 ], [ 1, 2 ], [ 2 ] ]

@@ -13,7 +13,7 @@ array.unique(x, [fc], [fm]);
 > :stopwatch: Compare function => O(n²).
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4, 2, 3];
 array.unique(x);

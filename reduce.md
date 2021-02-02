@@ -13,7 +13,7 @@ array.reduce(x, fr, [acc]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4];
 array.reduce(x, (acc, v) => acc+v);

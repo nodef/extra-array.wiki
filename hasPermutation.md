@@ -14,7 +14,7 @@ array.hasPermutation(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4];
 array.hasPermutation(x, [4, 3, 2, 1]);

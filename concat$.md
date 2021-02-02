@@ -13,7 +13,7 @@ array.concat$(x, ...ys);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2];
 var y = [3, 4];

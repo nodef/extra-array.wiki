@@ -12,7 +12,7 @@ array.includes(x, v, [i]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, -3];
 array.includes(x, 3);

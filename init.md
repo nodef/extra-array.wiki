@@ -10,7 +10,7 @@ array.init(x);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 array.init([1, 2, 3]);
 // [1, 2]

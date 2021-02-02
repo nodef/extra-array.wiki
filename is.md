@@ -8,7 +8,7 @@ array.is(v);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 array.is([1, 2]);
 // true

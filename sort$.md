@@ -14,7 +14,7 @@ array.sort$(x, [fc], [fm]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [-2, -3, 1, 4];
 array.sort$(x);

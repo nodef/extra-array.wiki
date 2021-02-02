@@ -12,7 +12,7 @@ array.size(x, [i], [I]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [2, 4, 6, 8];
 array.size(x);

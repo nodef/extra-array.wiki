@@ -12,7 +12,7 @@ array.fromRange(v, [V], [s]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 array.fromRange(0, 4);
 // [ 0, 1, 2, 3 ]

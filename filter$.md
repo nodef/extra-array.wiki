@@ -13,7 +13,7 @@ array.filter$(x, ft);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 4, 5];
 array.filter$(x, v => v % 2 === 1);

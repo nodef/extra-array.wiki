@@ -11,7 +11,7 @@ array.prefixes(x, [n]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 [...array.prefixes([1, 2])];
 // [ [], [ 1 ], [ 1, 2 ] ]

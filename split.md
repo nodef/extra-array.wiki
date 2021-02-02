@@ -12,7 +12,7 @@ array.split(x, fn);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 2, 3, 5, 4, 4, 7];
 array.split(x, v => v % 2 === 0);

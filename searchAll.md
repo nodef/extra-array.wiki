@@ -12,7 +12,7 @@ array.searchAll(x, ft);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 3, 2, 5];
 array.searchAll(x, 2);

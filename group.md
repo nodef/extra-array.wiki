@@ -12,7 +12,7 @@ array.group(x, [fc], [fm]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const array = require("extra-array");
 
 var x = [1, 2, 2, -2, -2, 4];
 array.group(x);
