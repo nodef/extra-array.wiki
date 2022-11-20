@@ -1,41 +1,33 @@
-Checks if array starts with a prefix.
-[:package:](https://www.npmjs.com/package/@extra-array/has-prefix)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/has-prefix)
-[:vhs:](https://asciinema.org/a/343741)
-[:moon:](https://www.npmjs.com/package/@extra-array/has-prefix.min)
-[:scroll:](https://unpkg.com/@extra-array/has-prefix/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Check if array starts with a prefix.
 
-> Similar: [prefix], [prefixes], [hasPrefix].<br>
+> Similar: [randomPrefix], [prefixes], [hasPrefix].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
 
 <br>
 
 ```javascript
-array.hasPrefix(x, y, [fc], [fm]);
+function hasPrefix(x, y, fc, fm)
 // x:  an array
-// y:  prefix?
+// y:  search prefix
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
 array.hasPrefix(x, [1, 2]);
-// true
+// → true
 
 array.hasPrefix(x, [-1, -2]);
-// false
+// → false
 
 array.hasPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
-// true
+// → true
 
 array.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
-// true
+// → true
 ```
 
 <br>
@@ -49,7 +41,8 @@ array.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 - [String.prototype.startsWith: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith)
 - [iterable-starts-with: @oprogramador](https://www.npmjs.com/package/iterable-starts-with)
 
-[prefix]: https://github.com/nodef/extra-array/wiki/prefix
+
+[randomPrefix]: https://github.com/nodef/extra-array/wiki/randomPrefix
 [prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
 [hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
 [hasValue]: https://github.com/nodef/extra-array/wiki/hasValue

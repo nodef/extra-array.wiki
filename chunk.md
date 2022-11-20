@@ -1,34 +1,26 @@
-Breaks array into chunks of given size.
-[:package:](https://www.npmjs.com/package/@extra-array/chunk)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/chunk)
-[:vhs:](https://asciinema.org/a/332025)
-[:moon:](https://www.npmjs.com/package/@extra-array/chunk.min)
-[:scroll:](https://unpkg.com/@extra-array/chunk/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Break array into chunks of given size.
 
 <br>
 
 ```javascript
-array.chunk(x, [n], [s]);
+function chunk(x, n, s)
 // x: an array
-// n: chunk size (1)
-// s: chunk step (n)
+// n: chunk size [1]
+// s: chunk step [n]
 ```
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5, 6, 7, 8];
 array.chunk(x, 3);
-// [ [ 1, 2, 3 ], [ 4, 5, 6 ], [ 7, 8 ] ]
+// → [ [ 1, 2, 3 ], [ 4, 5, 6 ], [ 7, 8 ] ]
 
 array.chunk(x, 2, 3);
-// [ [ 1, 2 ], [ 4, 5 ], [ 7, 8 ] ]
+// → [ [ 1, 2 ], [ 4, 5 ], [ 7, 8 ] ]
 
 array.chunk(x, 4, 3);
-// [ [ 1, 2, 3, 4 ], [ 4, 5, 6, 7 ], [ 7, 8 ] ]
+// → [ [ 1, 2, 3, 4 ], [ 4, 5, 6, 7 ], [ 7, 8 ] ]
 ```
 
 <br>

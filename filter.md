@@ -1,12 +1,4 @@
-Keeps values which pass a test.
-[:package:](https://www.npmjs.com/package/@extra-array/filter)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/filter)
-[:vhs:](https://asciinema.org/a/332046)
-[:moon:](https://www.npmjs.com/package/@extra-array/filter.min)
-[:scroll:](https://unpkg.com/@extra-array/filter/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Keep values which pass a test.
 
 > Alternatives: [filter], [filter$], [filterAt].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
@@ -14,20 +6,20 @@ Keeps values which pass a test.
 <br>
 
 ```javascript
-array.filter(x, ft);
+function filter(x, ft)
 // x:  an array
 // ft: test function (v, i, x)
 ```
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
 array.filter(x, v => v % 2 === 1);
-// [ 1, 3, 5 ]
+// → [ 1, 3, 5 ]
 
 array.filter(x, v => v % 2 === 0);
-// [ 2, 4 ]
+// → [ 2, 4 ]
 ```
 
 <br>
@@ -50,6 +42,7 @@ array.filter(x, v => v % 2 === 0);
 - [Array.exclude: sugarjs](https://sugarjs.com/docs/#/Array/exclude)
 - [Array.compact: sugarjs](https://sugarjs.com/docs/#/Array/compact)
 - [array-tools.where: @75lb](https://www.npmjs.com/package/array-tools)
+
 
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [filter$]: https://github.com/nodef/extra-array/wiki/filter$

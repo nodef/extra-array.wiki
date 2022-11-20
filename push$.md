@@ -1,12 +1,4 @@
-Adds values to the end.
-[:package:](https://www.npmjs.com/package/@extra-array/push-update)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/push-update)
-[:vhs:](https://asciinema.org/a/332111)
-[:moon:](https://www.npmjs.com/package/@extra-array/push-update.min)
-[:scroll:](https://unpkg.com/@extra-array/push-update/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Add values to the end.
 
 > Alternatives: [push], [push$].<br>
 > Similar: [push], [pop], [shift], [unshift].
@@ -14,25 +6,24 @@ Adds values to the end.
 <br>
 
 ```javascript
-array.push$(x, ...vs);
+function push$(x, ...vs)
 // x:  an array (updated)
 // vs: values to add
-// → x
 ```
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2];
 array.push$(x, 3);
-// [ 1, 2, 3 ]
+// → [ 1, 2, 3 ]
 
 x;
-// [ 1, 2, 3 ]
+// → [ 1, 2, 3 ]
 
 var x = [1, 2];
 array.push$(x, 3, 4);
-// [ 1, 2, 3, 4 ]
+// → [ 1, 2, 3, 4 ]
 ```
 
 <br>
@@ -42,6 +33,7 @@ array.push$(x, 3, 4);
 ## References
 
 - [Array.prototype.push: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+
 
 [push]: https://github.com/nodef/extra-array/wiki/push
 [push$]: https://github.com/nodef/extra-array/wiki/push$

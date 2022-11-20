@@ -1,12 +1,4 @@
-Gives values present in both arrays.
-[:package:](https://www.npmjs.com/package/@extra-array/intersection)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/intersection)
-[:vhs:](https://asciinema.org/a/332072)
-[:moon:](https://www.npmjs.com/package/@extra-array/intersection.min)
-[:scroll:](https://unpkg.com/@extra-array/intersection/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Obtain values present in both arrays.
 
 > Similar: [union], [intersection], [difference], [symmetricDifference].<br>
 > Similar: [isUnique], [isDisjoint], [intersection].
@@ -14,28 +6,29 @@ Gives values present in both arrays.
 <br>
 
 ```javascript
-array.intersection(x, y, [fc], [fm]);
+function intersection(x, y, fc, fm)
 // x:  an array
 // y:  another array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
-> :stopwatch: Compare function => O(n²).
+
+> ⏱️ Compare function => O(n²).
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
 var y = [2, 3, 5];
 array.intersection(x, y);
-// [ 2, 3 ]
+// → [ 2, 3 ]
 
 var y = [-2, -3, -5];
 array.intersection(x, y, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 2, 3 ]
+// → [ 2, 3 ]
 
 array.intersection(x, y, null, v => Math.abs(v));
-// [ 2, 3 ]
+// → [ 2, 3 ]
 ```
 
 <br>
@@ -50,6 +43,7 @@ array.intersection(x, y, null, v => Math.abs(v));
 - [_.intersectionBy: lodash](https://lodash.com/docs/4.17.15#intersectionBy)
 - [_.intersectionWith: lodash](https://lodash.com/docs/4.17.15#intersectionWith)
 - [Array.intersect: sugarjs](https://sugarjs.com/docs/#/Array/intersect)
+
 
 [union]: https://github.com/nodef/extra-array/wiki/union
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection

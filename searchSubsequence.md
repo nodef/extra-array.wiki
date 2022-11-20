@@ -1,41 +1,33 @@
-Finds first index of a subsequence.
-[:package:](https://www.npmjs.com/package/@extra-array/search-subsequence)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/search-subsequence)
-[:vhs:](https://asciinema.org/a/339819)
-[:moon:](https://www.npmjs.com/package/@extra-array/search-subsequence.min)
-[:scroll:](https://unpkg.com/@extra-array/search-subsequence/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Find first index of a subsequence.
 
-> Similar: [subsequence], [subsequences], [hasSubsequence], [searchSubsequence].<br>
+> Similar: [randomSubsequence], [subsequences], [hasSubsequence], [searchSubsequence].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation].
 
 <br>
 
 ```javascript
-array.searchSubsequence(x, y, [fc], [fm]);
+function searchSubsequence(x, y, fc, fm)
 // x:  an array
-// y:  subsequence?
+// y:  search subsequence
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
 array.searchSubsequence(x, [2, 4]);
-// 1
+// → 1
 
 array.searchSubsequence(x, [-2, -4]);
-// -1
+// → -1
 
 array.searchSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
-// 1
+// → 1
 
 array.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
-// 1
+// → 1
 ```
 
 <br>
@@ -47,7 +39,8 @@ array.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 - [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
 - [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
-[subsequence]: https://github.com/nodef/extra-array/wiki/subsequence
+
+[randomSubsequence]: https://github.com/nodef/extra-array/wiki/randomSubsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence
 [hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence

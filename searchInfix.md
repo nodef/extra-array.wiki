@@ -1,12 +1,4 @@
-Finds first index of an infix.
-[:package:](https://www.npmjs.com/package/@extra-array/search-infix)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/search-infix)
-[:vhs:](https://asciinema.org/a/342305)
-[:moon:](https://www.npmjs.com/package/@extra-array/search-infix.min)
-[:scroll:](https://unpkg.com/@extra-array/search-infix/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Find first index of an infix.
 
 > Alternatives: [searchInfix], [searchInfixRight], [searchInfixAll].<br>
 > Similar: [hasInfix], [searchInfix].<br>
@@ -15,7 +7,7 @@ Finds first index of an infix.
 <br>
 
 ```javascript
-array.searchInfix(x, y, [fc], [fm]);
+function searchInfix(x, y, fc, fm)
 // x:  an array
 // y:  search infix
 // fc: compare function (a, b)
@@ -23,22 +15,22 @@ array.searchInfix(x, y, [fc], [fm]);
 ```
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
 var y = [2, 3];
 array.searchInfix(x, y);
-// 1
+// → 1
 
 var y = [-2, -3];
 array.searchInfix(x, y);
-// -1
+// → -1
 
 array.searchInfix(x, y, (a, b) => Math.abs(a) - Math.abs(b));
-// 1
+// → 1
 
 array.searchInfix(x, y, null, v => Math.abs(v));
-// 1
+// → 1
 ```
 
 <br>
@@ -49,6 +41,7 @@ array.searchInfix(x, y, null, v => Math.abs(v));
 
 - [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
 - [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
+
 
 [searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix
 [searchInfixRight]: https://github.com/nodef/extra-array/wiki/searchInfixRight

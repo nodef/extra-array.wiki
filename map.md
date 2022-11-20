@@ -1,12 +1,4 @@
-Updates values based on map function.
-[:package:](https://www.npmjs.com/package/@extra-array/map)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/map)
-[:vhs:](https://asciinema.org/a/332094)
-[:moon:](https://www.npmjs.com/package/@extra-array/map.min)
-[:scroll:](https://unpkg.com/@extra-array/map/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Transform values of an array.
 
 > Alternatives: [map], [map$].<br>
 > Similar: [map], [filter], [reject], [reduce], [accumulate].
@@ -14,17 +6,17 @@ Updates values based on map function.
 <br>
 
 ```javascript
-array.map(x, fm);
+function map(x, fm)
 // x:  an array
 // fm: map function (v, i, x)
 ```
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4];
 array.map(x, v => v * 2);
-// [ 2, 4, 6, 8 ]
+// → [ 2, 4, 6, 8 ]
 ```
 
 <br>
@@ -38,6 +30,7 @@ array.map(x, v => v * 2);
 - [array_map: PHP](https://www.php.net/manual/en/function.array-map.php)
 - [Array.map: sugarjs](https://sugarjs.com/docs/#/Array/map)
 - [filter-collection: @dimd13](https://www.npmjs.com/package/filter-collection)
+
 
 [map]: https://github.com/nodef/extra-array/wiki/map
 [map$]: https://github.com/nodef/extra-array/wiki/map$

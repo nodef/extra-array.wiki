@@ -1,0 +1,31 @@
+Pick an arbitrary prefix.
+
+> Similar: [randomPrefix], [prefixes], [hasPrefix].
+
+<br>
+
+```javascript
+function randomPrefix(x, n, fr)
+// x:  an array
+// n:  number of values [-1 ⇒ any]
+// fr: random number generator ([0, 1))
+```
+
+```javascript
+const array = require('extra-array');
+
+var x = [1, 2, 3];
+array.randomPrefix(x);
+// → [ 1, 2 ]
+
+array.randomPrefix(x, 1);
+// → [ 1 ]
+
+array.randomPrefix(x, -1);
+// → [ 1, 2 ]
+```
+
+
+[randomPrefix]: https://github.com/nodef/extra-array/wiki/randomPrefix
+[prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
+[hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix

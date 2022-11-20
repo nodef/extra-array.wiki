@@ -1,43 +1,36 @@
-Gives values of array not present in another.
-[:package:](https://www.npmjs.com/package/@extra-array/difference)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/difference)
-[:vhs:](https://asciinema.org/a/332038)
-[:moon:](https://www.npmjs.com/package/@extra-array/difference.min)
-[:scroll:](https://unpkg.com/@extra-array/difference/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Obtain values not present in another array.
 
 > Similar: [union], [intersection], [difference], [symmetricDifference].
 
 <br>
 
 ```javascript
-array.difference(x, y, [fc], [fm]);
+function difference(x, y, fc, fm)
 // x:  an array
 // y:  another array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
-> :stopwatch: Compare function => O(n²).
+
+> ⏱️ Compare function => O(n²).
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
 var y = [2, 4];
 array.difference(x, y);
-// [ 1, 3, 5 ]
+// → [ 1, 3, 5 ]
 
 var y = [-2, -4];
 array.difference(x, y);
-// [ 1, 2, 3, 4, 5 ]
+// → [ 1, 2, 3, 4, 5 ]
 
 array.difference(x, y, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 1, 3, 5 ]
+// → [ 1, 3, 5 ]
 
 array.difference(x, y, null, v => Math.abs(v));
-// [ 1, 3, 5 ]
+// → [ 1, 3, 5 ]
 ```
 
 <br>
@@ -53,6 +46,7 @@ array.difference(x, y, null, v => Math.abs(v));
 - [_.differenceBy: lodash](https://lodash.com/docs/4.17.15#differenceBy)
 - [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
 - [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
+
 
 [union]: https://github.com/nodef/extra-array/wiki/union
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection

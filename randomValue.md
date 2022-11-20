@@ -1,0 +1,36 @@
+Pick an arbitrary value.
+
+> Similar: [randomValue], [values], [hasValue], [searchValue].
+
+<br>
+
+```javascript
+function randomValue(x, fr)
+// x:  an array
+// fr: random number generator ([0, 1))
+```
+
+```javascript
+const array = require('extra-array');
+
+var x = [1, 2, 3];
+array.randomValue(x);
+// → 3
+
+array.randomValue(x);
+// → 2
+```
+
+<br>
+<br>
+
+
+## References
+
+- [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
+
+
+[randomValue]: https://github.com/nodef/extra-array/wiki/randomValue
+[values]: https://github.com/nodef/extra-array/wiki/values
+[hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
+[searchValue]: https://github.com/nodef/extra-array/wiki/searchValue

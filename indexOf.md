@@ -1,12 +1,4 @@
-Finds first index of a value.
-[:package:](https://www.npmjs.com/package/@extra-array/index-of)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/index-of)
-[:vhs:](https://asciinema.org/a/332064)
-[:moon:](https://www.npmjs.com/package/@extra-array/index-of.min)
-[:scroll:](https://unpkg.com/@extra-array/index-of/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Find first index of a value.
 
 > Alternatives: [indexOf], [lastIndexOf].<br>
 > Similar: [search], [indexOf], [isValue], [includes].
@@ -14,22 +6,22 @@ Finds first index of a value.
 <br>
 
 ```javascript
-array.indexOf(x, v, [i]);
+function indexOf(x, v, i)
 // x: an array
 // v: search value
-// i: start index (0)
+// i: start index [0]
 ```
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 2, 5];
 array.indexOf(x, 2);
-// 1        ^
+// → 1      ^
 
 var x = [1, 2, 3, 2, 5];
 array.indexOf(x, 2, 2);
-// 3              ^
+// → 3            ^
 ```
 
 <br>
@@ -42,6 +34,7 @@ array.indexOf(x, 2, 2);
 - [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
 - [_.indexOf: lodash](https://lodash.com/docs/4.17.15#indexOf)
 - [Array.indexOf: sugarjs](https://sugarjs.com/docs/#/ES5/Array/indexOf)
+
 
 [indexOf]: https://github.com/nodef/extra-array/wiki/indexOf
 [lastIndexOf]: https://github.com/nodef/extra-array/wiki/lastIndexOf

@@ -1,38 +1,31 @@
-Removes duplicate values.
-[:package:](https://www.npmjs.com/package/@extra-array/unique)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-array)
-[:running:](https://npm.runkit.com/@extra-array/unique)
-[:vhs:](https://asciinema.org/a/332149)
-[:moon:](https://www.npmjs.com/package/@extra-array/unique.min)
-[:scroll:](https://unpkg.com/@extra-array/unique/)
-[:newspaper:](https://nodef.github.io/extra-array/)
-[:blue_book:](https://github.com/nodef/extra-array/wiki/)
+Remove duplicate values.
 
 > Alternatives: [unique], [isUnique].
 
 <br>
 
 ```javascript
-array.unique(x, [fc], [fm]);
+function unique(x, fc, fm)
 // x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
-> :stopwatch: Compare function => O(n²).
+
+> ⏱️ Compare function => O(n²).
 
 ```javascript
-const array = require("extra-array");
+const array = require('extra-array');
 
 var x = [1, 2, 3, 4, 2, 3];
 array.unique(x);
-// [ 1, 2, 3, 4 ]
+// → [ 1, 2, 3, 4 ]
 
 var x = [1, 2, 3, 4, -2, -3];
 array.unique(x, (a, b) => Math.abs(a) - Math.abs(b));
-// [ 1, 2, 3, 4 ]
+// → [ 1, 2, 3, 4 ]
 
 array.unique(x, null, v => Math.abs(v));
-// [ 1, 2, 3, 4 ]
+// → [ 1, 2, 3, 4 ]
 ```
 
 <br>
@@ -48,6 +41,7 @@ array.unique(x, null, v => Math.abs(v));
 - [_.uniqBy: lodash](https://lodash.com/docs/4.17.15#uniqBy)
 - [_.uniqWith: lodash](https://lodash.com/docs/4.17.15#uniqWith)
 - [Array.unique: sugarjs](https://sugarjs.com/docs/#/Array/unique)
+
 
 [unique]: https://github.com/nodef/extra-array/wiki/unique
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique
