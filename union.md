@@ -13,21 +13,21 @@ function union(x, y, fc, fm)
 // fm: map function (v, i, x)
 ```
 
-> ⏱️ Compare function => O(n²).
+> ⏱️ Compare function ⇒ O(n²).
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
 var y = [2, 3, 5];
-array.union(x, y);
+xarray.union(x, y);
 // → [ 1, 2, 3, 4, 5 ]
 
 var y = [-2, -3, -5];
-array.union(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.union(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 1, 2, 3, 4, -5 ]
 
-array.union(x, y, null, v => Math.abs(v));
+xarray.union(x, y, null, v => Math.abs(v));
 // → [ 1, 2, 3, 4, -5 ]
 ```
 

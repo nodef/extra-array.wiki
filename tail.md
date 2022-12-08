@@ -10,12 +10,12 @@ function tail(x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-array.tail([1, 2, 3]);
+xarray.tail([1, 2, 3]);
 // → [ 2, 3 ]
 
-array.tail([1]);
+xarray.tail([1]);
 // → []
 ```
 

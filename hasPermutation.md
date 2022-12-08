@@ -1,4 +1,4 @@
-Check if array has a permutation.
+Examine if array has a permutation.
 
 > Similar: [randomPermutation], [permutations], [hasPermutation].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
@@ -14,19 +14,19 @@ function hasPermutation(x, y, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.hasPermutation(x, [4, 3, 2, 1]);
+xarray.hasPermutation(x, [4, 3, 2, 1]);
 // → true
 
-array.hasPermutation(x, [3, -1, -2, 4]);
+xarray.hasPermutation(x, [3, -1, -2, 4]);
 // → false
 
-array.hasPermutation(x, [3, -1, -2, 4], (a, b) => Math.abs(a) - Math.abs(b));
+xarray.hasPermutation(x, [3, -1, -2, 4], (a, b) => Math.abs(a) - Math.abs(b));
 // → true
 
-array.hasPermutation(x, [3, -1, -2, 4], null, v => Math.abs(v));
+xarray.hasPermutation(x, [3, -1, -2, 4], null, v => Math.abs(v));
 // → true
 ```
 

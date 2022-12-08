@@ -12,16 +12,16 @@ function randomPrefix(x, n, fr)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.randomPrefix(x);
+xarray.randomPrefix(x);
 // → [ 1, 2 ]
 
-array.randomPrefix(x, 1);
+xarray.randomPrefix(x, 1);
 // → [ 1 ]
 
-array.randomPrefix(x, -1);
+xarray.randomPrefix(x, -1);
 // → [ 1, 2 ]
 ```
 

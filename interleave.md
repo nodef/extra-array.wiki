@@ -10,15 +10,15 @@ function interleave(xs)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
 var y = [10, 20, 30, 40];
-array.interleave([x, y]);
+xarray.interleave([x, y]);
 // → [ 1, 10, 2, 20, 3, 30, 4, 40 ]
 
 var y = [10, 20];
-array.interleave([x, y]);
+xarray.interleave([x, y]);
 // → [ 1, 10, 2, 20, 3, 4 ]
 ```
 

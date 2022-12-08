@@ -1,4 +1,4 @@
-List all possible subsequences.
+Obtain all possible subsequences.
 
 > Similar: [randomSubsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
@@ -11,12 +11,12 @@ function subsequences(x, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-[...array.subsequences([1, 2])];
+[...xarray.subsequences([1, 2])];
 // → [ [], [ 1 ], [ 2 ], [ 1, 2 ] ]
 
-[...array.subsequences([1, 2, 3])];
+[...xarray.subsequences([1, 2, 3])];
 // → [
 //   [],       [ 1 ],
 //   [ 2 ],    [ 1, 2 ],

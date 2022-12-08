@@ -8,25 +8,25 @@ Set value at path in a nested array.
 
 ```javascript
 function setPath$(x, p, v)
-// x: a nested array (updated)
+// x: a nested array (updated!)
 // p: path
 // v: value
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [[2, 4], 6, 8];
-array.setPath$(x, [1], 60);
+xarray.setPath$(x, [1], 60);
 // → [ [ 2, 4 ], 60, 8 ]
 
 x;
 // → [ [ 2, 4 ], 60, 8 ]
 
-array.setPath$(x, [0, 1], 40);
+xarray.setPath$(x, [0, 1], 40);
 // → [ [ 2, 40 ], 60, 8 ]
 
-array.setPath$(x, [0, 1, 2], 100);
+xarray.setPath$(x, [0, 1, 2], 100);
 // → [ [ 2, 40 ], 60, 8 ]  (path not present, no effect)
 ```
 

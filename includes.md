@@ -12,13 +12,13 @@ function includes(x, v, i)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3];
-array.includes(x, 3);
+xarray.includes(x, 3);
 // → false
 
-array.includes(x, -3);
+xarray.includes(x, -3);
 // → true
 ```
 

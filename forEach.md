@@ -9,10 +9,10 @@ function forEach(x, fp)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3, -4];
-array.forEach(x, v => console.log(v));
+xarray.forEach(x, v => console.log(v));
 // → 1
 // → 2
 // → -3

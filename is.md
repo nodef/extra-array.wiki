@@ -8,15 +8,15 @@ function is(v)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-array.is([1, 2]);
+xarray.is([1, 2]);
 // → true
 
-array.is([]);
+xarray.is([]);
 // → true
 
-array.is(new Set([1, 2]));
+xarray.is(new Set([1, 2]));
 // → false
 ```
 

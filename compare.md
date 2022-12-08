@@ -13,25 +13,25 @@ function compare(x, y, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2];
 var y = [1, 2, 3];
-array.compare(x, y);
+xarray.compare(x, y);
 // → -1
 
 var y = [1, 2];
-array.compare(x, y);
+xarray.compare(x, y);
 // → 0
 
 var y = [1, -2];
-array.compare(x, y);
+xarray.compare(x, y);
 // → 1
 
-array.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.compare(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // → 0
 
-array.compare(x, y, null, v => Math.abs(v));
+xarray.compare(x, y, null, v => Math.abs(v));
 // → 0
 ```
 

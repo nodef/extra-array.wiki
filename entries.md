@@ -1,4 +1,4 @@
-List all index-value pairs.
+Obtain all index-value pairs.
 
 > Similar: [keys], [values], [entries].
 
@@ -10,10 +10,10 @@ function entries(x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = ["A", "B", "C"];
-[...array.entries(x)];
+[...xarray.entries(x)];
 // → [ [ 0, "A" ], [ 1, "B" ], [ 2, "C" ] ]
 ```
 

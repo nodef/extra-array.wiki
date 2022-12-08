@@ -12,27 +12,27 @@ function symmetricDifference(x, y, fc, fm)
 // fm: map function (v, i, x)
 ```
 
-> ⏱️ Compare function => O(n²).
+> ⏱️ Compare function ⇒ O(n²).
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
 var y = [3, 4, 5];
-array.symmetricDifference(x, y);
+xarray.symmetricDifference(x, y);
 // → [ 1, 2, 5 ]
 
 var y = [-3, -4, -5];
-array.symmetricDifference(x, y);
+xarray.symmetricDifference(x, y);
 // → [
 //    1,  2,  3, 4,
 //   -3, -4, -5
 // ]
 
-array.symmetricDifference(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.symmetricDifference(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 1, 2, -5 ]
 
-array.symmetricDifference(x, y, null, v => Math.abs(v));
+xarray.symmetricDifference(x, y, null, v => Math.abs(v));
 // → [ 1, 2, -5 ]
 ```
 

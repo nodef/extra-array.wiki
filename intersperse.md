@@ -11,14 +11,14 @@ function intersperse(x, v)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.intersperse(x, 10);
+xarray.intersperse(x, 10);
 // → [ 1, 10, 2, 10, 3 ]
 
 var x = [1, 2, 3, 4];
-array.intersperse(x, 10);
+xarray.intersperse(x, 10);
 // → [ 1, 10, 2, 10, 3, 10, 4 ]
 ```
 

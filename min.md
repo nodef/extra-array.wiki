@@ -13,16 +13,16 @@ function min(x, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3, -4];
-array.min(x);
+xarray.min(x);
 // → -4
 
-array.min(x, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.min(x, (a, b) => Math.abs(a) - Math.abs(b));
 // → 0
 
-array.min(x, null, v => Math.abs(v));
+xarray.min(x, null, v => Math.abs(v));
 // → 0
 ```
 

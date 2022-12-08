@@ -11,20 +11,20 @@ function unique(x, fc, fm)
 // fm: map function (v, i, x)
 ```
 
-> ⏱️ Compare function => O(n²).
+> ⏱️ Compare function ⇒ O(n²).
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 2, 3];
-array.unique(x);
+xarray.unique(x);
 // → [ 1, 2, 3, 4 ]
 
 var x = [1, 2, 3, 4, -2, -3];
-array.unique(x, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.unique(x, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 1, 2, 3, 4 ]
 
-array.unique(x, null, v => Math.abs(v));
+xarray.unique(x, null, v => Math.abs(v));
 // → [ 1, 2, 3, 4 ]
 ```
 

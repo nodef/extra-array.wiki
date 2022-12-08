@@ -1,4 +1,4 @@
-List all possible suffixes.
+Obtain all possible suffixes.
 
 > Similar: [randomSuffix], [suffixes], [hasSuffix].
 
@@ -11,12 +11,12 @@ function suffixes(x, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-[...array.suffixes([1, 2])];
+[...xarray.suffixes([1, 2])];
 // → [ [ 1, 2 ], [ 2 ], [] ]
 
-[...array.suffixes([1, 2, 3])];
+[...xarray.suffixes([1, 2, 3])];
 // → [ [ 1, 2, 3 ], [ 2, 3 ], [ 3 ], [] ]
 ```
 

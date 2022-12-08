@@ -1,4 +1,4 @@
-Check if arrays have no value in common.
+Examine if arrays have no value in common.
 
 > Similar: [isUnique], [isDisjoint], [intersection].
 
@@ -12,22 +12,22 @@ function isDisjoint(x, y, fc, fm)
 // fm: map function (v, i, x)
 ```
 
-> ⏱️ Compare function => O(n²).
+> ⏱️ Compare function ⇒ O(n²).
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.isDisjoint(x, [2, 5]);
+xarray.isDisjoint(x, [2, 5]);
 // → false
 
-array.isDisjoint(x, [-2, -5]);
+xarray.isDisjoint(x, [-2, -5]);
 // → true
 
-array.isDisjoint(x, [-2, -5], (a, b) => Math.abs(a) - Math.abs(b));
+xarray.isDisjoint(x, [-2, -5], (a, b) => Math.abs(a) - Math.abs(b));
 // → false
 
-array.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
+xarray.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 // → false
 ```
 

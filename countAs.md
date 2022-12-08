@@ -12,14 +12,14 @@ function countAs(x, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 1, 2, 2, 4];
-array.countAs(x);
+xarray.countAs(x);
 // → Map(3) { 1 => 2, 2 => 2, 4 => 1 }
 
 var x = [1, 2, 3, 4];
-array.countAs(x, v => v % 2);
+xarray.countAs(x, v => v % 2);
 // → Map(2) { 1 => 2, 0 => 2 }
 ```
 

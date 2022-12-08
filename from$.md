@@ -11,10 +11,10 @@ function from$(x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2].values();
-array.from$(x);
+xarray.from$(x);
 // → [ 1, 2 ]
 ```
 

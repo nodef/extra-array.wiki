@@ -12,13 +12,13 @@ function takeWhileRight(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.takeWhileRight(x, v => v >= 3);
+xarray.takeWhileRight(x, v => v >= 3);
 // → [ 3, 4, 5 ]
 
-array.takeWhileRight(x, v => v >= 4);
+xarray.takeWhileRight(x, v => v >= 4);
 // → [ 4, 5 ]
 ```
 

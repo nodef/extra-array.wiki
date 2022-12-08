@@ -1,4 +1,4 @@
-List all possible prefixes.
+Obtain all possible prefixes.
 
 > Similar: [randomPrefix], [prefixes], [hasPrefix].
 
@@ -11,12 +11,12 @@ function prefixes(x, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-[...array.prefixes([1, 2])];
+[...xarray.prefixes([1, 2])];
 // → [ [], [ 1 ], [ 1, 2 ] ]
 
-[...array.prefixes([1, 2, 3])];
+[...xarray.prefixes([1, 2, 3])];
 // → [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ] ]
 ```
 

@@ -12,14 +12,14 @@ function partitionAs(x, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.partitionAs(x, v => v % 2 == 0);
+xarray.partitionAs(x, v => v % 2 == 0);
 // → Map(2) { false => [ 1, 3 ], true => [ 2, 4 ] }
 
 var x = [1, 2, 3, 4, 5];
-array.partitionAs(x, v => v % 3);
+xarray.partitionAs(x, v => v % 3);
 // → Map(3) { 1 => [ 1, 4 ], 2 => [ 2, 5 ], 0 => [ 3 ] }
 ```
 

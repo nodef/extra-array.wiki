@@ -1,4 +1,4 @@
-Check if array has a value.
+Examine if array has a value.
 
 > Similar: [randomValue], [values], [hasValue], [searchValue].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
@@ -14,16 +14,16 @@ function hasValue(x, v, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3];
-array.hasValue(x, 3);
+xarray.hasValue(x, 3);
 // → false
 
-array.hasValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.hasValue(x, 3, (a, b) => Math.abs(a) - Math.abs(b));
 // → true
 
-array.hasValue(x, 3, null, v => Math.abs(v));
+xarray.hasValue(x, 3, null, v => Math.abs(v));
 // → true
 ```
 

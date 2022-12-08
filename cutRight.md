@@ -12,13 +12,13 @@ function cutRight(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.cutRight(x, [1, 3]);
+xarray.cutRight(x, [1, 3]);
 // → [ [ 1, 2 ], [ 3, 4 ], [ 5 ] ]
 
-array.cutRight(x, [0, 4]);
+xarray.cutRight(x, [0, 4]);
 // → [ [ 1 ], [ 2, 3, 4, 5 ], [] ]
 ```
 

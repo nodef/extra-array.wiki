@@ -7,22 +7,22 @@ Find smallest and largest values.
 
 ```javascript
 function range(x, fc, fm)
-// x:  an iterable
+// x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3, -4];
-array.range(x);
+xarray.range(x);
 // → [ -4, 2 ]
 
-array.range(x, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.range(x, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 1, -4 ]
 
-array.range(x, null, v => Math.abs(v));
+xarray.range(x, null, v => Math.abs(v));
 // → [ 1, -4 ]
 ```
 

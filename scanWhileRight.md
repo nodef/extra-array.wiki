@@ -12,16 +12,16 @@ function scanWhileRight(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 1, 2, 2, 3, 3, 4, 4];
-array.scanWhileRight(x, v => v % 3 !== 0);
+xarray.scanWhileRight(x, v => v % 3 !== 0);
 // → 6                     ^
 
-array.scanWhileRight(x, v => v % 2 !== 0);
+xarray.scanWhileRight(x, v => v % 2 !== 0);
 // → 8                          ^
 
-array.scanWhileRight(x, v => v % 6 !== 0);
+xarray.scanWhileRight(x, v => v % 6 !== 0);
 // → 0  ^
 ```
 

@@ -1,4 +1,4 @@
-List all values.
+Get all values.
 
 > Similar: [randomValue], [values], [hasValue].<br>
 > Similar: [keys], [values], [entries].
@@ -11,10 +11,10 @@ function values(x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-[...array.values(x)];
+[...xarray.values(x)];
 // → [ 1, 2, 3 ]
 ```
 

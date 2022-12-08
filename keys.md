@@ -1,4 +1,4 @@
-List all indices.
+Obtain all indices.
 
 > Similar: [keys], [values], [entries].
 
@@ -10,10 +10,10 @@ function keys(x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-[...array.keys(x)];
+[...xarray.keys(x)];
 // → [ 0, 1, 2 ]
 ```
 

@@ -12,16 +12,16 @@ function flatMap(x, fm, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [[1, 2], [3, [4, [5]]]];
-array.flatMap(x);
+xarray.flatMap(x);
 // → [ 1, 2, 3, [ 4, [ 5 ] ] ]
 
-array.flatMap(x, v => array.flat(v, 1));
+xarray.flatMap(x, v => xarray.flat(v, 1));
 // → [ 1, 2, 3, 4, [ 5 ] ]
 
-array.flatMap(x, v => array.flat(v));
+xarray.flatMap(x, v => xarray.flat(v));
 // → [ 1, 2, 3, 4, 5 ]
 ```
 

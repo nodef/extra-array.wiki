@@ -13,14 +13,14 @@ function lastIndexOf(x, v, i)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 2, 5];
-array.lastIndexOf(x, 2);
+xarray.lastIndexOf(x, 2);
 // → 3            ^
 
 var x = [1, 2, 3, 2, 5];
-array.lastIndexOf(x, 2, 2);
+xarray.lastIndexOf(x, 2, 2);
 // → 1      ^
 ```
 

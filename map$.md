@@ -7,15 +7,15 @@ Transform values of an array.
 
 ```javascript
 function map$(x, fm)
-// x:  an array (updated)
+// x:  an array (updated!)
 // fm: map function (v, i, x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.map$(x, v => v * 2);
+xarray.map$(x, v => v * 2);
 // → [ 2, 4, 6, 8 ]
 
 x;

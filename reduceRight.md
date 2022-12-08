@@ -13,13 +13,13 @@ function reduceRight(x, fr, acc?)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.reduceRight(x, (acc, v) => acc+v);
+xarray.reduceRight(x, (acc, v) => acc+v);
 // → 10
 
-array.reduceRight(x, (acc, v) => acc+v, 100);
+xarray.reduceRight(x, (acc, v) => acc+v, 100);
 // → 110
 ```
 

@@ -6,28 +6,28 @@ Remove or replace existing values.
 
 ```javascript
 function splice$(x, i, n, ...vs)
-// x:  an array (updated)
+// x:  an array (updated!)
 // i:  remove index
 // n:  number of values to remove [rest]
 // vs: values to insert
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.splice$(x, 2);
+xarray.splice$(x, 2);
 // → [ 1, 2 ]
 
 x;
 // → [ 1, 2 ]
 
 var x = [1, 2, 3, 4, 5];
-array.splice$(x, 2, 2);
+xarray.splice$(x, 2, 2);
 // → [ 1, 2, 5 ]
 
 var x = [1, 2, 3, 4, 5];
-array.splice$(x, 2, 2, 30, 40);
+xarray.splice$(x, 2, 2, 30, 40);
 // → [ 1, 2, 30, 40, 5 ]
 ```
 

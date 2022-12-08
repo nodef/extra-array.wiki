@@ -12,13 +12,13 @@ function take(x, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.take(x, 2);
+xarray.take(x, 2);
 // → [ 1, 2 ]
 
-array.take(x, 3);
+xarray.take(x, 3);
 // → [ 1, 2, 3 ]
 ```
 

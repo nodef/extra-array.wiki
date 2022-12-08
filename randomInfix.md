@@ -12,16 +12,16 @@ function randomInfix(x, n, fr)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.randomInfix(x);
+xarray.randomInfix(x);
 // → [ 1, 2 ]
 
-array.randomInfix(x, 1);
+xarray.randomInfix(x, 1);
 // → [ 2 ]
 
-array.randomInfix(x, 1);
+xarray.randomInfix(x, 1);
 // → [ 3 ]
 ```
 

@@ -11,10 +11,10 @@ function interpolate(x, fc)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.interpolate(x, (a, b) => (a + b)/2);
+xarray.interpolate(x, (a, b) => (a + b)/2);
 // → [ 1, 1.5, 2, 2.5, 3 ]
 ```
 

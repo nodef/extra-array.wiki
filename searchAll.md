@@ -12,17 +12,17 @@ function searchAll(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 2, 5];
-array.searchAll(x, 2);
+xarray.searchAll(x, 2);
 // → [ 1, 3 ] ^     ^
 
 var x = [1, 2, 3, -2, 5];
-array.searchAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.searchAll(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 1, 3 ] ^      ^
 
-array.searchAll(x, 2, null, v => Math.abs(v));
+xarray.searchAll(x, 2, null, v => Math.abs(v));
 // → [ 1, 3 ] ^      ^
 ```
 

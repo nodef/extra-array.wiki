@@ -13,14 +13,14 @@ function indexOf(x, v, i)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 2, 5];
-array.indexOf(x, 2);
+xarray.indexOf(x, 2);
 // → 1      ^
 
 var x = [1, 2, 3, 2, 5];
-array.indexOf(x, 2, 2);
+xarray.indexOf(x, 2, 2);
 // → 3            ^
 ```
 

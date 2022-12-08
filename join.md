@@ -11,13 +11,13 @@ function join(x, sep)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2];
-array.join(x);
+xarray.join(x);
 // → "1,2"
 
-array.join(x, " : ");
+xarray.join(x, " : ");
 // → "1 : 2"
 ```
 

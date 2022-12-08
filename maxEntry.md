@@ -7,22 +7,22 @@ Find largest entry.
 
 ```javascript
 function maxEntry(x, fc, fm)
-// x:  an iterable
+// x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3, -4];
-array.maxEntry(x);
+xarray.maxEntry(x);
 // → [ 1, 2 ]
 
-array.maxEntry(x, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.maxEntry(x, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 3, -4 ]
 
-array.maxEntry(x, null, v => Math.abs(v));
+xarray.maxEntry(x, null, v => Math.abs(v));
 // → [ 3, -4 ]
 ```
 

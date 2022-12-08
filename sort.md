@@ -13,16 +13,16 @@ function sort(x, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [-2, -3, 1, 4];
-array.sort(x);
+xarray.sort(x);
 // → [ -3, -2, 1, 4 ] (compares numbers)
 
-array.sort(x, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.sort(x, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 1, -2, -3, 4 ]
 
-array.sort(x, null, v => Math.abs(v));
+xarray.sort(x, null, v => Math.abs(v));
 // → [ 1, -2, -3, 4 ]
 ```
 
@@ -32,10 +32,11 @@ array.sort(x, null, v => Math.abs(v));
 
 ## References
 
-- [Data.Sort.sortBy: Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortBy)
-- [Array.prototype.sort: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
-- [immutable-array-prototype: @azu](https://github.com/azu/immutable-array-prototype)
-- [Array.sortBy: sugarjs](https://sugarjs.com/docs/#/Array/sortBy)
+- [Data.Sort.sortBy() : Haskell](https://hackage.haskell.org/package/sort-1.0.0.0/docs/Data-Sort.html#v:sortBy)
+- [Array.prototype.sort() : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
+- [std::list::sort() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/sort)
+- [Array.sortBy() : sugarjs](https://sugarjs.com/docs/#/Array/sortBy)
+- [immutable-array-prototype : @azu](https://github.com/azu/immutable-array-prototype)
 
 
 [sort]: https://github.com/nodef/extra-array/wiki/sort

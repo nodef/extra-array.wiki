@@ -12,13 +12,13 @@ function dropRight(x, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.dropRight(x, 2);
+xarray.dropRight(x, 2);
 // → [ 1, 2, 3 ]
 
-array.dropRight(x, 3);
+xarray.dropRight(x, 3);
 // → [ 1, 2 ]
 ```
 

@@ -12,14 +12,14 @@ function splitAt(x, is)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 2, 3, 5, 4, 4, 7];
-array.splitAt(x, [1, 2, 5, 6]);
+xarray.splitAt(x, [1, 2, 5, 6]);
 // → [ [ 1 ], [ 3, 5 ], [ 7 ] ]
 
 var x = [2, 4, 5, 6, 8];
-array.splitAt(x, [0, 1, 3, 4]);
+xarray.splitAt(x, [0, 1, 3, 4]);
 // → [ [ 5 ] ]
 ```
 

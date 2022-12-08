@@ -7,28 +7,28 @@ Copy part of array within.
 
 ```javascript
 function copyWithin$(x, j, i, I)
-// x: an array (updated)
+// x: an array (updated!)
 // j: write index [0]
 // i: read start index [0]
 // I: read end index [|x|]
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.copyWithin$(x, 3);
+xarray.copyWithin$(x, 3);
 // → [ 1, 2, 3, 1, 2 ]
 
 x;
 // → [ 1, 2, 3, 1, 2 ]
 
 var x = [1, 2, 3, 4, 5];
-array.copyWithin$(x, 3, 1);
+xarray.copyWithin$(x, 3, 1);
 // → [ 1, 2, 3, 2, 3 ]
 
 var x = [1, 2, 3, 4, 5];
-array.copyWithin$(x, 3, 1, 2);
+xarray.copyWithin$(x, 3, 1, 2);
 // → [ 1, 2, 3, 2, 5 ]
 ```
 

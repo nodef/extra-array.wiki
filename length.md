@@ -7,21 +7,21 @@ Find the length of an array.
 ```javascript
 function length(x, i, I)
 // x: an array
-// i: start index [0]
-// I: end index [X]
+// i: start ±index [0]
+// I: end ±index (exclusive) [X]
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [2, 4, 6, 8];
-array.length(x);
+xarray.length(x);
 // → 4
 
-array.length(x, 1);
+xarray.length(x, 1);
 // → 3
 
-array.length(x, 1, 3);
+xarray.length(x, 1, 3);
 // → 2
 ```
 
@@ -31,8 +31,9 @@ array.length(x, 1, 3);
 
 ## References
 
-- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
-- [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+- [Array.slice() : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Array.length : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+- [std::list::size() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/size)
 
 
 [index]: https://github.com/nodef/extra-array/wiki/index

@@ -1,4 +1,4 @@
-Check if all values satisfy a test.
+Examine if all values satisfy a test.
 
 > Similar: [some], [every].
 
@@ -11,13 +11,13 @@ function every(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3, -4];
-array.every(x, v => v > 0);
+xarray.every(x, v => v > 0);
 // → false
 
-array.every(x, v => v > -10);
+xarray.every(x, v => v > -10);
 // → true
 ```
 

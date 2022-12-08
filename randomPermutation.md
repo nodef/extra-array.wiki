@@ -13,16 +13,16 @@ function randomPermutation(x, n, fr)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.randomPermutation(x, 5);
+xarray.randomPermutation(x, 5);
 // → [ 2, 4, 5, 1, 3 ]
 
-array.randomPermutation(x, 5);
+xarray.randomPermutation(x, 5);
 // → [ 5, 3, 1, 2, 4 ]
 
-array.randomPermutation(x, 3);
+xarray.randomPermutation(x, 3);
 // → [ 5, 3, 1 ]
 ```
 

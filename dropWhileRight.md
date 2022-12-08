@@ -12,13 +12,13 @@ function dropWhileRight(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.dropWhileRight(x, v => v >= 3);
+xarray.dropWhileRight(x, v => v >= 3);
 // → [ 1, 2 ]
 
-array.dropWhileRight(x, v => v >= 4);
+xarray.dropWhileRight(x, v => v >= 4);
 // → [ 1, 2, 3 ]
 ```
 

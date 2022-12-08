@@ -6,27 +6,27 @@ Get part of an array.
 
 ```javascript
 function slice$(x, i, I)
-// x: an array (updated)
+// x: an array (updated!)
 // i: start index [0]
 // I: end index [|x|]
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.slice$(x, 2);
+xarray.slice$(x, 2);
 // → [ 3, 4, 5 ]
 
 x;
 // → [ 3, 4, 5 ]
 
 var x = [1, 2, 3, 4, 5];
-array.slice$(x, 2, 4);
+xarray.slice$(x, 2, 4);
 // → [ 3, 4 ]
 
 var x = [1, 2, 3, 4, 5];
-array.slice$(x, -3, -1);
+xarray.slice$(x, -3, -1);
 // → [ 3, 4 ]
 ```
 

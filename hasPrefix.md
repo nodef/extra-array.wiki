@@ -1,4 +1,4 @@
-Check if array starts with a prefix.
+Examine if array starts with a prefix.
 
 > Similar: [randomPrefix], [prefixes], [hasPrefix].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
@@ -14,19 +14,19 @@ function hasPrefix(x, y, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.hasPrefix(x, [1, 2]);
+xarray.hasPrefix(x, [1, 2]);
 // → true
 
-array.hasPrefix(x, [-1, -2]);
+xarray.hasPrefix(x, [-1, -2]);
 // → false
 
-array.hasPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
+xarray.hasPrefix(x, [-1, -2], (a, b) => Math.abs(a) - Math.abs(b));
 // → true
 
-array.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
+xarray.hasPrefix(x, [-1, -2], null, v => Math.abs(v));
 // → true
 ```
 

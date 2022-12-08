@@ -23,21 +23,21 @@ iterable.searchInfixAll(x, y, fc, [fm]);
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, -2, -3];
 var y = [2, 3];
-array.searchInfixAll(x, y);
+xarray.searchInfixAll(x, y);
 // → [ 1 ]
 
 var y = [-2, -3];
-array.searchInfixAll(x, y);
+xarray.searchInfixAll(x, y);
 // → [ 4 ]
 
-array.searchInfixAll(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.searchInfixAll(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 1, 4 ]
 
-array.searchInfixAll(x, y, null, v => Math.abs(v));
+xarray.searchInfixAll(x, y, null, v => Math.abs(v));
 // → [ 1, 4 ]
 ```
 

@@ -7,22 +7,22 @@ Keep values which pass a test.
 
 ```javascript
 function filter$(x, ft)
-// x:  an array (updated)
+// x:  an array (updated!)
 // ft: test function (v, i, x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.filter$(x, v => v % 2 === 1);
+xarray.filter$(x, v => v % 2 === 1);
 // → [ 1, 3, 5 ]
 
 x;
 // → [ 1, 3, 5 ]
 
 var x = [1, 2, 3, 4, 5];
-array.filter$(x, v => v % 2 === 0);
+xarray.filter$(x, v => v % 2 === 0);
 // → [ 2, 4 ]
 ```
 

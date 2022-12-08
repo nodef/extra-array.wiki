@@ -1,4 +1,4 @@
-Check if any value satisfies a test.
+Examine if any value satisfies a test.
 
 > Similar: [some], [every].
 
@@ -11,13 +11,13 @@ function some(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3, -4];
-array.some(x, v => v > 10);
+xarray.some(x, v => v > 10);
 // → false
 
-array.some(x, v => v < 0);
+xarray.some(x, v => v < 0);
 // → true
 ```
 

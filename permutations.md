@@ -1,4 +1,4 @@
-List all possible permutations.
+Obtain all possible permutations.
 
 > Similar: [randomPermutation], [permutations], [hasPermutation].
 
@@ -11,12 +11,12 @@ function permutations(x, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-[...array.permutations([1, 2])];
+[...xarray.permutations([1, 2])];
 // → [ [], [ 1 ], [ 2 ], [ 1, 2 ], [ 2, 1 ] ]
 
-[...array.permutations([1, 2, 3])];
+[...xarray.permutations([1, 2, 3])];
 // → [
 //   [],          [ 1 ],
 //   [ 2 ],       [ 3 ],
@@ -28,7 +28,7 @@ const array = require('extra-array');
 //   [ 3, 1, 2 ], [ 3, 2, 1 ]
 // ]
 
-[...array.permutations([1, 2, 3], 2)];
+[...xarray.permutations([1, 2, 3], 2)];
 // → [ [ 1, 2 ], [ 1, 3 ], [ 2, 1 ], [ 2, 3 ], [ 3, 1 ], [ 3, 2 ] ]
 ```
 

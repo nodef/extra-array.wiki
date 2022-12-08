@@ -12,13 +12,13 @@ function accumulate(x, fr, acc?)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.accumulate(x, (acc, v) => acc+v);
+xarray.accumulate(x, (acc, v) => acc+v);
 // → [ 1, 3, 6, 10 ]
 
-array.accumulate(x, (acc, v) => acc+v, 100);
+xarray.accumulate(x, (acc, v) => acc+v, 100);
 // → [ 101, 103, 106, 110 ]
 ```
 

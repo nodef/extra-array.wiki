@@ -13,16 +13,16 @@ function splice(x, i, n, ...vs)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.splice(x, 2);
+xarray.splice(x, 2);
 // → [ 1, 2 ]
 
-array.splice(x, 2, 2);
+xarray.splice(x, 2, 2);
 // → [ 1, 2, 5 ]
 
-array.splice(x, 2, 2, 30, 40);
+xarray.splice(x, 2, 2, 30, 40);
 // → [ 1, 2, 30, 40, 5 ]
 ```
 

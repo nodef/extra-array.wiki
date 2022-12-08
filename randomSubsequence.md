@@ -12,16 +12,16 @@ function randomSubsequence(x, n, fr)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.randomSubsequence(x);
+xarray.randomSubsequence(x);
 // → [ 1, 2 ]
 
-array.randomSubsequence(x, 3);
+xarray.randomSubsequence(x, 3);
 // → [ 1, 3, 5 ]
 
-array.randomSubsequence(x, 2);
+xarray.randomSubsequence(x, 2);
 // → [ 3, 5 ]
 ```
 

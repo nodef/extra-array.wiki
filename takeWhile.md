@@ -12,13 +12,13 @@ function takeWhile(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.takeWhile(x, v => v < 3);
+xarray.takeWhile(x, v => v < 3);
 // → [ 1, 2 ]
 
-array.takeWhile(x, v => v < 4);
+xarray.takeWhile(x, v => v < 4);
 // → [ 1, 2, 3 ]
 ```
 

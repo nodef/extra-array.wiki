@@ -11,12 +11,12 @@ function last(x, vd?)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-array.last([1, 2, 3]);
+xarray.last([1, 2, 3]);
 // → 3
 
-array.last([], -1);
+xarray.last([], -1);
 // → -1
 ```
 

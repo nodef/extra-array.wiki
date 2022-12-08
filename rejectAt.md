@@ -12,13 +12,13 @@ function rejectAt(x, is)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [2, 4, 6, 8];
-array.rejectAt(x, [1, 2]);
+xarray.rejectAt(x, [1, 2]);
 // → [ 2, 8 ]
 
-array.rejectAt(x, [1, 3]);
+xarray.rejectAt(x, [1, 3]);
 // → [ 2, 6 ]
 ```
 

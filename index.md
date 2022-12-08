@@ -1,4 +1,4 @@
-Get zero-based index for element in array.
+Get zero-based index for an element in array.
 
 > Similar: [index], [indexRange], [size], [isEmpty].
 
@@ -7,20 +7,20 @@ Get zero-based index for element in array.
 ```javascript
 function index(x, i)
 // x: an array
-// i: index (-ve: from right)
+// i: ±index
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [2, 4, 6, 8];
-array.index(x, 1);
+xarray.index(x, 1);
 // → 1
 
-array.index(x, -1);
+xarray.index(x, -1);
 // → 3
 
-array.index(x, -10);
+xarray.index(x, -10);
 // → 0
 ```
 

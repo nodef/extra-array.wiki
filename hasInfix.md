@@ -1,4 +1,4 @@
-Check if array contains an infix.
+Examine if array contains an infix.
 
 > Similar: [randomInfix], [infixes], [hasInfix], [searchInfix].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
@@ -14,19 +14,19 @@ function hasInfix(x, y, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.hasInfix(x, [2, 3]);
+xarray.hasInfix(x, [2, 3]);
 // → true
 
-array.hasInfix(x, [-2, -3]);
+xarray.hasInfix(x, [-2, -3]);
 // → false
 
-array.hasInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
+xarray.hasInfix(x, [-2, -3], (a, b) => Math.abs(a) - Math.abs(b));
 // → true
 
-array.hasInfix(x, [-2, -3], null, v => Math.abs(v));
+xarray.hasInfix(x, [-2, -3], null, v => Math.abs(v));
 // → true
 ```
 

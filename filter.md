@@ -12,13 +12,13 @@ function filter(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.filter(x, v => v % 2 === 1);
+xarray.filter(x, v => v % 2 === 1);
 // → [ 1, 3, 5 ]
 
-array.filter(x, v => v % 2 === 0);
+xarray.filter(x, v => v % 2 === 0);
 // → [ 2, 4 ]
 ```
 

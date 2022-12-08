@@ -11,14 +11,14 @@ function shift(x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.shift(x);
+xarray.shift(x);
 // → [ 2, 3 ]
 
 var x = [1, 2, 3, 4];
-array.shift(x);
+xarray.shift(x);
 // → [ 2, 3, 4 ]
 ```
 

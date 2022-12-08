@@ -12,13 +12,13 @@ function swap(x, i, j)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.swap(x, 0, 1);
+xarray.swap(x, 0, 1);
 // → [ 2, 1, 3, 4 ]
 
-array.swap(x, 0, 3);
+xarray.swap(x, 0, 3);
 // → [ 4, 2, 3, 1 ]
 ```
 
@@ -31,6 +31,7 @@ array.swap(x, 0, 3);
 - [List-Extra.swapAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#swapAt)
 - [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
 - [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
+- [std::swap(std::list) : cppreference.com](https://en.cppreference.com/w/cpp/container/list/swap2)
 
 
 [swap]: https://github.com/nodef/extra-array/wiki/swap

@@ -7,22 +7,22 @@ Discard values which pass a test.
 
 ```javascript
 function reject$(x, ft)
-// x:  an array (updated)
+// x:  an array (updated!)
 // ft: test function (v, i, x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.reject$(x, v => v % 2 === 1);
+xarray.reject$(x, v => v % 2 === 1);
 // → [ 2, 4 ]
 
 x;
 // → [ 2, 4 ]
 
 var x = [1, 2, 3, 4, 5];
-array.reject$(x, v => v % 2 === 0);
+xarray.reject$(x, v => v % 2 === 0);
 // → [ 1, 3, 5 ]
 ```
 

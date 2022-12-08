@@ -13,21 +13,21 @@ function intersection(x, y, fc, fm)
 // fm: map function (v, i, x)
 ```
 
-> ⏱️ Compare function => O(n²).
+> ⏱️ Compare function ⇒ O(n²).
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
 var y = [2, 3, 5];
-array.intersection(x, y);
+xarray.intersection(x, y);
 // → [ 2, 3 ]
 
 var y = [-2, -3, -5];
-array.intersection(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.intersection(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 2, 3 ]
 
-array.intersection(x, y, null, v => Math.abs(v));
+xarray.intersection(x, y, null, v => Math.abs(v));
 // → [ 2, 3 ]
 ```
 

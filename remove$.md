@@ -7,15 +7,15 @@ Remove value at index.
 
 ```javascript
 function remove$(x, i)
-// x: an array (updated)
+// x: an array (updated!)
 // i: index
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.remove$(x, 2);
+xarray.remove$(x, 2);
 // → [ 1, 2, 4, 5 ]
 
 x;

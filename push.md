@@ -12,13 +12,13 @@ function push(x, ...vs)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2];
-array.push(x, 3);
+xarray.push(x, 3);
 // → [ 1, 2, 3 ]
 
-array.push(x, 3, 4);
+xarray.push(x, 3, 4);
 // → [ 1, 2, 3, 4 ]
 ```
 
@@ -28,8 +28,9 @@ array.push(x, 3, 4);
 
 ## References
 
-- [Array.prototype.push: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
-- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+- [Array.prototype.push() : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+- [std::list::push_back() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/push_back)
+- [immutable-iterable-prototype : @azu](https://github.com/azu/immutable-iterable-prototype)
 
 
 [push]: https://github.com/nodef/extra-array/wiki/push

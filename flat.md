@@ -13,16 +13,16 @@ function flat(x, n, fm, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [[1, 2], [3, [4, [5]]]];
-array.flat(x);
+xarray.flat(x);
 // → [ 1, 2, 3, 4, 5 ]
 
-array.flat(x, 1);
+xarray.flat(x, 1);
 // → [ 1, 2, 3, [ 4, [ 5 ] ] ]
 
-array.flat(x, 2);
+xarray.flat(x, 2);
 // → [ 1, 2, 3, 4, [ 5 ] ]
 ```
 

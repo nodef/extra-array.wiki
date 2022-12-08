@@ -12,16 +12,16 @@ function hasPath(x, p)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [[2, 4], 6, 8];
-array.hasPath(x, [1]);
+xarray.hasPath(x, [1]);
 // → true
 
-array.hasPath(x, [0, 1]);
+xarray.hasPath(x, [0, 1]);
 // → true
 
-array.hasPath(x, [0, 1, 2]);
+xarray.hasPath(x, [0, 1, 2]);
 // → false
 ```
 

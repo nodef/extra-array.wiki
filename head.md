@@ -11,12 +11,12 @@ function head(x, vd?)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-array.head([1, 2, 3]);
+xarray.head([1, 2, 3]);
 // → 1
 
-array.head([], -1);
+xarray.head([], -1);
 // → -1
 ```
 

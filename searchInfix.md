@@ -15,21 +15,21 @@ function searchInfix(x, y, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
 var y = [2, 3];
-array.searchInfix(x, y);
+xarray.searchInfix(x, y);
 // → 1
 
 var y = [-2, -3];
-array.searchInfix(x, y);
+xarray.searchInfix(x, y);
 // → -1
 
-array.searchInfix(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.searchInfix(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // → 1
 
-array.searchInfix(x, y, null, v => Math.abs(v));
+xarray.searchInfix(x, y, null, v => Math.abs(v));
 // → 1
 ```
 

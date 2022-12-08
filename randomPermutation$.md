@@ -7,27 +7,27 @@ Pick an arbitrary permutation.
 
 ```javascript
 function randomPermutation$(x, n, fr)
-// x:  an array (updated)
+// x:  an array (updated!)
 // n:  number of values [-1 ⇒ any]
 // fr: random number generator ([0, 1))
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.randomPermutation$(x, 5);
+xarray.randomPermutation$(x, 5);
 // → [ 2, 4, 5, 1, 3 ]
 
 x;
 // → [ 2, 4, 5, 1, 3 ]
 
 var x = [1, 2, 3, 4, 5];
-array.randomPermutation$(x, 5);
+xarray.randomPermutation$(x, 5);
 // → [ 5, 3, 1, 2, 4 ]
 
 var x = [1, 2, 3, 4, 5];
-array.randomPermutation$(x, 3);
+xarray.randomPermutation$(x, 3);
 // → [ 5, 3, 1 ]
 ```
 

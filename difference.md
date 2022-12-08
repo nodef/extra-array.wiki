@@ -12,24 +12,24 @@ function difference(x, y, fc, fm)
 // fm: map function (v, i, x)
 ```
 
-> ⏱️ Compare function => O(n²).
+> ⏱️ Compare function ⇒ O(n²).
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
 var y = [2, 4];
-array.difference(x, y);
+xarray.difference(x, y);
 // → [ 1, 3, 5 ]
 
 var y = [-2, -4];
-array.difference(x, y);
+xarray.difference(x, y);
 // → [ 1, 2, 3, 4, 5 ]
 
-array.difference(x, y, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.difference(x, y, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 1, 3, 5 ]
 
-array.difference(x, y, null, v => Math.abs(v));
+xarray.difference(x, y, null, v => Math.abs(v));
 // → [ 1, 3, 5 ]
 ```
 

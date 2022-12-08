@@ -13,16 +13,16 @@ function rangeEntries(x, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3, -4];
-array.rangeEntries(x);
+xarray.rangeEntries(x);
 // → [ [ 3, -4 ], [ 1, 2 ] ]
 
-array.rangeEntries(x, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.rangeEntries(x, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ [ 0, 1 ], [ 3, -4 ] ]
 
-array.rangeEntries(x, null, v => Math.abs(v));
+xarray.rangeEntries(x, null, v => Math.abs(v));
 // → [ [ 0, 1 ], [ 3, -4 ] ]
 ```
 

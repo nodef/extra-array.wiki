@@ -13,16 +13,16 @@ function max(x, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3, -4];
-array.max(x);
+xarray.max(x);
 // → 2
 
-array.max(x, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.max(x, (a, b) => Math.abs(a) - Math.abs(b));
 // → -4
 
-array.max(x, null, v => Math.abs(v));
+xarray.max(x, null, v => Math.abs(v));
 // → -4
 ```
 

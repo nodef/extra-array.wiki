@@ -1,4 +1,4 @@
-Check if array has a subsequence.
+Examine if array has a subsequence.
 
 > Similar: [randomSubsequence], [subsequences], [hasSubsequence], [searchSubsequence].<br>
 > Similar: [hasValue], [hasPrefix], [hasInfix], [hasSuffix], [hasSubsequence], [hasPermutation], [hasPath].
@@ -14,19 +14,19 @@ function hasSubsequence(x, y, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.hasSubsequence(x, [2, 4]);
+xarray.hasSubsequence(x, [2, 4]);
 // → true
 
-array.hasSubsequence(x, [-2, -4]);
+xarray.hasSubsequence(x, [-2, -4]);
 // → false
 
-array.hasSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
+xarray.hasSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // → true
 
-array.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
+xarray.hasSubsequence(x, [-2, -4], null, v => Math.abs(v));
 // → true
 ```
 

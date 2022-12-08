@@ -7,7 +7,7 @@ Copy part of array to another.
 
 ```javascript
 function copy$(x, y, j, i, I)
-// x: target array (updated)
+// x: target array (updated!)
 // y: source array
 // j: write index [0]
 // i: read start index [0]
@@ -15,26 +15,26 @@ function copy$(x, y, j, i, I)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
 var y = [10, 20, 30];
-array.copy$(x, y);
+xarray.copy$(x, y);
 // → [ 10, 20, 30, 4, 5 ]
 
 x;
 // → [ 10, 20, 30, 4, 5 ]
 
 var x = [1, 2, 3, 4, 5];
-array.copy$(x, y, 1);
+xarray.copy$(x, y, 1);
 // → [ 1, 10, 20, 30, 5 ]
 
 var x = [1, 2, 3, 4, 5];
-array.copy$(x, y, 1, 1);
+xarray.copy$(x, y, 1, 1);
 // → [ 1, 20, 30, 4, 5 ]
 
 var x = [1, 2, 3, 4, 5];
-array.copy$(x, y, 1, 1, 2);
+xarray.copy$(x, y, 1, 1, 2);
 // → [ 1, 20, 3, 4, 5 ]
 ```
 

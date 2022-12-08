@@ -12,13 +12,13 @@ function get(x, i)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [2, 4, 6, 8];
-array.get(x, 1);
+xarray.get(x, 1);
 // → 4
 
-array.get(x, 3);
+xarray.get(x, 3);
 // → 8
 ```
 

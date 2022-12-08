@@ -7,22 +7,22 @@ Find smallest entry.
 
 ```javascript
 function minEntry(x, fc, fm)
-// x:  an iterable
+// x:  an array
 // fc: compare function (a, b)
 // fm: map function (v, i, x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -3, -4];
-array.minEntry(x);
+xarray.minEntry(x);
 // → [ 3, -4 ]
 
-array.minEntry(x, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.minEntry(x, (a, b) => Math.abs(a) - Math.abs(b));
 // → [ 0, 1 ]
 
-array.minEntry(x, null, v => Math.abs(v));
+xarray.minEntry(x, null, v => Math.abs(v));
 // → [ 0, 1 ]
 ```
 

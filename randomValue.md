@@ -11,13 +11,13 @@ function randomValue(x, fr)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.randomValue(x);
+xarray.randomValue(x);
 // → 3
 
-array.randomValue(x);
+xarray.randomValue(x);
 // → 2
 ```
 

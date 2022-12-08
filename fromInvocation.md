@@ -12,10 +12,10 @@ function fromInvocation(fn, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var n = 0;
-array.fromInvocation(() => ++n, 4);
+xarray.fromInvocation(() => ++n, 4);
 // → [ 1, 2, 3, 4 ]
 ```
 

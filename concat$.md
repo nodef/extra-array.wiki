@@ -7,23 +7,23 @@ Append values from arrays.
 
 ```javascript
 function concat$(x, ...ys)
-// x:  an array (updated)
+// x:  an array (updated!)
 // ys: arrays to append
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2];
 var y = [3, 4];
-array.concat$(x, y);
+xarray.concat$(x, y);
 // → [ 1, 2, 3, 4 ]
 
 x;
 // → [ 1, 2, 3, 4 ]
 
 var x = [1, 2];
-array.concat$(x, y, y);
+xarray.concat$(x, y, y);
 // → [ 1, 2, 3, 4, 3, 4 ]
 ```
 

@@ -13,23 +13,23 @@ function zip(xs, fm, fe, vd?)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
 var y = [4, 5];
-array.zip([x, y]);
+xarray.zip([x, y]);
 // → [ [ 1, 4 ], [ 2, 5 ] ] (shortest)
 
-array.zip([x, y], ([a, b]) => a + b);
+xarray.zip([x, y], ([a, b]) => a + b);
 // → [ 5, 7 ]
 
-array.zip([x, y], null, array.some);
+xarray.zip([x, y], null, xarray.some);
 // → [ [ 1, 4 ], [ 2, 5 ] ] (shortest)
 
-array.zip([x, y], null, array.every, 0);
+xarray.zip([x, y], null, xarray.every, 0);
 // → [ [ 1, 4 ], [ 2, 5 ], [ 3, 0 ] ] (longest)
 
-array.zip([x, y], null, array.head, 0);
+xarray.zip([x, y], null, xarray.head, 0);
 // → [ [ 1, 4 ], [ 2, 5 ], [ 3, 0 ] ] (first)
 ```
 

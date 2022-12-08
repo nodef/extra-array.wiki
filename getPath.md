@@ -13,16 +13,16 @@ function getPath(x, p)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [[2, 4], 6, 8];
-array.getPath(x, [1]);
+xarray.getPath(x, [1]);
 // → 6
 
-array.getPath(x, [0, 1]);
+xarray.getPath(x, [0, 1]);
 // → 4
 
-array.getPath(x, [0, 1, 2]);
+xarray.getPath(x, [0, 1, 2]);
 // → undefined
 ```
 

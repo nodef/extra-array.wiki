@@ -1,4 +1,4 @@
-List cartesian product of arrays.
+Obtain cartesian product of arrays.
 
 > Similar: [cartesianProduct], [zip].
 
@@ -11,11 +11,11 @@ function cartesianProduct(xs, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
 var y = [10, 20, 30];
-array.cartesianProduct([x, y]);
+xarray.cartesianProduct([x, y]);
 // → [
 //   [ 1, 10 ], [ 1, 20 ],
 //   [ 1, 30 ], [ 2, 10 ],
@@ -24,7 +24,7 @@ array.cartesianProduct([x, y]);
 //   [ 3, 30 ]
 // ]
 
-array.cartesianProduct([x, y], ([a, b]) => a + b);
+xarray.cartesianProduct([x, y], ([a, b]) => a + b);
 // → [
 //   11, 21, 31, 12, 22,
 //   32, 13, 23, 33

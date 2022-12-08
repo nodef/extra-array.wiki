@@ -6,23 +6,23 @@ Exchange two values.
 
 ```javascript
 function swap$(x, i, j)
-// x: an array (updated)
+// x: an array (updated!)
 // i: an index
 // j: another index
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.swap$(x, 0, 1);
+xarray.swap$(x, 0, 1);
 // → [ 2, 1, 3, 4 ]
 
 x;
 // → [ 2, 1, 3, 4 ]
 
 var x = [1, 2, 3, 4];
-array.swap$(x, 0, 3);
+xarray.swap$(x, 0, 3);
 // → [ 4, 2, 3, 1 ]
 ```
 

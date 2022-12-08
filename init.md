@@ -10,12 +10,12 @@ function init(x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-array.init([1, 2, 3]);
+xarray.init([1, 2, 3]);
 // → [ 1, 2 ]
 
-array.init([1]);
+xarray.init([1]);
 // → []
 ```
 

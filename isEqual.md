@@ -1,4 +1,4 @@
-Check if two arrays are equal.
+Examine if two arrays are equal.
 
 > Similar: [compare], [isEqual].
 
@@ -13,19 +13,19 @@ function isEqual(x, y, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2];
-array.isEqual(x, [1, 2]);
+xarray.isEqual(x, [1, 2]);
 // → true
 
-array.isEqual(x, [11, 12]);
+xarray.isEqual(x, [11, 12]);
 // → false
 
-array.isEqual(x, [11, 12], (a, b) => (a % 10) - (b % 10));
+xarray.isEqual(x, [11, 12], (a, b) => (a % 10) - (b % 10));
 // → true
 
-array.isEqual(x, [11, 12], null, v => v % 10);
+xarray.isEqual(x, [11, 12], null, v => v % 10);
 // → true
 ```
 

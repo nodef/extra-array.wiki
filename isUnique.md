@@ -1,4 +1,4 @@
-Check if there are no duplicate values.
+Examine if there are no duplicate values.
 
 > Similar: [isUnique], [isDisjoint], [intersection].
 
@@ -11,19 +11,19 @@ function isUnique(x, fc, fm)
 // fm: map function (v, i, x)
 ```
 
-> ⏱️ Compare function => O(n²).
+> ⏱️ Compare function ⇒ O(n²).
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, -1, -2];
-array.isUnique(x);
+xarray.isUnique(x);
 // → true
 
-array.isUnique(x, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.isUnique(x, (a, b) => Math.abs(a) - Math.abs(b));
 // → false
 
-array.isUnique(x, null, v => Math.abs(v));
+xarray.isUnique(x, null, v => Math.abs(v));
 // → false
 ```
 

@@ -11,14 +11,14 @@ function pop(x)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.pop(x);
+xarray.pop(x);
 // → [ 1, 2 ]
 
 var x = [1, 2, 3, 4];
-array.pop(x);
+xarray.pop(x);
 // → [ 1, 2, 3 ]
 ```
 
@@ -28,8 +28,9 @@ array.pop(x);
 
 ## References
 
-- [Array.prototype.pop: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
-- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+- [Array.prototype.pop() : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
+- [std::list::pop_back() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/pop_back)
+- [immutable-iterable-prototype() : @azu](https://github.com/azu/immutable-iterable-prototype)
 
 
 [pop]: https://github.com/nodef/extra-array/wiki/pop

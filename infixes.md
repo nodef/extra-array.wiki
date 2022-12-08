@@ -1,4 +1,4 @@
-List all possible infixes.
+Obtain all possible infixes.
 
 > Similar: [randomInfix], [infixes], [hasInfix], [searchInfix].
 
@@ -11,12 +11,12 @@ function infixes(x, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-[...array.infixes([1, 2])];
+[...xarray.infixes([1, 2])];
 // → [ [], [ 1 ], [ 1, 2 ], [ 2 ] ]
 
-[...array.infixes([1, 2, 3])];
+[...xarray.infixes([1, 2, 3])];
 // → [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ], [ 2 ], [ 2, 3 ], [ 3 ] ]
 ```
 

@@ -12,16 +12,16 @@ function randomSuffix(x, n, fr)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.randomSuffix(x);
+xarray.randomSuffix(x);
 // → [ 2, 3 ]
 
-array.randomSuffix(x, 1);
+xarray.randomSuffix(x, 1);
 // → [ 3 ]
 
-array.randomSuffix(x, -1);
+xarray.randomSuffix(x, -1);
 // → [ 2, 3 ]
 ```
 

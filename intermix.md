@@ -15,20 +15,20 @@ function intermix(x, y, m, n, s, t)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
 var y = [10, 20, 30];
-array.intermix(x, [10]);
+xarray.intermix(x, [10]);
 // → [ 1, 10, 2, 10, 3, 10, 4 ]
 
-array.intermix(x, y);
+xarray.intermix(x, y);
 // → [ 1, 10, 2, 20, 3, 30, 4 ]
 
-array.intermix(x, y, 2);
+xarray.intermix(x, y, 2);
 // → [ 1, 2, 10, 3, 4 ]
 
-array.intermix(x, y, 1, 2);
+xarray.intermix(x, y, 1, 2);
 // → [ 1, 10, 20, 2, 30, 10, 3, 20, 30, 4 ]
 ```
 

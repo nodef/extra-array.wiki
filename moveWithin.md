@@ -14,13 +14,13 @@ function moveWithin(x, j, i, I)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5, 6];
-array.moveWithin(x, 0, 1, 3);
+xarray.moveWithin(x, 0, 1, 3);
 // → [ 2, 3, 1, 4, 5, 6 ] (2,3 to left)
 
-array.moveWithin(x, 6, 3, 5);
+xarray.moveWithin(x, 6, 3, 5);
 // → [ 1, 2, 3, 6, 4, 5 ] (4,5 to right)
 ```
 

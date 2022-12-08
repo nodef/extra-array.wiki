@@ -7,22 +7,22 @@ Add values to the start.
 
 ```javascript
 function unshift$(x, ...vs)
-// x:  an array (updated)
+// x:  an array (updated!)
 // vs: values to add
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [3, 4];
-array.unshift$(x, 2);
+xarray.unshift$(x, 2);
 // → [ 2, 3, 4 ]
 
 x;
 // → [ 2, 3, 4 ]
 
 var x = [3, 4];
-array.unshift$(x, 1, 2);
+xarray.unshift$(x, 1, 2);
 // → [ 1, 2, 3, 4 ]
 ```
 

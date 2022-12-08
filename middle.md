@@ -12,13 +12,13 @@ function middle(x, i, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.middle(x, 1, 1);
+xarray.middle(x, 1, 1);
 // → [ 2 ]
 
-array.middle(x, 1, 2);
+xarray.middle(x, 1, 2);
 // → [ 2, 3 ]
 ```
 

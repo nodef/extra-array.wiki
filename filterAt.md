@@ -12,13 +12,13 @@ function filterAt(x, is)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [2, 4, 6, 8];
-array.filterAt(x, [1, 2]);
+xarray.filterAt(x, [1, 2]);
 // → [ 4, 6 ]
 
-array.filterAt(x, [1, 3]);
+xarray.filterAt(x, [1, 3]);
 // → [ 4, 8 ]
 ```
 

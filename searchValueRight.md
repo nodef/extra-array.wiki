@@ -14,17 +14,17 @@ function searchValueRight(x, v, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 2, 5];
-array.searchValueRight(x, 2);
+xarray.searchValueRight(x, 2);
 // → 3              ^
 
 var x = [1, 2, 3, -2, 5];
-array.searchValueRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.searchValueRight(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 // → 3               ^
 
-array.searchValueRight(x, 2, null, v => Math.abs(v));
+xarray.searchValueRight(x, 2, null, v => Math.abs(v));
 // → 3               ^
 ```
 

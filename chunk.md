@@ -10,16 +10,16 @@ function chunk(x, n, s)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5, 6, 7, 8];
-array.chunk(x, 3);
+xarray.chunk(x, 3);
 // → [ [ 1, 2, 3 ], [ 4, 5, 6 ], [ 7, 8 ] ]
 
-array.chunk(x, 2, 3);
+xarray.chunk(x, 2, 3);
 // → [ [ 1, 2 ], [ 4, 5 ], [ 7, 8 ] ]
 
-array.chunk(x, 4, 3);
+xarray.chunk(x, 4, 3);
 // → [ [ 1, 2, 3, 4 ], [ 4, 5, 6, 7 ], [ 7, 8 ] ]
 ```
 

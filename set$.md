@@ -7,23 +7,23 @@ Set value at index.
 
 ```javascript
 function set$(x, i, v)
-// x: an array (updated)
+// x: an array (updated!)
 // i: index
 // v: value
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [2, 4, 6, 8];
-array.set$(x, 1, 40);
+xarray.set$(x, 1, 40);
 // → [ 2, 40, 6, 8 ]
 
 x;
 // → [ 2, 40, 6, 8 ]
 
 var x = [2, 4, 6, 8];
-array.set$(x, 3, 80);
+xarray.set$(x, 3, 80);
 // → [ 2, 4, 6, 80 ]
 ```
 

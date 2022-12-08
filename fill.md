@@ -13,16 +13,16 @@ function fill(x, v, i, I)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.fill(x, 2);
+xarray.fill(x, 2);
 // → [ 2, 2, 2, 2 ]
 
-array.fill(x, 2, 1);
+xarray.fill(x, 2, 1);
 // → [ 1, 2, 2, 2 ]
 
-array.fill(x, 2, 1, 3);
+xarray.fill(x, 2, 1, 3);
 // → [ 1, 2, 2, 4 ]
 ```
 

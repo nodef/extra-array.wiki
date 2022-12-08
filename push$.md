@@ -7,22 +7,22 @@ Add values to the end.
 
 ```javascript
 function push$(x, ...vs)
-// x:  an array (updated)
+// x:  an array (updated!)
 // vs: values to add
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2];
-array.push$(x, 3);
+xarray.push$(x, 3);
 // → [ 1, 2, 3 ]
 
 x;
 // → [ 1, 2, 3 ]
 
 var x = [1, 2];
-array.push$(x, 3, 4);
+xarray.push$(x, 3, 4);
 // → [ 1, 2, 3, 4 ]
 ```
 
@@ -32,7 +32,8 @@ array.push$(x, 3, 4);
 
 ## References
 
-- [Array.prototype.push: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+- [Array.prototype.push() : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+- [std::list::push_back() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/push_back)
 
 
 [push]: https://github.com/nodef/extra-array/wiki/push

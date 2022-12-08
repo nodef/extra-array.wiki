@@ -7,21 +7,21 @@ Remove last value.
 
 ```javascript
 function pop$(x)
-// x: an array (updated)
+// x: an array (updated!)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-array.pop$(x);
+xarray.pop$(x);
 // → [ 1, 2 ]
 
 x;
 // → [ 1, 2 ]
 
 var x = [1, 2, 3, 4];
-array.pop$(x);
+xarray.pop$(x);
 // → [ 1, 2, 3 ]
 ```
 
@@ -31,7 +31,8 @@ array.pop$(x);
 
 ## References
 
-- [Array.prototype.pop: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
+- [Array.prototype.pop() : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
+- [std::list::pop_back() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/pop_back)
 
 
 [pop]: https://github.com/nodef/extra-array/wiki/pop

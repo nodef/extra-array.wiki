@@ -14,19 +14,19 @@ function searchSubsequence(x, y, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.searchSubsequence(x, [2, 4]);
+xarray.searchSubsequence(x, [2, 4]);
 // → 1
 
-array.searchSubsequence(x, [-2, -4]);
+xarray.searchSubsequence(x, [-2, -4]);
 // → -1
 
-array.searchSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
+xarray.searchSubsequence(x, [-2, -4], (a, b) => Math.abs(a) - Math.abs(b));
 // → 1
 
-array.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
+xarray.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 // → 1
 ```
 

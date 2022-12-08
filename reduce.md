@@ -13,13 +13,13 @@ function reduce(x, fr, acc?)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.reduce(x, (acc, v) => acc+v);
+xarray.reduce(x, (acc, v) => acc+v);
 // → 10
 
-array.reduce(x, (acc, v) => acc+v, 100);
+xarray.reduce(x, (acc, v) => acc+v, 100);
 // → 110
 ```
 

@@ -12,13 +12,13 @@ function unshift(x, ...vs)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [3, 4];
-array.unshift(x, 2);
+xarray.unshift(x, 2);
 // → [ 2, 3, 4 ]
 
-array.unshift(x, 1, 2);
+xarray.unshift(x, 1, 2);
 // → [ 1, 2, 3, 4 ]
 ```
 

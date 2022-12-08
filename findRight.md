@@ -12,13 +12,13 @@ function findRight(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.findRight(x, v => v % 2 == 0);
+xarray.findRight(x, v => v % 2 == 0);
 // → 4            ^
 
-array.findRight(x, v => v % 2 == 1);
+xarray.findRight(x, v => v % 2 == 1);
 // → 5               ^
 ```
 

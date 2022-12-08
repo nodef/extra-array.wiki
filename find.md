@@ -12,13 +12,13 @@ function find(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4, 5];
-array.find(x, v => v % 2 == 0);
+xarray.find(x, v => v % 2 == 0);
 // → 2      ^
 
-array.find(x, v => v % 2 == 1);
+xarray.find(x, v => v % 2 == 1);
 // → 1   ^
 ```
 

@@ -12,16 +12,16 @@ function rotate(x, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-array.rotate(x, 1);
+xarray.rotate(x, 1);
 // → [ 2, 3, 4, 1 ]
 
-array.rotate(x, 2);
+xarray.rotate(x, 2);
 // → [ 3, 4, 1, 2 ]
 
-array.rotate(x, -1);
+xarray.rotate(x, -1);
 // → [ 4, 1, 2, 3 ]
 ```
 

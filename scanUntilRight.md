@@ -12,16 +12,16 @@ function scanUntilRight(x, ft)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 1, 2, 2, 3, 3, 4, 4];
-array.scanUntilRight(x, v => v % 3 === 0);
+xarray.scanUntilRight(x, v => v % 3 === 0);
 // → 6                     ^
 
-array.scanUntilRight(x, v => v % 2 === 0);
+xarray.scanUntilRight(x, v => v % 2 === 0);
 // → 8                          ^
 
-array.scanUntilRight(x, v => v % 6 === 0);
+xarray.scanUntilRight(x, v => v % 6 === 0);
 // → 0  ^
 ```
 

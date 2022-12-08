@@ -13,12 +13,12 @@ function fromApplication(fm, v, n)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
-array.fromApplication(v => v+2, 2, 4);
+xarray.fromApplication(v => v+2, 2, 4);
 // → [ 2, 4, 6, 8 ]
 
-array.fromApplication(v => v*2, 2, 4);
+xarray.fromApplication(v => v*2, 2, 4);
 // → [ 2, 4, 8, 16 ]
 ```
 

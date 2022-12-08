@@ -14,18 +14,18 @@ function searchValue(x, v, fc, fm)
 ```
 
 ```javascript
-const array = require('extra-array');
+const xarray = require('extra-array');
 
 var x = [1, 2, 3, 2, 5];
-array.searchValue(x, 2);
+xarray.searchValue(x, 2);
 // → 1      ^
 
 var x = [1, -2, 3, 2, 5];
-array.searchValue(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
+xarray.searchValue(x, 2, (a, b) => Math.abs(a) - Math.abs(b));
 // → 1       ^
 
 var x = [1, -2, 3, 2, 5];
-array.searchValue(x, 2, null, v => Math.abs(v));
+xarray.searchValue(x, 2, null, v => Math.abs(v));
 // → 1       ^
 ```
 
