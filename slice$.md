@@ -1,4 +1,4 @@
-Get part of an array.
+Get part of an array!
 
 > Alternatives: [slice], [slice$].
 
@@ -7,7 +7,7 @@ Get part of an array.
 ```javascript
 function slice$(x, i, I)
 // x: an array (updated!)
-// i: start index [0]
+// i: begin index [0]
 // I: end index [|x|]
 ```
 
@@ -36,8 +36,8 @@ xarray.slice$(x, -3, -1);
 
 ## References
 
-- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
-- [_.slice: lodash](https://lodash.com/docs/4.17.15#slice)
+- [Array.slice() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [_.slice() : Lodash](https://lodash.com/docs/4.17.15#slice)
 
 
 [slice]: https://github.com/nodef/extra-array/wiki/slice

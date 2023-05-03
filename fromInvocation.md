@@ -25,7 +25,7 @@ xarray.fromInvocation(() => ++n, 4);
 
 ## References
 
-- [Data.List.iterate: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:iterate)
+- [Data.List.iterate() : Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:iterate)
 
 
 [from]: https://github.com/nodef/extra-array/wiki/from

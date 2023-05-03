@@ -1,4 +1,4 @@
-Remove last value.
+Remove last value!
 
 > Alternatives: [pop], [pop$].<br>
 > Similar: [push], [pop], [shift], [unshift].
@@ -31,7 +31,7 @@ xarray.pop$(x);
 
 ## References
 
-- [Array.prototype.pop() : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
+- [Array.prototype.pop() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop)
 - [std::list::pop_back() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/pop_back)
 
 

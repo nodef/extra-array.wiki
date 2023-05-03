@@ -1,7 +1,7 @@
 Count values which satisfy a test.
 
-> Alternatives: [count], [countAs].<br>
-> Similar: [count], [partition].
+> Alternatives: [count], [countEach].<br>
+> Similar: [count], [segregate].
 
 <br>
 
@@ -28,12 +28,12 @@ xarray.count(x, v => v % 2 === 0);
 
 ## References
 
-- [List-Extra.count: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
-- [_.countBy: lodash](https://lodash.com/docs/4.17.15#countBy)
-- [Array.count: sugarjs](https://sugarjs.com/docs/#/Array/count)
-- [count-iterable-values: @zeke](https://www.npmjs.com/package/count-iterable-values)
+- [List-Extra.count() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#count)
+- [_.countBy() : Lodash](https://lodash.com/docs/4.17.15#countBy)
+- [Array.count() : Sugar.js](https://sugarjs.com/docs/#/Array/count)
+- [count-iterable-values : @zeke](https://www.npmjs.com/package/count-iterable-values)
 
 
 [count]: https://github.com/nodef/extra-array/wiki/count
-[countAs]: https://github.com/nodef/extra-array/wiki/countAs
-[partition]: https://github.com/nodef/extra-array/wiki/partition
+[countEach]: https://github.com/nodef/extra-array/wiki/countEach
+[segregate]: https://github.com/nodef/extra-array/wiki/partition

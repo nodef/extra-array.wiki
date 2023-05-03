@@ -1,5 +1,6 @@
 Get all values.
 
+> Alternatives: [ivalues], [values], [values$].<br>
 > Similar: [randomValue], [values], [hasValue].<br>
 > Similar: [keys], [values], [entries].
 
@@ -14,7 +15,7 @@ function values(x)
 const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-[...xarray.values(x)];
+xarray.values(x);
 // → [ 1, 2, 3 ]
 ```
 
@@ -24,7 +25,7 @@ var x = [1, 2, 3];
 
 ## References
 
-- [Array.prototype.values: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
+- [Array.values() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/values)
 
 
 [keys]: https://github.com/nodef/extra-array/wiki/keys
@@ -32,3 +33,5 @@ var x = [1, 2, 3];
 [entries]: https://github.com/nodef/extra-array/wiki/entries
 [randomValue]: https://github.com/nodef/extra-array/wiki/randomValue
 [hasValue]: https://github.com/nodef/extra-array/wiki/hasValue
+[values$]: https://github.com/nodef/extra-array/wiki/values$
+[ivalues]: https://github.com/nodef/extra-array/wiki/ivalues

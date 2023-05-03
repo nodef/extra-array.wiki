@@ -28,10 +28,10 @@ xarray.take(x, 3);
 
 ## References
 
-- [Data.List.take: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:take)
-- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
-- [_.take: lodash](https://lodash.com/docs/4.17.15#take)
-- [Array.to: sugarjs](https://sugarjs.com/docs/#/Array/to)
+- [Data.List.take() : Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:take)
+- [Array.slice() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [_.take() : Lodash](https://lodash.com/docs/4.17.15#take)
+- [Array.to() : Sugar.js](https://sugarjs.com/docs/#/Array/to)
 
 
 [take]: https://github.com/nodef/extra-array/wiki/take

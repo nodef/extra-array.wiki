@@ -39,8 +39,8 @@ xarray.searchInfix(x, y, null, v => Math.abs(v));
 
 ## References
 
-- [Data.List.isInfixOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
-- [List-Extra.isInfixOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
+- [Data.List.isInfixOf() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isInfixOf)
+- [List-Extra.isInfixOf() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isInfixOf)
 
 
 [searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix

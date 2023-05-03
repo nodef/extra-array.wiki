@@ -1,5 +1,6 @@
 Obtain all possible subsequences.
 
+> Alternatives: [isubsequences], [subsequences].<br>
 > Similar: [randomSubsequence], [subsequences], [hasSubsequence], [searchSubsequence].
 
 <br>
@@ -13,10 +14,10 @@ function subsequences(x, n)
 ```javascript
 const xarray = require('extra-array');
 
-[...xarray.subsequences([1, 2])];
+xarray.subsequences([1, 2]);
 // → [ [], [ 1 ], [ 2 ], [ 1, 2 ] ]
 
-[...xarray.subsequences([1, 2, 3])];
+xarray.subsequences([1, 2, 3]);
 // → [
 //   [],       [ 1 ],
 //   [ 2 ],    [ 1, 2 ],
@@ -31,10 +32,11 @@ const xarray = require('extra-array');
 
 ## References
 
-- [Data.List.subsequences: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
+- [Data.List.subsequences() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:subsequences)
 
 
 [randomSubsequence]: https://github.com/nodef/extra-array/wiki/randomSubsequence
 [subsequences]: https://github.com/nodef/extra-array/wiki/subsequences
 [hasSubsequence]: https://github.com/nodef/extra-array/wiki/hasSubsequence
 [searchSubsequence]: https://github.com/nodef/extra-array/wiki/searchSubsequence
+[isubsequences]: https://github.com/nodef/extra-array/wiki/isubsequences

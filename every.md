@@ -27,10 +27,10 @@ xarray.every(x, v => v > -10);
 
 ## References
 
-- [Array.prototype.every: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
-- [all: Python](https://docs.python.org/3/library/functions.html#all)
-- [Array.every: sugarjs](https://sugarjs.com/docs/#/Array/every)
-- [Array.none: sugarjs](https://sugarjs.com/docs/#/Array/none)
+- [Array.every() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
+- [all() : Python](https://docs.python.org/3/library/functions.html#all)
+- [Array.every() : Sugar.js](https://sugarjs.com/docs/#/Array/every)
+- [Array.none() : Sugar.js](https://sugarjs.com/docs/#/Array/none)
 
 
 [some]: https://github.com/nodef/extra-array/wiki/some

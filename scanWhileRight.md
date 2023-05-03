@@ -31,9 +31,9 @@ xarray.scanWhileRight(x, v => v % 6 !== 0);
 
 ## References
 
-- [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
-- [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
-- [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+- [List-Extra.elemIndex() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
+- [iterable-binsearch : @krisselden](https://www.npmjs.com/package/iterable-binsearch)
+- [binarysearch : @soldair](https://www.npmjs.com/package/binarysearch)
 
 
 [scanWhile]: https://github.com/nodef/extra-array/wiki/scanWhile

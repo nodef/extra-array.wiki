@@ -33,8 +33,8 @@ xarray.hasValue(x, 3, null, v => Math.abs(v));
 
 ## References
 
-- [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
-- [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
+- [Array.includes() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
+- [array-tools.contains : @75lb](https://www.npmjs.com/package/array-tools)
 
 
 [randomValue]: https://github.com/nodef/extra-array/wiki/randomValue

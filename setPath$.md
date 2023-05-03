@@ -1,4 +1,4 @@
-Set value at path in a nested array.
+Set value at path in a nested array!
 
 > Alternatives: [set], [set$], [setPath$].<br>
 > Similar: [hasPath], [getPath], [setPath$], [removePath$].<br>
@@ -36,9 +36,9 @@ xarray.setPath$(x, [0, 1, 2], 100);
 
 ## References
 
-- [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
-- [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
-- [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
+- [ArrayList.get() : Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
+- [_.nth() : Lodash](https://lodash.com/docs/4.17.15#nth)
+- [Array.at() : Sugar.js](https://sugarjs.com/docs/#/Array/at)
 
 
 [set]: https://github.com/nodef/extra-array/wiki/set

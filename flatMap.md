@@ -31,8 +31,8 @@ xarray.flatMap(x, v => xarray.flat(v));
 
 ## References
 
-- [Array.prototype.flatMap: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap)
-- [_.flatten: lodash](https://lodash.com/docs/#flatten)
+- [Array.flatMap() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap)
+- [_.flatten() : Lodash](https://lodash.com/docs/#flatten)
 
 
 [flat]: https://github.com/nodef/extra-array/wiki/flat

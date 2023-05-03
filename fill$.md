@@ -1,4 +1,4 @@
-Fill with given value.
+Fill with given value!
 
 > Alternatives: [fill], [fill$].
 
@@ -8,7 +8,7 @@ Fill with given value.
 function fill$(x, v, i, I)
 // x: an array (updated!)
 // v: value
-// i: start index [0]
+// i: begin index [0]
 // I: end index [|x|]
 ```
 
@@ -37,9 +37,9 @@ xarray.fill$(x, 2, 1, 3);
 
 ## References
 
-- [Array.prototype.fill: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
-- [_.fill: lodash](https://lodash.com/docs/4.17.15#fill)
-- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+- [Array.fill() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
+- [_.fill() : Lodash](https://lodash.com/docs/4.17.15#fill)
+- [immutable-iterable-prototype : @azu](https://github.com/azu/immutable-iterable-prototype)
 
 
 [fill]: https://github.com/nodef/extra-array/wiki/fill

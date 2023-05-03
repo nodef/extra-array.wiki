@@ -28,9 +28,9 @@ xarray.find(x, v => v % 2 == 1);
 
 ## References
 
-- [Data.List.find: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
-- [List-Extra.find: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
-- [Array.find: sugarjs](https://sugarjs.com/docs/#/Array/find)
+- [Data.List.find() : Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:find)
+- [List-Extra.find() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#find)
+- [Array.find() : Sugar.js](https://sugarjs.com/docs/#/Array/find)
 
 
 [find]: https://github.com/nodef/extra-array/wiki/find

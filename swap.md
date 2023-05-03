@@ -28,9 +28,9 @@ xarray.swap(x, 0, 3);
 
 ## References
 
-- [List-Extra.swapAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#swapAt)
-- [Collections.swap: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
-- [pure-swap: @alferov](https://www.npmjs.com/package/pure-swap)
+- [List-Extra.swapAt() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#swapAt)
+- [Collections.swap() : Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#swap(java.util.List,%20int,%20int))
+- [pure-swap : @alferov](https://www.npmjs.com/package/pure-swap)
 - [std::swap(std::list) : cppreference.com](https://en.cppreference.com/w/cpp/container/list/swap2)
 
 

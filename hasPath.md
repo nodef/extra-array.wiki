@@ -31,9 +31,9 @@ xarray.hasPath(x, [0, 1, 2]);
 
 ## References
 
-- [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
-- [_.nth: lodash](https://lodash.com/docs/4.17.15#nth)
-- [Array.at: sugarjs](https://sugarjs.com/docs/#/Array/at)
+- [ArrayList.get() : Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
+- [_.nth() : Lodash](https://lodash.com/docs/4.17.15#nth)
+- [Array.at() : Sugar.js](https://sugarjs.com/docs/#/Array/at)
 
 
 [hasValue]: https://github.com/nodef/extra-array/wiki/hasValue

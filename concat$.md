@@ -1,4 +1,4 @@
-Append values from arrays.
+Append values from arrays!
 
 > Alternatives: [concat], [concat$].<br>
 > Similar: [concat], [join].
@@ -33,9 +33,9 @@ xarray.concat$(x, y, y);
 
 ## References
 
-- [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
-- [_.concat: lodash](https://lodash.com/docs/4.17.15#concat)
-- [Array.append: sugarjs](https://sugarjs.com/docs/#/Array/append)
+- [Array.concat() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
+- [_.concat() : Lodash](https://lodash.com/docs/4.17.15#concat)
+- [Array.append() : Sugar.js](https://sugarjs.com/docs/#/Array/append)
 
 
 [concat]: https://github.com/nodef/extra-array/wiki/concat

@@ -28,8 +28,8 @@ xarray.concat(x, y, y);
 
 ## References
 
-- [Array.prototype.concat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
-- [Array.add: sugarjs](https://sugarjs.com/docs/#/Array/add)
+- [Array.concat() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)
+- [Array.add() : Sugar.js](https://sugarjs.com/docs/#/Array/add)
 
 
 [concat]: https://github.com/nodef/extra-array/wiki/concat

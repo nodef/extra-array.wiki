@@ -28,8 +28,8 @@ xarray.intersperse(x, 10);
 
 ## References
 
-- [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
-- [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
+- [Data.List.intersperse() : Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
+- [Data.List.intercalate() : Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
 
 
 [interleave]: https://github.com/nodef/extra-array/wiki/interleave

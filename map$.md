@@ -1,7 +1,7 @@
-Transform values of an array.
+Transform values of an array!
 
 > Alternatives: [map], [map$].<br>
-> Similar: [map], [filter], [reject], [reduce], [accumulate].
+> Similar: [map], [filter], [reject], [reduce].
 
 <br>
 
@@ -28,14 +28,13 @@ x;
 
 ## References
 
-- [Data.List.map: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
-- [Array.prototype.map: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
-- [array_map: PHP](https://www.php.net/manual/en/function.array-map.php)
+- [Data.List.map() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:map)
+- [Array.map() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+- [array_map() : PHP](https://www.php.net/manual/en/function.array-map.php)
 
 
 [map]: https://github.com/nodef/extra-array/wiki/map
 [map$]: https://github.com/nodef/extra-array/wiki/map$
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
-[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
 [reject]: https://github.com/nodef/extra-array/wiki/reject

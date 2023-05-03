@@ -28,8 +28,8 @@ xarray.shift(x);
 
 ## References
 
-- [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
-- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+- [Array.shift() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
+- [immutable-iterable-prototype : @azu](https://github.com/azu/immutable-iterable-prototype)
 
 
 [shift]: https://github.com/nodef/extra-array/wiki/shift

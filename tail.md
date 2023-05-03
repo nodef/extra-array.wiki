@@ -25,8 +25,8 @@ xarray.tail([1]);
 
 ## References
 
-- [Data.List.tail: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
-- [_.tail: lodash](https://lodash.com/docs/4.17.15#tail)
+- [Data.List.tail() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:tail)
+- [_.tail() : Lodash](https://lodash.com/docs/4.17.15#tail)
 
 
 [head]: https://github.com/nodef/extra-array/wiki/head

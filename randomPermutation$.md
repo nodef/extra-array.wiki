@@ -1,4 +1,4 @@
-Pick an arbitrary permutation.
+Pick an arbitrary permutation!
 
 > Alternatives: [randomPermutation], [randomPermutation$].<br>
 > Similar: [randomPermutation], [permutations], [hasPermutation].
@@ -37,10 +37,10 @@ xarray.randomPermutation$(x, 3);
 
 ## References
 
-- [shuffle: PHP](https://www.php.net/manual/en/function.shuffle.php)
-- [Array.shuffle: sugarjs](https://sugarjs.com/docs/#/Array/shuffle)
-- [shuffle-seed: @webcaetano](https://www.npmjs.com/package/shuffle-seed)
-- [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
+- [shuffle() : PHP](https://www.php.net/manual/en/function.shuffle.php)
+- [Array.shuffle() : Sugar.js](https://sugarjs.com/docs/#/Array/shuffle)
+- [shuffle-seed : @webcaetano](https://www.npmjs.com/package/shuffle-seed)
+- [shuffle-array : @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
 

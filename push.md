@@ -28,7 +28,7 @@ xarray.push(x, 3, 4);
 
 ## References
 
-- [Array.prototype.push() : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+- [Array.prototype.push() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 - [std::list::push_back() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/push_back)
 - [immutable-iterable-prototype : @azu](https://github.com/azu/immutable-iterable-prototype)
 

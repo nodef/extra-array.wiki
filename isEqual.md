@@ -35,9 +35,9 @@ xarray.isEqual(x, [11, 12], null, v => v % 10);
 
 ## References
 
-- [Array.isEqual: sugarjs](https://sugarjs.com/docs/#/Array/isEqual)
-- [is-arrays-equal: @teaegg](https://www.npmjs.com/package/is-arrays-equal)
-- [shallow-equal: @moroshko](https://www.npmjs.com/package/shallow-equal)
+- [Array.isEqual() : Sugar.js](https://sugarjs.com/docs/#/Array/isEqual)
+- [is-arrays-equal : @teaegg](https://www.npmjs.com/package/is-arrays-equal)
+- [shallow-equal : @moroshko](https://www.npmjs.com/package/shallow-equal)
 
 
 [compare]: https://github.com/nodef/extra-array/wiki/compare

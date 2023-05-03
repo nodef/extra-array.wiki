@@ -25,8 +25,8 @@ xarray.remove(x, 2);
 
 ## References
 
-- [Array.prototype.splice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
-- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+- [Array.splice() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+- [immutable-iterable-prototype : @azu](https://github.com/azu/immutable-iterable-prototype)
 
 
 [remove]: https://github.com/nodef/extra-array/wiki/remove

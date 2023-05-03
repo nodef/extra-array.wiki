@@ -37,13 +37,13 @@ xarray.cartesianProduct([x, y], ([a, b]) => a + b);
 
 ## References
 
-- [Data.Set.cartesianProduct: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:cartesianProduct)
-- [List-Extra.cartesianProduct: elm](https://package.elm-lang.org/packages/elm-community/list-extra/latest/List-Extra#cartesianProduct)
-- [itertools.product: Python](https://docs.python.org/3/library/itertools.html#itertools.product)
+- [Data.Set.cartesianProduct() : Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:cartesianProduct)
+- [List-Extra.cartesianProduct() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/latest/List-Extra#cartesianProduct)
+- [itertools.product() : Python](https://docs.python.org/3/library/itertools.html#itertools.product)
 - [Guava.Lists: Java](https://guava.dev/releases/23.5-jre/api/docs/com/google/common/collect/Lists.html#cartesianProduct-java.util.List-)
-- [fast-cartesian-product: @fisker](https://www.npmjs.com/package/fast-cartesian-product)
-- [cartesian-product: @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
-- [cartesian: @alexindigo](https://www.npmjs.com/package/cartesian)
+- [fast-cartesian-product : @fisker](https://www.npmjs.com/package/fast-cartesian-product)
+- [cartesian-product : @izaakschroeder](https://www.npmjs.com/package/cartesian-product)
+- [cartesian : @alexindigo](https://www.npmjs.com/package/cartesian)
 
 
 [cartesianProduct]: https://github.com/nodef/extra-array/wiki/cartesianProduct

@@ -27,10 +27,10 @@ xarray.isEmpty(x);
 
 ## References
 
-- [Data.List.null(): Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:null)
-- [List.isEmpty(): elm](https://package.elm-lang.org/packages/elm/core/latest/List#isEmpty)
-- [Array.length: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
-- [Array.isEmpty(): sugarjs](https://sugarjs.com/docs/#/Array/isEmpty)
+- [Data.List.null() : Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:null)
+- [List.isEmpty() : Elm](https://package.elm-lang.org/packages/elm/core/latest/List#isEmpty)
+- [Array.length : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+- [Array.isEmpty() : Sugar.js](https://sugarjs.com/docs/#/Array/isEmpty)
 - [std::list::empty() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/empty)
 
 

@@ -1,6 +1,6 @@
 Segregate values by test result.
 
-> Alternatives: [partition], [partitionAs].<br>
+> Alternatives: [partition], [partitionEach].<br>
 > Similar: [count], [partition].
 
 <br>
@@ -29,9 +29,9 @@ xarray.partition(x, v => v % 2 == 1);
 
 ## References
 
-- [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
+- [Data.List.partition() : Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
 
 
 [partition]: https://github.com/nodef/extra-array/wiki/partition
-[partitionAs]: https://github.com/nodef/extra-array/wiki/partitionAs
+[partitionEach]: https://github.com/nodef/extra-array/wiki/partitionEach
 [count]: https://github.com/nodef/extra-array/wiki/count

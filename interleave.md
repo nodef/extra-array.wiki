@@ -28,9 +28,9 @@ xarray.interleave([x, y]);
 
 ## References
 
-- [Data.List.intersperse: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
-- [Data.List.intercalate: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
-- [itertools.interleave: Rust](https://docs.rs/itertools/0.6.0/itertools/structs/struct.Interleave.html)
+- [Data.List.intersperse() : Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intersperse)
+- [Data.List.intercalate() : Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:intercalate)
+- [itertools.interleave() : Rust](https://docs.rs/itertools/0.6.0/itertools/structs/struct.Interleave.html)
 
 
 [interleave]: https://github.com/nodef/extra-array/wiki/interleave

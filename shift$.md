@@ -1,4 +1,4 @@
-Remove first value.
+Remove first value!
 
 > Alternatives: [shift], [shift$].<br>
 > Similar: [push], [pop], [shift], [unshift].
@@ -31,7 +31,7 @@ xarray.shift$(x);
 
 ## References
 
-- [Array.prototype.shift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
+- [Array.shift() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
 
 
 [shift]: https://github.com/nodef/extra-array/wiki/shift

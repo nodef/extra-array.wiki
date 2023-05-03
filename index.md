@@ -30,7 +30,7 @@ xarray.index(x, -10);
 
 ## References
 
-- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Array.slice() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
 
 [index]: https://github.com/nodef/extra-array/wiki/index

@@ -8,7 +8,7 @@ Check if array has a value.
 function includes(x, v, i)
 // x: an array
 // v: search value
-// i: start index [0]
+// i: begin index [0]
 ```
 
 ```javascript
@@ -28,9 +28,9 @@ xarray.includes(x, -3);
 
 ## References
 
-- [Array.prototype.includes: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
-- [Array.includes: sugarjs](https://sugarjs.com/docs/#/ES7/Array/includes)
-- [array-tools.contains: @75lb](https://www.npmjs.com/package/array-tools)
+- [Array.includes() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
+- [Array.includes() : Sugar.js](https://sugarjs.com/docs/#/ES7/Array/includes)
+- [array-tools.contains : @75lb](https://www.npmjs.com/package/array-tools)
 
 
 [search]: https://github.com/nodef/extra-array/wiki/search

@@ -1,5 +1,6 @@
 Obtain all possible prefixes.
 
+> Alternatives: [iprefixes], [prefixes].<br>
 > Similar: [randomPrefix], [prefixes], [hasPrefix].
 
 <br>
@@ -13,10 +14,10 @@ function prefixes(x, n)
 ```javascript
 const xarray = require('extra-array');
 
-[...xarray.prefixes([1, 2])];
+xarray.prefixes([1, 2]);
 // → [ [], [ 1 ], [ 1, 2 ] ]
 
-[...xarray.prefixes([1, 2, 3])];
+xarray.prefixes([1, 2, 3]);
 // → [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ] ]
 ```
 
@@ -26,9 +27,10 @@ const xarray = require('extra-array');
 
 ## References
 
-- [Data.List.inits: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:inits)
+- [Data.List.inits() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:inits)
 
 
 [randomPrefix]: https://github.com/nodef/extra-array/wiki/randomPrefix
 [prefixes]: https://github.com/nodef/extra-array/wiki/prefixes
 [hasPrefix]: https://github.com/nodef/extra-array/wiki/hasPrefix
+[iprefixes]: https://github.com/nodef/extra-array/wiki/iprefixes

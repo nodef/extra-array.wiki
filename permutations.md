@@ -1,5 +1,6 @@
 Obtain all possible permutations.
 
+> Alternatives: [ipermutations], [permutations].<br>
 > Similar: [randomPermutation], [permutations], [hasPermutation].
 
 <br>
@@ -13,10 +14,10 @@ function permutations(x, n)
 ```javascript
 const xarray = require('extra-array');
 
-[...xarray.permutations([1, 2])];
+xarray.permutations([1, 2]);
 // → [ [], [ 1 ], [ 2 ], [ 1, 2 ], [ 2, 1 ] ]
 
-[...xarray.permutations([1, 2, 3])];
+xarray.permutations([1, 2, 3]);
 // → [
 //   [],          [ 1 ],
 //   [ 2 ],       [ 3 ],
@@ -28,7 +29,7 @@ const xarray = require('extra-array');
 //   [ 3, 1, 2 ], [ 3, 2, 1 ]
 // ]
 
-[...xarray.permutations([1, 2, 3], 2)];
+xarray.permutations([1, 2, 3], 2);
 // → [ [ 1, 2 ], [ 1, 3 ], [ 2, 1 ], [ 2, 3 ], [ 3, 1 ], [ 3, 2 ] ]
 ```
 
@@ -38,9 +39,10 @@ const xarray = require('extra-array');
 
 ## References
 
-- [Data.List.permutations: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:permutations)
+- [Data.List.permutations() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:permutations)
 
 
 [randomPermutation]: https://github.com/nodef/extra-array/wiki/randomPermutation
 [permutations]: https://github.com/nodef/extra-array/wiki/permutations
 [hasPermutation]: https://github.com/nodef/extra-array/wiki/hasPermutation
+[ipermutations]: https://github.com/nodef/extra-array/wiki/ipermutations

@@ -31,9 +31,9 @@ xarray.randomSubsequence(x, 2);
 
 ## References
 
-- [shuffle: PHP](https://www.php.net/manual/en/function.shuffle.php)
-- [shuffle-seed: @webcaetano](https://www.npmjs.com/package/shuffle-seed)
-- [shuffle-array: @pazguille](https://www.npmjs.com/package/shuffle-array)
+- [shuffle() : PHP](https://www.php.net/manual/en/function.shuffle.php)
+- [shuffle-seed : @webcaetano](https://www.npmjs.com/package/shuffle-seed)
+- [shuffle-array : @pazguille](https://www.npmjs.com/package/shuffle-array)
 - [Seeding the random number generator in Javascript](https://stackoverflow.com/a/47593316/1413259)
 
 

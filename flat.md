@@ -32,11 +32,11 @@ xarray.flat(x, 2);
 
 ## References
 
-- [Array.prototype.flat: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
-- [_.flatten: lodash](https://lodash.com/docs/#flatten)
-- [_.flattenDeep: lodash](https://lodash.com/docs/4.17.15#flattenDeep)
-- [_.flattenDepth: lodash](https://lodash.com/docs/4.17.15#flattenDepth)
-- [Array.flatten: sugarjs](https://sugarjs.com/docs/#/Array/flatten)
+- [Array.flat() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
+- [_.flatten() : Lodash](https://lodash.com/docs/#flatten)
+- [_.flattenDeep() : Lodash](https://lodash.com/docs/4.17.15#flattenDeep)
+- [_.flattenDepth() : Lodash](https://lodash.com/docs/4.17.15#flattenDepth)
+- [Array.flatten() : Sugar.js](https://sugarjs.com/docs/#/Array/flatten)
 
 
 [flat]: https://github.com/nodef/extra-array/wiki/flat

@@ -1,7 +1,7 @@
 Reduce values from right, to a single value.
 
 > Alternatives: [reduce], [reduceRight].<br>
-> Similar: [map], [filter], [reject], [reduce], [accumulate].
+> Similar: [map], [filter], [reject], [reduce].
 
 <br>
 
@@ -29,15 +29,14 @@ xarray.reduceRight(x, (acc, v) => acc+v, 100);
 
 ## References
 
-- [Data.List.reduce: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:reduce)
-- [Array.prototype.reduce: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
-- [iterable_reduce: PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
-- [Array.reduceRight: sugarjs](https://sugarjs.com/docs/#/ES5/Array/reduceRight)
+- [Data.List.reduce() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:reduce)
+- [Array.reduce() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)
+- [iterable_reduce() : PHP](https://www.php.net/manual/en/function.iterable-reduce.php)
+- [Array.reduceRight() : Sugar.js](https://sugarjs.com/docs/#/ES5/Array/reduceRight)
 
 
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
 [reduceRight]: https://github.com/nodef/extra-array/wiki/reduceRight
 [map]: https://github.com/nodef/extra-array/wiki/map
 [filter]: https://github.com/nodef/extra-array/wiki/filter
-[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate
 [reject]: https://github.com/nodef/extra-array/wiki/reject

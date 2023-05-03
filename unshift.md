@@ -28,10 +28,10 @@ xarray.unshift(x, 1, 2);
 
 ## References
 
-- [Array.prototype.unshift: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
-- [array_unshift: PHP](https://www.php.net/manual/en/function.array-unshift.php)
-- [Array.unshift: Ruby](https://ruby-doc.org/core-2.5.0/Array.html#method-i-unshift)
-- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+- [Array.unshift() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift)
+- [array_unshift() : PHP](https://www.php.net/manual/en/function.array-unshift.php)
+- [Array.unshift() : Ruby](https://ruby-doc.org/core-2.5.0/Array.html#method-i-unshift)
+- [immutable-iterable-prototype : @azu](https://github.com/azu/immutable-iterable-prototype)
 
 
 [unshift]: https://github.com/nodef/extra-array/wiki/unshift

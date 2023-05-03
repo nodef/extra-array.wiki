@@ -1,12 +1,12 @@
-Segregate values by similarity.
+Segregate each distinct value.
 
-> Alternatives: [partition], [partitionAs].<br>
+> Alternatives: [partition], [partitionEach].<br>
 > Similar: [count], [partition].
 
 <br>
 
 ```javascript
-function partitionAs(x, fm)
+function partitionEach(x, fm)
 // x:  an array
 // fm: map function (v, i, x)
 ```
@@ -15,11 +15,11 @@ function partitionAs(x, fm)
 const xarray = require('extra-array');
 
 var x = [1, 2, 3, 4];
-xarray.partitionAs(x, v => v % 2 == 0);
+xarray.partitionEach(x, v => v % 2 == 0);
 // → Map(2) { false => [ 1, 3 ], true => [ 2, 4 ] }
 
 var x = [1, 2, 3, 4, 5];
-xarray.partitionAs(x, v => v % 3);
+xarray.partitionEach(x, v => v % 3);
 // → Map(3) { 1 => [ 1, 4 ], 2 => [ 2, 5 ], 0 => [ 3 ] }
 ```
 
@@ -29,10 +29,10 @@ xarray.partitionAs(x, v => v % 3);
 
 ## References
 
-- [Data.List.partition: Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
-- [Array.groupBy: sugarjs](https://sugarjs.com/docs/#/Array/groupBy)
+- [Data.List.partition() : Haskell](http://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:partition)
+- [Array.groupBy() : Sugar.js](https://sugarjs.com/docs/#/Array/groupBy)
 
 
 [partition]: https://github.com/nodef/extra-array/wiki/partition
-[partitionAs]: https://github.com/nodef/extra-array/wiki/partitionAs
+[partitionEach]: https://github.com/nodef/extra-array/wiki/partitionEach
 [count]: https://github.com/nodef/extra-array/wiki/count

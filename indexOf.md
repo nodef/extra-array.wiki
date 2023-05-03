@@ -9,7 +9,7 @@ Find first index of a value.
 function indexOf(x, v, i)
 // x: an array
 // v: search value
-// i: start index [0]
+// i: begin index [0]
 ```
 
 ```javascript
@@ -30,10 +30,10 @@ xarray.indexOf(x, 2, 2);
 
 ## References
 
-- [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
-- [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
-- [_.indexOf: lodash](https://lodash.com/docs/4.17.15#indexOf)
-- [Array.indexOf: sugarjs](https://sugarjs.com/docs/#/ES5/Array/indexOf)
+- [List-Extra.elemIndex() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
+- [Array.indexOf() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
+- [_.indexOf() : Lodash](https://lodash.com/docs/4.17.15#indexOf)
+- [Array.indexOf() : Sugar.js](https://sugarjs.com/docs/#/ES5/Array/indexOf)
 
 
 [indexOf]: https://github.com/nodef/extra-array/wiki/indexOf

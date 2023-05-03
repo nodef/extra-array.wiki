@@ -1,7 +1,7 @@
 Find smallest and largest entries.
 
 > Alternatives: [range], [rangeEntries].<br>
-> Similar: [min], [max], [range].
+> Similar: [minimum], [maximum], [range].
 
 <br>
 
@@ -32,10 +32,10 @@ xarray.rangeEntries(x, null, v => Math.abs(v));
 
 ## References
 
-- [range: MATLAB](https://www.mathworks.com/help/stats/range.html)
+- [range() : MATLAB](https://www.mathworks.com/help/stats/range.html)
 
 
-[min]: https://github.com/nodef/extra-array/wiki/min
-[max]: https://github.com/nodef/extra-array/wiki/max
+[minimum]: https://github.com/nodef/extra-array/wiki/minimum
+[maximum]: https://github.com/nodef/extra-array/wiki/maximum
 [range]: https://github.com/nodef/extra-array/wiki/range
 [rangeEntries]: https://github.com/nodef/extra-array/wiki/rangeEntries

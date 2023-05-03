@@ -39,13 +39,13 @@ xarray.difference(x, y, null, v => Math.abs(v));
 
 ## References
 
-- [Data.List.\\: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
-- [Data.Set.difference: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
-- [Set.difference: Python](https://www.programiz.com/python-programming/methods/set/difference)
-- [_.difference: lodash](https://lodash.com/docs/4.17.15#difference)
-- [_.differenceBy: lodash](https://lodash.com/docs/4.17.15#differenceBy)
-- [_.differenceWith: lodash](https://lodash.com/docs/4.17.15#differenceWith)
-- [Array.remove: sugarjs](https://sugarjs.com/docs/#/Array/remove)
+- [Data.List.\\ : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:-92--92-)
+- [Data.Set.difference() : Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:difference)
+- [Set.difference() : Python](https://www.programiz.com/python-programming/methods/set/difference)
+- [_.difference() : Lodash](https://lodash.com/docs/4.17.15#difference)
+- [_.differenceBy() : Lodash](https://lodash.com/docs/4.17.15#differenceBy)
+- [_.differenceWith() : Lodash](https://lodash.com/docs/4.17.15#differenceWith)
+- [Array.remove() : Sugar.js](https://sugarjs.com/docs/#/Array/remove)
 
 
 [union]: https://github.com/nodef/extra-array/wiki/union

@@ -33,10 +33,10 @@ xarray.isUnique(x, null, v => Math.abs(v));
 
 ## References
 
-- [Data.List.Unique.isUnique: Haskell](https://hackage.haskell.org/package/Unique-0.4.7.7/docs/Data-List-Unique.html#v:isUnique)
-- [List-Extra.allDifferent: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#allDifferent)
-- [List-Extra.allDifferentBy: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#allDifferentBy)
-- [is-iterable-uniq: @Richienb](https://www.npmjs.com/package/is-iterable-uniq)
+- [Data.List.Unique.isUnique() : Haskell](https://hackage.haskell.org/package/Unique-0.4.7.7/docs/Data-List-Unique.html#v:isUnique)
+- [List-Extra.allDifferent() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#allDifferent)
+- [List-Extra.allDifferentBy() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#allDifferentBy)
+- [is-iterable-uniq : @Richienb](https://www.npmjs.com/package/is-iterable-uniq)
 
 
 [isUnique]: https://github.com/nodef/extra-array/wiki/isUnique

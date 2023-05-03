@@ -34,9 +34,9 @@ xarray.searchValueRight(x, 2, null, v => Math.abs(v));
 
 ## References
 
-- [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
-- [iterable-binsearch: @krisselden](https://www.npmjs.com/package/iterable-binsearch)
-- [binarysearch: @soldair](https://www.npmjs.com/package/binarysearch)
+- [List-Extra.elemIndex() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
+- [iterable-binsearch : @krisselden](https://www.npmjs.com/package/iterable-binsearch)
+- [binarysearch : @soldair](https://www.npmjs.com/package/binarysearch)
 
 
 [searchValue]: https://github.com/nodef/extra-array/wiki/searchValue

@@ -1,4 +1,4 @@
-Remove or replace existing values.
+Remove or replace existing values!
 
 > Alternatives: [splice], [splice$].
 
@@ -37,10 +37,10 @@ xarray.splice$(x, 2, 2, 30, 40);
 
 ## References
 
-- [Array.prototype.splice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
-- [Array.removeAt: sugarjs](https://sugarjs.com/docs/#/Array/removeAt)
-- [Array.insert: sugarjs](https://sugarjs.com/docs/#/Array/insert)
-- [immutable-iterable-prototype: @azu](https://github.com/azu/immutable-iterable-prototype)
+- [Array.splice() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+- [Array.removeAt() : Sugar.js](https://sugarjs.com/docs/#/Array/removeAt)
+- [Array.insert() : Sugar.js](https://sugarjs.com/docs/#/Array/insert)
+- [immutable-iterable-prototype : @azu](https://github.com/azu/immutable-iterable-prototype)
 
 
 [splice]: https://github.com/nodef/extra-array/wiki/splice

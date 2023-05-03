@@ -36,8 +36,8 @@ xarray.searchSubsequence(x, [-2, -4], null, v => Math.abs(v));
 
 ## References
 
-- [Data.List.isSubsequenceOf: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
-- [List-Extra.isSubsequenceOf: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
+- [Data.List.isSubsequenceOf() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:isSubsequenceOf)
+- [List-Extra.isSubsequenceOf() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#isSubsequenceOf)
 
 
 [randomSubsequence]: https://github.com/nodef/extra-array/wiki/randomSubsequence

@@ -1,5 +1,6 @@
 Obtain all indices.
 
+> Alternatives: [ikeys], [keys].<br>
 > Similar: [keys], [values], [entries].
 
 <br>
@@ -13,7 +14,7 @@ function keys(x)
 const xarray = require('extra-array');
 
 var x = [1, 2, 3];
-[...xarray.keys(x)];
+xarray.keys(x);
 // → [ 0, 1, 2 ]
 ```
 
@@ -23,9 +24,10 @@ var x = [1, 2, 3];
 
 ## References
 
-- [Array.prototype.keys: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/keys)
+- [Array.keys() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/keys)
 
 
 [keys]: https://github.com/nodef/extra-array/wiki/keys
 [values]: https://github.com/nodef/extra-array/wiki/values
 [entries]: https://github.com/nodef/extra-array/wiki/entries
+[ikeys]: https://github.com/nodef/extra-array/wiki/ikeys

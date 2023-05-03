@@ -28,8 +28,8 @@ xarray.cutRight(x, [0, 4]);
 
 ## References
 
-- [Data.List.splitAt: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
-- [numpy.split: Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
+- [Data.List.splitAt() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:splitAt)
+- [numpy.split() : Python](https://docs.scipy.org/doc/numpy/reference/generated/numpy.split.html)
 
 
 [cut]: https://github.com/nodef/extra-array/wiki/cut

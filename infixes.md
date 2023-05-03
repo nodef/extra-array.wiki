@@ -1,5 +1,6 @@
 Obtain all possible infixes.
 
+> Alternatives: [iinfixes], [infixes].<br>
 > Similar: [randomInfix], [infixes], [hasInfix], [searchInfix].
 
 <br>
@@ -13,10 +14,10 @@ function infixes(x, n)
 ```javascript
 const xarray = require('extra-array');
 
-[...xarray.infixes([1, 2])];
+xarray.infixes([1, 2]);
 // → [ [], [ 1 ], [ 1, 2 ], [ 2 ] ]
 
-[...xarray.infixes([1, 2, 3])];
+xarray.infixes([1, 2, 3]);
 // → [ [], [ 1 ], [ 1, 2 ], [ 1, 2, 3 ], [ 2 ], [ 2, 3 ], [ 3 ] ]
 ```
 
@@ -26,10 +27,11 @@ const xarray = require('extra-array');
 
 ## References
 
-- [Data.List.infixes: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:infixes)
+- [Data.List.infixes() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:infixes)
 
 
 [randomInfix]: https://github.com/nodef/extra-array/wiki/randomInfix
 [infixes]: https://github.com/nodef/extra-array/wiki/infixes
 [hasInfix]: https://github.com/nodef/extra-array/wiki/hasInfix
 [searchInfix]: https://github.com/nodef/extra-array/wiki/searchInfix
+[iinfixes]: https://github.com/nodef/extra-array/wiki/iinfixes

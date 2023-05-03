@@ -7,7 +7,7 @@ Obtain values that cycle through array.
 ```javascript
 function cycle(x, i, n)
 // x: an array
-// i: start index [0]
+// i: begin index [0]
 // n: number of values [|x|]
 ```
 
@@ -31,8 +31,8 @@ xarray.cycle(x, 1, 6);
 
 ## References
 
-- [List-Extra.cycle: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#cycle)
-- [Data.List.cycle: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:cycle)
+- [List-Extra.cycle() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#cycle)
+- [Data.List.cycle() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:cycle)
 
 
 [repeat]: https://github.com/nodef/extra-array/wiki/repeat

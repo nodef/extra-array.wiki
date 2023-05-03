@@ -25,7 +25,7 @@ xarray.forEach(x, v => console.log(v));
 
 ## References
 
-- [Array.prototype.forEach: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
-- [array_walk: PHP](https://www.php.net/manual/en/function.array-walk.php)
-- [Array.forEach: sugarjs](https://sugarjs.com/docs/#/ES5/Array/forEach)
-- [foreach: @manuelstofer](https://www.npmjs.com/package/foreach)
+- [Array.forEach() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+- [array_walk() : PHP](https://www.php.net/manual/en/function.array-walk.php)
+- [Array.forEach() : Sugar.js](https://sugarjs.com/docs/#/ES5/Array/forEach)
+- [foreach : @manuelstofer](https://www.npmjs.com/package/foreach)

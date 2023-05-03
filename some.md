@@ -27,9 +27,9 @@ xarray.some(x, v => v < 0);
 
 ## References
 
-- [Array.prototype.some: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
-- [any: Python](https://docs.python.org/3/library/functions.html#any)
-- [Array.some: sugarjs](https://sugarjs.com/docs/#/Array/some)
+- [Array.some() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
+- [any() : Python](https://docs.python.org/3/library/functions.html#any)
+- [Array.some() : Sugar.js](https://sugarjs.com/docs/#/Array/some)
 
 
 [some]: https://github.com/nodef/extra-array/wiki/some

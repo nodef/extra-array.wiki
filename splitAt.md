@@ -29,10 +29,10 @@ xarray.splitAt(x, [0, 1, 3, 4]);
 
 ## References
 
-- [String.prototype.split: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
-- [String.split: Java](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html#split(java.lang.String))
-- [String.Split: C#](https://docs.microsoft.com/en-us/dotnet/api/system.string.split?view=netcore-3.1)
-- [explode: PHP](https://www.php.net/manual/en/function.explode.php)
+- [String.split() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)
+- [String.split() : Java](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html#split(java.lang.String))
+- [String.Split() : C#](https://docs.microsoft.com/en-us/dotnet/api/system.string.split?view=netcore-3.1)
+- [explode() : PHP](https://www.php.net/manual/en/function.explode.php)
 
 
 [split]: https://github.com/nodef/extra-array/wiki/split

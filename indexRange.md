@@ -7,7 +7,7 @@ Get zero-based index range for part of array.
 ```javascript
 function indexRange(x, i, I)
 // x: an array
-// i: start ±index [0]
+// i: begin ±index [0]
 // I: end ±index (exclusive) [|x|]
 ```
 
@@ -31,7 +31,7 @@ xarray.indexRange(x, 1, -10);
 
 ## References
 
-- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Array.slice() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
 
 [index]: https://github.com/nodef/extra-array/wiki/index

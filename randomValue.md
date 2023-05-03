@@ -27,7 +27,7 @@ xarray.randomValue(x);
 
 ## References
 
-- [Array.sample: sugarjs](https://sugarjs.com/docs/#/Array/sample)
+- [Array.sample() : Sugar.js](https://sugarjs.com/docs/#/Array/sample)
 
 
 [randomValue]: https://github.com/nodef/extra-array/wiki/randomValue

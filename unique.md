@@ -34,13 +34,13 @@ xarray.unique(x, null, v => Math.abs(v));
 
 ## References
 
-- [Data.List.nub: Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:nub)
-- [List-Extra.unique: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#unique)
-- [List-Extra.uniqueBy: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#uniqueBy)
-- [_.uniq: lodash](https://lodash.com/docs/4.17.15#uniq)
-- [_.uniqBy: lodash](https://lodash.com/docs/4.17.15#uniqBy)
-- [_.uniqWith: lodash](https://lodash.com/docs/4.17.15#uniqWith)
-- [Array.unique: sugarjs](https://sugarjs.com/docs/#/Array/unique)
+- [Data.List.nub() : Haskell](https://hackage.haskell.org/package/base-4.12.0.0/docs/Data-List.html#v:nub)
+- [List-Extra.unique() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#unique)
+- [List-Extra.uniqueBy() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#uniqueBy)
+- [_.uniq() : Lodash](https://lodash.com/docs/4.17.15#uniq)
+- [_.uniqBy() : Lodash](https://lodash.com/docs/4.17.15#uniqBy)
+- [_.uniqWith() : Lodash](https://lodash.com/docs/4.17.15#uniqWith)
+- [Array.unique() : Sugar.js](https://sugarjs.com/docs/#/Array/unique)
 
 
 [unique]: https://github.com/nodef/extra-array/wiki/unique

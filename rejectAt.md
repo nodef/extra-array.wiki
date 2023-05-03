@@ -1,7 +1,7 @@
 Discard values at given indices.
 
 > Alternatives: [reject], [reject$], [rejectAt].<br>
-> Similar: [map], [filter], [reject], [reduce], [accumulate].
+> Similar: [map], [filter], [reject], [reduce].
 
 <br>
 
@@ -22,14 +22,6 @@ xarray.rejectAt(x, [1, 3]);
 // → [ 2, 6 ]
 ```
 
-<br>
-<br>
-
-
-## References
-
-- [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
-
 
 [reject]: https://github.com/nodef/extra-array/wiki/reject
 [reject$]: https://github.com/nodef/extra-array/wiki/reject$
@@ -37,4 +29,3 @@ xarray.rejectAt(x, [1, 3]);
 [map]: https://github.com/nodef/extra-array/wiki/map
 [filter]: https://github.com/nodef/extra-array/wiki/filter
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
-[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate

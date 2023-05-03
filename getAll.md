@@ -28,7 +28,7 @@ xarray.getAll(x, [1, 3]);
 
 ## References
 
-- [ArrayList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
+- [ArrayList.get() : Java](https://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html#get(int))
 
 
 [get]: https://github.com/nodef/extra-array/wiki/get

@@ -27,8 +27,8 @@ xarray.join(x, " : ");
 
 ## References
 
-- [Array.prototype.join: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
-- [_.join: lodash](https://lodash.com/docs/4.17.15#join)
+- [Array.join() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
+- [_.join() : Lodash](https://lodash.com/docs/4.17.15#join)
 
 
 [concat]: https://github.com/nodef/extra-array/wiki/concat

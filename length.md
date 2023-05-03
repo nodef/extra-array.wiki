@@ -7,7 +7,7 @@ Find the length of an array.
 ```javascript
 function length(x, i, I)
 // x: an array
-// i: start ±index [0]
+// i: begin ±index [0]
 // I: end ±index (exclusive) [X]
 ```
 
@@ -31,8 +31,8 @@ xarray.length(x, 1, 3);
 
 ## References
 
-- [Array.slice() : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
-- [Array.length : MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
+- [Array.slice() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [Array.length : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length)
 - [std::list::size() : cppreference.com](https://en.cppreference.com/w/cpp/container/list/size)
 
 

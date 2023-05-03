@@ -9,7 +9,7 @@ Find last index of a value.
 function lastIndexOf(x, v, i)
 // x: an array
 // v: search value
-// i: start index [|x|-1]
+// i: begin index [|x|-1]
 ```
 
 ```javascript
@@ -30,10 +30,10 @@ xarray.lastIndexOf(x, 2, 2);
 
 ## References
 
-- [List-Extra.elemIndex: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
-- [Array.prototype.indexOf: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
-- [_.lastIndexOf: lodash](https://lodash.com/docs/4.17.15#lastIndexOf)
-- [Array.lastIndexOf: sugarjs](https://sugarjs.com/docs/#/ES5/Array/lastIndexOf)
+- [List-Extra.elemIndex() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#elemIndex)
+- [Array.indexOf() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
+- [_.lastIndexOf() : Lodash](https://lodash.com/docs/4.17.15#lastIndexOf)
+- [Array.lastIndexOf() : Sugar.js](https://sugarjs.com/docs/#/ES5/Array/lastIndexOf)
 
 
 [indexOf]: https://github.com/nodef/extra-array/wiki/indexOf

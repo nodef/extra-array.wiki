@@ -1,4 +1,4 @@
-Set value at index.
+Set value at index!
 
 > Alternatives: [set], [set$], [setPath$].<br>
 > Similar: [get], [set], [remove].
@@ -33,8 +33,8 @@ xarray.set$(x, 3, 80);
 
 ## References
 
-- [List-Extra.updateAt: elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
-- [List.set: Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
+- [List-Extra.updateAt() : Elm](https://package.elm-lang.org/packages/elm-community/list-extra/7.1.0/List-Extra#updateAt)
+- [List.set() : Java](https://docs.oracle.com/javase/7/docs/api/java/util/List.html#set(int,%20E))
 
 
 [set]: https://github.com/nodef/extra-array/wiki/set

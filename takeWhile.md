@@ -28,9 +28,9 @@ xarray.takeWhile(x, v => v < 4);
 
 ## References
 
-- [Data.List.takeWhile: Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:takeWhile)
-- [Array.prototype.slice: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
-- [_.takeWhile: lodash](https://lodash.com/docs/4.17.15#takeWhile)
+- [Data.List.takeWhile() : Haskell](https://hackage.haskell.org/package/base-4.14.0.0/docs/Data-List.html#v:takeWhile)
+- [Array.slice() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
+- [_.takeWhile() : Lodash](https://lodash.com/docs/4.17.15#takeWhile)
 
 
 [take]: https://github.com/nodef/extra-array/wiki/take

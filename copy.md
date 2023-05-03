@@ -10,7 +10,7 @@ function copy(x, y, j, i, I)
 // x: target array
 // y: source array
 // j: write index [0]
-// i: read start index [0]
+// i: read begin index [0]
 // I: read end index [|x|]
 ```
 
@@ -38,8 +38,8 @@ xarray.copy(x, y, 1, 1, 2);
 
 ## References
 
-- [Array.prototype.copyWithin: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
-- [Collections.copy: Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
+- [Array.copyWithin() : MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/copyWithin)
+- [Collections.copy() : Java](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html#copy(java.util.List,%20java.util.List))
 
 
 [copy]: https://github.com/nodef/extra-array/wiki/copy

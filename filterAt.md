@@ -1,7 +1,7 @@
 Keep values at given indices.
 
 > Alternatives: [filter], [filter$], [filterAt].<br>
-> Similar: [map], [filter], [reject], [reduce], [accumulate].
+> Similar: [map], [filter], [reject], [reduce].
 
 <br>
 
@@ -28,7 +28,7 @@ xarray.filterAt(x, [1, 3]);
 
 ## References
 
-- [iterableList.get: Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
+- [iterableList.get() : Java](https://docs.oracle.com/javase/7/docs/api/java/util/iterableList.html#get(int))
 
 
 [filter]: https://github.com/nodef/extra-array/wiki/filter
@@ -37,4 +37,3 @@ xarray.filterAt(x, [1, 3]);
 [map]: https://github.com/nodef/extra-array/wiki/map
 [reject]: https://github.com/nodef/extra-array/wiki/reject
 [reduce]: https://github.com/nodef/extra-array/wiki/reduce
-[accumulate]: https://github.com/nodef/extra-array/wiki/accumulate

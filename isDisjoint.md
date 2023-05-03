@@ -37,8 +37,8 @@ xarray.isDisjoint(x, [-2, -5], null, v => Math.abs(v));
 
 ## References
 
-- [Data.Set.disjoint: Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
-- [Set.isdisjoint: Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
+- [Data.Set.disjoint() : Haskell](http://hackage.haskell.org/package/containers-0.6.2.1/docs/Data-Set.html#v:disjoint)
+- [Set.isdisjoint() : Python](https://www.programiz.com/python-programming/methods/set/isdisjoint)
 
 
 [intersection]: https://github.com/nodef/extra-array/wiki/intersection

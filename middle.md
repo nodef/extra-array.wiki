@@ -7,7 +7,7 @@ Get values from middle.
 ```javascript
 function middle(x, i, n)
 // x: an array
-// i: start index
+// i: begin index
 // n: number of values [1]
 ```
 
@@ -28,9 +28,9 @@ xarray.middle(x, 1, 2);
 
 ## References
 
-- [MID$: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/MID_.htm)
-- [Strings.Mid: Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.mid?view=netframework-4.8)
-- [Mid: Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/mid-function)
+- [MID$() : QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Function/MID_.htm)
+- [Strings.Mid() : Visual Basic](https://docs.microsoft.com/en-us/dotnet/api/microsoft.visualbasic.strings.mid?view=netframework-4.8)
+- [Mid() : Visual Basic for Applications](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/mid-function)
 
 
 [middle]: https://github.com/nodef/extra-array/wiki/middle
